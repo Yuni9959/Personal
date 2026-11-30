@@ -1,588 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T08:00:21.692Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T19:05:47.522Z",
   "cards": [
-    {
-      "id": "0b655a68b287efcd",
-      "category": "news",
-      "title": "Show HN: MinGent – A supply-chain-resistant AI agent for Windows",
-      "source": "Hacker News · Show HN",
-      "sourceKind": "community",
-      "channel": "information",
-      "discoveryUrl": "https://news.ycombinator.com/item?id=50696223",
-      "primaryUrl": null,
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 73.5,
-        "components": {
-          "freshness": 69.9,
-          "communityAttention": 3.6,
-          "repeatPenalty": 0
-        },
-        "badge": "커뮤니티 소식",
-        "reasons": [
-          "커뮤니티 게시 3시간 경과",
-          "Hacker News · Show HN 발견 경로",
-          "Hacker News 3점 · 댓글 0개"
-        ],
-        "signals": [
-          {
-            "label": "커뮤니티 게시 3시간 경과",
-            "url": "https://mingent.org/"
-          },
-          {
-            "label": "Hacker News · Show HN 발견 경로",
-            "url": "https://news.ycombinator.com/item?id=50696223"
-          },
-          {
-            "label": "Hacker News 3점 · 댓글 0개",
-            "url": "https://news.ycombinator.com/item?id=50696223"
-          }
-        ],
-        "growth": null,
-        "family": "에이전트·개발",
-        "owner": "Hacker News · Show HN",
-        "repeated": false,
-        "independentCommunity": true
-      },
-      "name": null,
-      "topics": [],
-      "discoveryTopic": null,
-      "pipelineTag": null,
-      "pushedAt": null,
-      "stars": null,
-      "likes": null,
-      "url": "https://mingent.org/",
-      "publishedAt": "2026-11-30T05:55:21.000Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "MinGent는 Windows 10·11에서 웹사이트와 앱을 조작하고 문서를 처리하는 오픈소스 AI 에이전트다. Windows 내장 기능을 활용해 별도 패키지 설치를 줄이고, PC에서 실행하는 모델과 클라우드 모델을 모두 연결할 수 있어 설치 의존성을 줄이려는 Windows 사용자에게 유용하다.",
-      "tags": [
-        "Windows 데스크톱 AI 에이전트"
-      ],
-      "stats": [],
-      "signalLabel": "커뮤니티 소식",
-      "slides": [
-        {
-          "title": "Windows 내장 기능으로 움직이는 에이전트",
-          "body": "MinGent는 AI 에이전트가 설치하는 외부 패키지를 줄여 소프트웨어 공급망의 공격 표면을 좁히려는 프로젝트다. 프로젝트 사이트에 따르면 웹 조작에는 WebView2, 데스크톱 앱 조작에는 Windows 접근성 인터페이스, 명령 실행에는 PowerShell을 쓴다. 별도 런타임이나 MCP 서버를 설치하는 구성과 달리 Windows에 있는 기능을 중심으로 작동하며, 로컬 모델 실행용 llama.cpp는 별도로 내려받는다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "제작자가 강조하는 승인과 되돌리기",
-          "body": "프로젝트 사이트에 따르면 제작자는 Ask 모드에서 명령 실행, 인터넷 사용, 작업 폴더 밖의 파일 변경 전에 승인을 받는다고 설명한다. Auto 모드에서도 소프트웨어 설치, 대량 삭제, 결제, 비밀번호 관련 작업에는 승인이 필요하다고 한다. 제작자는 에이전트의 한 응답이 바꾼 파일을 한 번의 클릭으로 복원할 수 있고, 사용자가 선택한 업데이트는 두 키로 서명됐을 때만 설치된다고 설명한다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "02 / 원문에서 밝힌 내용"
-        },
-        {
-          "title": "문서 정리와 웹 검색에 쓰는 두 가지 방법",
-          "body": "활용 예시 1. 사무 담당자가 기존 Excel 파일과 정리할 열을 지정하면 에이전트가 파일을 읽고 요청한 형식으로 값을 정리해 새 Excel 파일에 저장한다. 프로젝트 사이트에 따르면 이 파일 작업에는 Office 설치가 필요 없다. 활용 예시 2. 자료 조사 담당자가 제품명과 확인할 항목을 입력하면 에이전트가 내장 브라우저로 검색하고 관련 페이지를 열어 찾은 내용을 정리한다. 담당자는 에이전트가 페이지를 열고 조작하는 과정을 화면에서 볼 수 있다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "Show HN 초기 관측에서 댓글은 0개",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 11월 30일 08시경 UTC에 관측한 Show HN 게시물은 게시 약 3시간 뒤였고, 표본은 게시물 1건에 댓글 0개였다. 제공 자료에는 실제 사용자가 보고한 장점이나 문제, 이슈의 열림·해결 상태가 없다. 프로젝트 사이트의 OpenClaw 비교는 제작자가 집계한 설치 패키지 수이며, 외부 사용자가 성능이나 보안성을 평가한 결과는 제공 자료에서 확인되지 않는다.",
-          "evidenceIds": [
-            "s1",
-            "s2"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "Windows에서 소스를 빌드하고 모델을 연결",
-          "body": "프로젝트 사이트가 안내하는 1.7.0의 실행 환경은 Windows 10·11이다. GitHub에서 소스 ZIP을 받아 풀고 Build-MinGent.bat를 실행하면 Windows에 포함된 컴파일러로 빌드한다. 프로젝트는 무료 오픈소스로 소개되며 구체적인 라이선스 명칭은 미확인이다. 클라우드 API 연결에는 공급자 키가 필요하고 요금은 자료에 없다. Gemini 웹사이트 연동은 실험 기능이며, 로컬 모델 실행에 필요한 하드웨어 사양도 미확인이다. Windows에서 별도 패키지 설치를 줄이면서 문서나 웹 작업을 자동화하려는 사용자에게 적합하다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "별도 패키지 설치 없이 앱을 조작하는 MinGent",
-      "topic": "Windows 데스크톱 AI 에이전트",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
-          "url": "https://mingent.org/",
-          "kind": "reporting"
-        },
-        {
-          "id": "s2",
-          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
-          "url": "https://news.ycombinator.com/item?id=50696223",
-          "kind": "community"
-        }
-      ],
-      "reviewedAt": "2026-11-30T08:01:04.001Z"
-    },
-    {
-      "id": "2a5312629fec389d",
-      "category": "news",
-      "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
-      "source": "arXiv",
-      "sourceKind": "paper",
-      "channel": "research",
-      "discoveryUrl": "https://arxiv.org/abs/2611.34954",
-      "primaryUrl": null,
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 69.1,
-        "components": {
-          "freshness": 69.1,
-          "communityAttention": 0,
-          "repeatPenalty": 0
-        },
-        "badge": "논문·연구",
-        "reasons": [
-          "연구 논문 4시간 경과",
-          "논문 등록은 동료심사 통과를 뜻하지 않음"
-        ],
-        "signals": [
-          {
-            "label": "연구 논문 4시간 경과",
-            "url": "https://arxiv.org/abs/2611.34954"
-          },
-          {
-            "label": "논문 등록은 동료심사 통과를 뜻하지 않음",
-            "url": "https://arxiv.org/abs/2611.34954"
-          }
-        ],
-        "growth": null,
-        "family": "추론·인프라",
-        "owner": "arXiv",
-        "repeated": false,
-        "independentCommunity": false
-      },
-      "name": null,
-      "topics": [],
-      "discoveryTopic": null,
-      "pipelineTag": null,
-      "pushedAt": null,
-      "stars": null,
-      "likes": null,
-      "url": "https://arxiv.org/abs/2611.34954",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "TRACE는 여러 도구를 쓰는 LLM 에이전트에서 현재 요청에 필요한 도구 스키마만 골라 KV 캐시에 담는 연구 기법입니다. 작업 성공률 손실을 기준으로 남길 도구 수를 보정하므로, 도구가 많은 에이전트의 추론 인프라를 운영하는 팀이 캐시 절감과 성공률 사이의 균형을 판단하는 데 도움이 됩니다.",
-      "tags": [
-        "에이전트 추론 캐시 최적화"
-      ],
-      "stats": [],
-      "signalLabel": "논문·연구",
-      "slides": [
-        {
-          "title": "현재 요청에 필요한 도구만 캐시에 담는다",
-          "body": "LLM 에이전트는 호출할 도구를 고르기 위해 도구 이름과 인자 형식이 담긴 스키마를 입력에 받습니다. 도구가 많아지면 이번 요청에서 쓰지 않을 스키마도 KV 캐시를 차지합니다. TRACE는 요청마다 도구 관련도 순위를 매겨 상위 스키마만 프리필 단계에서 캐시에 담습니다. 기존 압축 방식이 퍼플렉서티 같은 대리 지표에 맞춰 조정되는 경우가 많다는 점에 착안해, TRACE는 작업 성공률 손실을 기준으로 남길 도구 수를 보정합니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "저자가 보고한 벤치마크 결과",
-          "body": "저자는 Berkeley Function Calling 벤치마크에서 턴마다 약 28개 도구가 제시됐고 정답 호출에 쓰인 도구는 평균 1.7개였다고 설명합니다. 저자에 따르면 성공률이 3~5%p 낮아지는 설정에서 기본 프리픽스의 17%, 긴 컨텍스트 프리픽스의 25%를 유지했습니다. 또 위험 예산 α=0.10을 적용한 컨포멀 보정에서 네 가지 모델·컨텍스트 조합 모두 압축 설정이 선택됐으며, 스키마 제거만으로 프리픽스 크기가 3.9~6.2배 줄었다고 보고합니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "02 / 연구자의 설명"
-        },
-        {
-          "title": "도구가 많은 에이전트에서 쓰는 법",
-          "body": "활용 예시 ① 고객지원 에이전트 운영자가 ‘주문 배송 상태를 알려줘’라는 요청을 받으면, TRACE가 등록된 도구의 관련도를 매겨 배송 조회처럼 순위가 높은 도구의 스키마를 캐시에 담습니다. 계정 관리처럼 순위가 낮은 스키마가 빠지면 프리픽스가 짧아집니다.\n활용 예시 ② 추론 인프라 담당자가 긴 대화와 도구 목록이 포함된 요청에서 허용할 성공률 손실 수준을 정하면, TRACE는 보정 결과에 따라 남길 도구 수를 선택합니다. 결과는 선택된 스키마만 반영한 프리픽스입니다. 두 예시는 논문 방법을 적용한 가상 시나리오입니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "저자 실험과 독립 평가는 어디까지인가",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 11월 30일 수집 자료에는 별도로 확인할 이슈·댓글·토론 표본이 없어 게시 날짜나 해결 상태도 확인할 수 없습니다. 저자 실험에서는 정답 호출에 쓰이지 않는 도구 스키마를 프리필에서 제거했을 때 성공률이 거의 유지됐지만, 같은 수의 도구를 무작위로 제거하자 성공률이 크게 떨어졌습니다. 이는 저자의 벤치마크 관찰입니다. arXiv 등록은 동료심사 통과를 뜻하지 않습니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "스키마 비중이 크고 성공률을 측정할 수 있다면",
-          "body": "TRACE는 프리필 전에 도구 스키마를 선택할 수 있는 추론 환경에서 적용을 검토할 만합니다. 도구 스키마가 프리픽스의 큰 비중을 차지하고 작업 성공률을 측정할 수 있는 팀에 특히 적합합니다. 실험 결과는 Berkeley Function Calling 벤치마크의 네 가지 모델·컨텍스트 조합에 한정되며, 운영 환경의 지연 시간과 비용 절감 폭은 주어진 자료에서 확인되지 않습니다. 지원 런타임과 하드웨어, 코드 공개 여부, 설치 절차, 라이선스, API 필요 여부와 비용도 미확인입니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "도구 관련도로 에이전트의 KV 캐시를 줄이는 TRACE",
-      "topic": "에이전트 추론 캐시 최적화",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "논문 저자 초록 · 동료심사 여부 미확인",
-          "url": "https://arxiv.org/abs/2611.34954",
-          "kind": "creator"
-        }
-      ],
-      "reviewedAt": "2026-11-30T08:01:32.724Z"
-    },
-    {
-      "id": "76ac18d9863f0a95",
-      "category": "news",
-      "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
-      "source": "arXiv",
-      "sourceKind": "paper",
-      "channel": "research",
-      "discoveryUrl": "https://arxiv.org/abs/2611.34956",
-      "primaryUrl": null,
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 69.1,
-        "components": {
-          "freshness": 69.1,
-          "communityAttention": 0,
-          "repeatPenalty": 0
-        },
-        "badge": "논문·연구",
-        "reasons": [
-          "연구 논문 4시간 경과",
-          "논문 등록은 동료심사 통과를 뜻하지 않음"
-        ],
-        "signals": [
-          {
-            "label": "연구 논문 4시간 경과",
-            "url": "https://arxiv.org/abs/2611.34956"
-          },
-          {
-            "label": "논문 등록은 동료심사 통과를 뜻하지 않음",
-            "url": "https://arxiv.org/abs/2611.34956"
-          }
-        ],
-        "growth": null,
-        "family": "AI 영어 작문 피드백",
-        "owner": "arXiv",
-        "repeated": false,
-        "independentCommunity": false
-      },
-      "name": null,
-      "topics": [],
-      "discoveryTopic": null,
-      "pipelineTag": null,
-      "pushedAt": null,
-      "stars": null,
-      "likes": null,
-      "url": "https://arxiv.org/abs/2611.34956",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "이 연구는 중급 영어 학습자가 ChatGPT의 작문 피드백에 설명을 함께 받으면 어떤 능력이 달라지는지 살폈습니다. 저자들은 설명에서 다룬 오류의 수정 정확도가 높았다고 보고했지만, 전반적인 글쓰기 성과와 메타인지 인식에서는 집단 간 유의한 차이를 확인하지 못했습니다. 영어 교사와 학습자가 설명형 피드백의 적용 범위를 판단하는 데 참고할 수 있습니다.",
-      "tags": [
-        "AI 영어 작문 피드백"
-      ],
-      "stats": [],
-      "signalLabel": "논문·연구",
-      "slides": [
-        {
-          "title": "무엇을 비교했나",
-          "body": "외국어로 영어를 배우는 중급 학습자가 글을 고칠 때, 피드백에 설명을 덧붙이면 오류 수정과 자기 점검에 어떤 차이가 생길까요? 연구진은 학습자가 쓴 논증형 에세이에 ChatGPT로 자동 피드백을 제공하고, 설명을 포함한 조건과 설명 없이 제공한 조건을 비교했습니다. 두 조건 모두 ChatGPT를 사용했으며, 비교의 초점은 피드백에 설명을 포함했을 때 오류 수정 정확도, 글쓰기 성과, 메타인지 인식이 어떻게 달라지는지였습니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "연구진이 보고한 결과",
-          "body": "저자들은 이란의 중급 영어 학습자 50명을 두 집단에 25명씩 무작위 배정하고, 5주간 논증형 에세이를 쓰게 했다고 설명합니다. 메타인지 인식은 MAI 설문, 오류 수정 정확도는 오류 수정 비율, 글쓰기 성과는 TCAP/WA 채점 기준으로 평가했습니다. 저자들은 설명형 피드백 집단이 설명에서 다룬 특정 과제에서 유의하게 높은 수정 정확도를 보였다고 보고했습니다. 전반적인 글쓰기 성과와 메타인지 인식에서는 집단 간 유의한 차이가 없었다고 설명합니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "02 / 연구자의 설명"
-        },
-        {
-          "title": "학습자와 교사의 활용 예시",
-          "body": "활용 예시 1. 중급 영어 학습자가 논증형 에세이 초안을 넣고, 수정할 부분과 그 이유를 설명해 달라고 요청합니다. 피드백을 읽고 해당 문장을 고쳐 수정본을 만듭니다. 활용 예시 2. 영어 교사가 학생의 논증형 글에서 한 문단을 골라 설명형 피드백을 받은 뒤, 학생에게 설명을 읽고 해당 부분을 다시 쓰게 합니다. 교사는 원문과 수정본을 대조해 설명에서 다룬 오류가 바로잡혔는지 확인합니다. 두 예시는 연구 설계를 바탕으로 구성했습니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "연구 결과와 외부 평가",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 제공 자료에서 확인되는 평가는 이란의 중급 영어 학습자 50명을 대상으로 5주간 진행한 연구의 저자 보고입니다. 실험 실시 날짜, 외부 사용자 댓글이나 토론, 이슈의 열림·해결 상태는 자료에서 확인되지 않습니다. arXiv 등록은 동료심사 통과를 뜻하지 않으며, 이 논문의 동료심사 여부도 미확인입니다. 독립적으로 같은 결과가 재현됐는지도 확인되지 않습니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "어떤 수업에 적용할 만한가",
-          "body": "자료에서 확인되는 사용 환경은 중급 영어 학습자가 논증형 에세이를 쓰고 ChatGPT의 자동 피드백을 받는 5주 과정입니다. 사용한 모델 버전, 접속 방식, 설치 요건, 별도 연구 도구의 라이선스, API 사용 여부와 비용은 미확인입니다. 연구 대상이 이란 학습자 50명으로 한정돼 다른 학습자 집단이나 장기 수업에서도 같은 결과가 나올지는 알 수 없습니다. 설명에서 다룬 오류를 고치는 연습을 설계하는 교사에게 참고가 되며, 장기적인 자기 점검 능력 향상을 판단하려면 추가 근거가 필요합니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "ChatGPT의 설명형 피드백이 높인 특정 오류 수정 정확도",
-      "topic": "AI 영어 작문 피드백",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "논문 저자 초록 · 동료심사 여부 미확인",
-          "url": "https://arxiv.org/abs/2611.34956",
-          "kind": "creator"
-        }
-      ],
-      "reviewedAt": "2026-11-30T08:01:59.130Z"
-    },
-    {
-      "id": "357dfc9cdadffc92",
-      "category": "news",
-      "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies ",
-      "source": "Techmeme",
-      "sourceKind": "reporting",
-      "channel": "information",
-      "discoveryUrl": "https://www.techmeme.com/261129/p16#a261129p16",
-      "primaryUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 65.2,
-        "components": {
-          "freshness": 65.2,
-          "communityAttention": 0,
-          "repeatPenalty": 0
-        },
-        "badge": "보도·종합 소식",
-        "reasons": [
-          "보도·종합 소식 8시간 경과",
-          "Techmeme 발견 경로"
-        ],
-        "signals": [
-          {
-            "label": "보도·종합 소식 8시간 경과",
-            "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
-          },
-          {
-            "label": "Techmeme 발견 경로",
-            "url": "https://www.techmeme.com/261129/p16#a261129p16"
-          }
-        ],
-        "growth": null,
-        "family": "바이브 코딩",
-        "owner": "Techmeme",
-        "repeated": false,
-        "independentCommunity": false
-      },
-      "name": null,
-      "topics": [],
-      "discoveryTopic": null,
-      "pipelineTag": null,
-      "pushedAt": null,
-      "stars": null,
-      "likes": null,
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "publishedAt": "2026-11-30T00:50:15.000Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "Rocket.new는 AI로 앱 개발을 돕는 바이브 코딩 서비스다. TechCrunch에 따르면 회사는 2026년 12월 31일 서비스 종료를 예고하고 신규 결제를 중단했다. 기존 이용자와 팀에 필요한 정보는 코드·데이터를 내려받을 기한과, 옮긴 뒤 어디까지 작업을 이어갈 수 있는지 판단할 근거다.",
-      "tags": [
-        "바이브 코딩"
-      ],
-      "stats": [],
-      "signalLabel": "보도·종합 소식",
-      "slides": [
-        {
-          "title": "무엇인가",
-          "body": "Rocket.new는 앱을 만들려는 사용자가 AI의 도움으로 코드를 작성하는 바이브 코딩 서비스다. TechCrunch는 인도 스타트업 DhiWise가 사업 방향을 바꿔 이 플랫폼을 내놓았으며, Lovable과 Replit이 있는 시장에서 경쟁했다고 설명한다. Rocket.new는 이후 컨설팅 보고서 생성까지 서비스 범위를 넓혔다. 보도에서 확인되는 제품 범위는 앱 개발과 보고서 생성이며, 구체적인 입력 방식이나 경쟁 도구와의 기능별 차이는 미확인이다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "제작자의 소개",
-          "body": "TechCrunch에 따르면 Rocket은 바이브 코딩 플랫폼에 컨설팅 보고서 생성 기능을 추가했다. 제작자는 웹사이트에서 150만 명 이상이 플랫폼을 이용했다고 설명한다. 이는 회사가 공개한 이용 규모다. 종료 배경에 대해 회사 대변인은 공동창업자 겸 CEO Vishal Virani가 건강 문제로 자리를 비운 뒤 투자자들이 예정된 투자 라운드를 취소했고, 회사가 차기 버전 개발과 출시를 이어가기 어려웠다고 TechCrunch에 설명했다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "02 / 원문에서 밝힌 내용"
-        },
-        {
-          "title": "실제 활용",
-          "body": "활용 예시 1. 예약 앱을 만들려는 소규모 팀이 필요한 기능을 정리해 Rocket.new에서 앱 코드를 만들고, 종료 전에 코드를 내려받아 후속 개발에 쓸 사본을 확보한다.\n활용 예시 2. 시장 진입 전략을 검토하는 기획자가 검토 주제를 바탕으로 컨설팅 형식의 보고서를 생성해 내부 회의 초안으로 쓴다. 두 예시는 보도에서 언급한 기능을 바탕으로 구성했다. 구체적인 입력 형식, 보고서 파일 형식, 내려받은 코드의 독립 실행 가능 여부는 미확인이다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "평가와 반응",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 제공 자료에는 사용자 이슈·댓글·토론 표본과 공식 성능 벤치마크가 없어, 사용자가 겪은 문제의 발생일이나 해결 상태는 미확인이다. 2026년 11월 29일 TechCrunch는 Moneycontrol이 투자 실사에서 매출 수치에 차이가 있었다고 보도했다고 전했다. Rocket은 매출 수치가 일관됐고 재무 실사는 완료되지 않았다고 반박했다. 이 공방은 투자와 재무에 관한 보도다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "도입 판단",
-          "body": "TechCrunch에 따르면 Rocket은 신규 결제를 중단했고, 기존 이용자에게 2026년 12월 31일 종료 전에 코드와 데이터를 내려받으라고 안내했다. 새 프로젝트의 도입 후보에서 제외하고, 기존 이용자는 작업 사본을 확보할 기한으로 보는 편이 맞다. 구체적인 실행 환경과 설치 요건, 내보낸 코드의 라이선스, 별도 API 비용, 내보내기 형식과 이전 호환성은 미확인이다. 보도에 나온 보고서 생성 구독의 월 25달러 시작가는 과거 요금이다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "AI 코딩 도구 Rocket.new, 12월 31일 종료",
-      "topic": "바이브 코딩",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
-          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-          "kind": "reporting"
-        },
-        {
-          "id": "s2",
-          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
-          "url": "https://www.techmeme.com/261129/p16#a261129p16",
-          "kind": "community"
-        }
-      ],
-      "reviewedAt": "2026-11-30T08:02:25.480Z"
-    },
-    {
-      "id": "5489918dd279ab90",
-      "category": "news",
-      "title": "Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch",
-      "source": "Techmeme",
-      "sourceKind": "reporting",
-      "channel": "information",
-      "discoveryUrl": "https://www.techmeme.com/261129/p15#a261129p15",
-      "primaryUrl": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 63,
-        "components": {
-          "freshness": 63,
-          "communityAttention": 0,
-          "repeatPenalty": 0
-        },
-        "badge": "보도·종합 소식",
-        "reasons": [
-          "보도·종합 소식 10시간 경과",
-          "Techmeme 발견 경로"
-        ],
-        "signals": [
-          {
-            "label": "보도·종합 소식 10시간 경과",
-            "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors"
-          },
-          {
-            "label": "Techmeme 발견 경로",
-            "url": "https://www.techmeme.com/261129/p15#a261129p15"
-          }
-        ],
-        "growth": null,
-        "family": "암호 보안 사고 대응",
-        "owner": "Techmeme",
-        "repeated": false,
-        "independentCommunity": false
-      },
-      "name": null,
-      "topics": [],
-      "discoveryTopic": null,
-      "pipelineTag": null,
-      "pushedAt": null,
-      "stars": null,
-      "likes": null,
-      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
-      "publishedAt": "2026-11-29T22:25:00.000Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "Cryptography Incident Review Group(CIRG)은 암호 해독 연구의 진전을 검토하고, 암호 체계가 위협받을 때 결과 공개와 영향받는 조직과의 소통을 자문하는 독립 검토 그룹이다. 보안팀과 암호 연구자가 새 연구의 파급효과를 판단하고 대응을 준비하는 데 도움이 될 수 있다.",
-      "tags": [
-        "암호 보안 사고 대응"
-      ],
-      "stats": [],
-      "signalLabel": "보도·종합 소식",
-      "slides": [
-        {
-          "title": "암호 연구가 보안 사고로 이어질 때",
-          "body": "CIRG는 암호 해독 연구의 새 결과가 실제 시스템에 어떤 영향을 줄 수 있는지 검토하고, 암호 체계가 깨질 가능성에 대비하는 조직을 돕기 위해 출범했다. CyberScoop이 전한 활동 범위에는 연구 결과의 공개 방식, 영향을 받는 당사자와의 소통, 암호 체계의 복원력을 높이기 위한 계획이 포함된다. 시스템을 자동으로 검사하는 보안 도구와 달리, 암호 전문가들이 연구 결과와 대응 방안을 검토해 자문하는 형태다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "출범을 알린 Steve Weis의 설명",
-          "body": "CyberScoop에 따르면 출범을 알린 Steve Weis는 X에서 CIRG가 독립적인 암호 연구 검토 그룹이라고 밝혔다. Weis는 Anthropic에서 일하지만, CIRG는 독립적으로 운영되며 회원들도 개인 자격으로 참여한다고 그룹 웹사이트는 설명한다. 보도에 따르면 사이트에는 미국·유럽·아시아의 학계와 산업계 등에서 활동하는 전문가 21명이 올라 있으며, 격자 기반 암호와 영지식 증명 등 전문 분야가 다양하다. 사이트에서 예고한 별도 성명은 보도 시점에 아직 게시되지 않았다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "02 / 원문에서 밝힌 내용"
-        },
-        {
-          "title": "공개와 대응에 쓰는 두 가지 예시",
-          "body": "활용 예시 1. 암호 연구자가 제안 단계의 양자내성 서명 설계에서 약점을 발견했다면, 연구 결과와 영향을 받는 설계를 바탕으로 공개 방식과 관계자 연락 순서를 검토하는 데 CIRG의 자문을 활용할 수 있다. 활용 예시 2. RSA를 쓰는 서비스의 보안팀이 RSA에 영향을 줄 수 있다는 새 해독 연구를 접했다면, 연구의 적용 조건과 자사 사용 현황을 대조하고 영향을 받을 당사자와의 소통 및 대응 계획을 정리하는 데 검토 의견을 참고할 수 있다. 두 예시는 공개된 자문 범위를 바탕으로 구성했다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "외부 반응과 아직 확인되지 않은 주장",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 11월 30일 수집 자료에는 CIRG 자문을 받은 조직의 후기나 개별 이슈의 처리 기록이 없어 평가 표본과 해결 상태를 확인할 수 없다. CyberScoop에 따르면 Coinbase는 현대 암호에 즉각적인 위협을 보여 주는 구체적인 정보를 확보하지 못했다고 밝혔다. 이는 암호 위협에 대한 외부 기업의 공개 입장이다. AI 연구소가 중대한 암호 해독 성과를 냈다는 소문도 보도 시점까지 구체적인 기업 발표로 확인되지 않았다.",
-          "evidenceIds": [
-            "s1",
-            "s2"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "어떤 조직이 참고할 만한가",
-          "body": "CIRG는 암호 연구 결과의 공개 시점과 연락 대상을 조율해야 하는 연구팀이나, 잠재적인 암호 취약점에 대비하는 보안팀에 관련성이 높다. 공개 자료에서 확인되는 활동은 전문가 자문이다. 설치 절차, 실행 환경, 소프트웨어 라이선스, API 제공 여부와 비용, 자문 비용은 미확인이다. CyberScoop에 따르면 검토 대상을 고르는 기준, 검토 결과의 공개 방식, 공식 권한도 웹사이트에 명시되지 않았다. 개별 사안이 검토 대상에 포함될지, 검토 결과를 어떤 형태로 받을지는 공개 자료만으로 판단하기 어렵다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "암호 취약점 공개와 대응에 자문하는 CIRG 출범",
-      "topic": "암호 보안 사고 대응",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
-          "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
-          "kind": "reporting"
-        },
-        {
-          "id": "s2",
-          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
-          "url": "https://www.techmeme.com/261129/p15#a261129p15",
-          "kind": "community"
-        }
-      ],
-      "reviewedAt": "2026-11-30T08:02:53.591Z"
-    },
     {
       "id": "1e52228e1c5c3f80",
       "category": "model",
@@ -596,19 +16,19 @@
       "datePrecision": null,
       "selection": {
         "version": "momentum-v2",
-        "score": 56.4,
+        "score": 59.2,
         "components": {
           "nativeTrend": 42,
-          "freshness": 7,
-          "measuredVelocity": 16.5,
+          "freshness": 6.7,
+          "measuredVelocity": 17.8,
           "totalAttention": 4,
           "communityAttention": 0,
-          "repeatPenalty": -13
+          "repeatPenalty": -11.3
         },
         "badge": "단기 관심 증가",
         "reasons": [
           "Hugging Face 트렌딩 1위 관측",
-          "좋아요 +49개 / 7.9시간",
+          "좋아요 +83개 / 11.1시간",
           "공개 14일 이내 모델"
         ],
         "signals": [
@@ -617,7 +37,7 @@
             "url": "https://huggingface.co/models?sort=trending"
           },
           {
-            "label": "좋아요 +49개 / 7.9시간",
+            "label": "좋아요 +83개 / 11.1시간",
             "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
           },
           {
@@ -627,13 +47,13 @@
         ],
         "growth": {
           "metric": "likes",
-          "baselineAt": "2026-11-30T00:08:25.575Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 6758,
-          "current": 6807,
-          "delta": 49,
-          "hours": 7.9,
-          "perHour": 6.2
+          "baselineAt": "2026-11-30T08:00:21.692Z",
+          "observedAt": "2026-11-30T19:05:47.522Z",
+          "baseline": 6807,
+          "current": 6890,
+          "delta": 83,
+          "hours": 11.1,
+          "perHour": 7.5
         },
         "family": "비전·멀티모달",
         "owner": "thinkingmachines",
@@ -659,10 +79,10 @@
       "pipelineTag": "image-text-to-text",
       "pushedAt": null,
       "stars": null,
-      "likes": 6807,
+      "likes": 6890,
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "publishedAt": "2026-11-17T00:26:57.000Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
       "summary": "Inkling 2 Mini는 이미지와 텍스트를 함께 받아 글로 답하는 공개 가중치 모델입니다. 화면 캡처를 읽는 챗봇이나 코딩 도우미를 만드는 개발자는 지원 장비에서 모델을 직접 실행해 제품에 통합하거나, Tinker API를 통해 미세조정할 수 있습니다.",
       "tags": [
         "멀티모달 언어 모델"
@@ -670,11 +90,11 @@
       "stats": [
         {
           "label": "Downloads",
-          "value": 211843
+          "value": 241735
         },
         {
           "label": "Likes",
-          "value": 6807
+          "value": 6890
         }
       ],
       "signalLabel": "단기 관심 증가",
@@ -770,6 +190,741 @@
       "reviewedAt": "2026-11-30T08:03:20.208Z"
     },
     {
+      "id": "3289ff63ea3c50ec",
+      "category": "news",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "source": "Hacker News · Show HN",
+      "sourceKind": "community",
+      "channel": "information",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50687817",
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 55.3,
+        "components": {
+          "freshness": 47.9,
+          "communityAttention": 15.6,
+          "repeatPenalty": -8.2
+        },
+        "badge": "커뮤니티 소식",
+        "reasons": [
+          "커뮤니티 게시 30시간 경과",
+          "Hacker News · Show HN 발견 경로",
+          "Hacker News 94점 · 댓글 87개"
+        ],
+        "signals": [
+          {
+            "label": "커뮤니티 게시 30시간 경과",
+            "url": "https://pequalnp.com/pnp"
+          },
+          {
+            "label": "Hacker News · Show HN 발견 경로",
+            "url": "https://news.ycombinator.com/item?id=50687817"
+          },
+          {
+            "label": "Hacker News 94점 · 댓글 87개",
+            "url": "https://news.ycombinator.com/item?id=50687817"
+          }
+        ],
+        "growth": null,
+        "family": "에이전트·개발",
+        "owner": "Hacker News · Show HN",
+        "repeated": true,
+        "independentCommunity": true
+      },
+      "name": null,
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": null,
+      "stars": null,
+      "likes": null,
+      "url": "https://pequalnp.com/pnp",
+      "publishedAt": "2026-11-29T13:43:04.000Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
+      "summary": "OpenGoat은 AI 에이전트와 외부 기여자가 미해결 문제인 P 대 NP를 작은 연구 과제로 나눠 탐구하는 공개 프로젝트입니다. 과제 지도에서 검증된 결과와 미검증 추측, 반박된 접근을 구분해 볼 수 있어 계산복잡도 연구에 참여하거나 진행 상황을 따라가려는 사람에게 유용합니다.",
+      "tags": [
+        "AI 에이전트 기반 수학 연구"
+      ],
+      "stats": [],
+      "signalLabel": "커뮤니티 소식",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "P 대 NP는 답이 맞는지 빠르게 확인할 수 있는 문제를 빠르게 풀 수도 있는지 묻는 계산복잡도 문제입니다. OpenGoat은 이 질문을 여러 작업 단위로 나누고 AI 에이전트와 외부 기여자가 맡아 탐구하도록 합니다. 단일 에이전트에 질문을 던지는 도구와 달리, 여러 시도의 진행 상황을 공개 지도에 모으고 검증된 결과, 미검증 추측, 반박된 접근을 구분해 보여줍니다. P 대 NP는 자료에서 여전히 미해결로 표시됩니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자의 소개",
+          "body": "프로젝트 페이지에 따르면 제작자는 수백 개의 AI 에이전트를 실행하고 각 결과를 Lean으로 확인하는 데 추론·연산 비용이 든다고 설명합니다. 페이지는 실시간 에이전트 현황, 작업 목록과 검색 가능한 연구 지도를 내세웁니다. 제작자는 현재 작업 인원에 프로젝트의 리드 에이전트와 작업 중인 외부 기여자가 포함되며, 이들이 실행한 보조 에이전트는 집계에서 제외된다고 설명합니다. 운영 규모와 검증 절차는 프로젝트 측 설명입니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 원문에서 밝힌 내용"
+        },
+        {
+          "title": "실제 활용",
+          "body": "활용 예시 1. 계산복잡도를 공부하는 대학원생이 관심 있는 작업명이나 연구 프로그램명을 지도에서 검색합니다. 표시된 검증 상태를 읽고 후속 검토가 필요한 추측과 이미 반박된 접근을 가려낼 수 있습니다.\n활용 예시 2. 수학 증명에 기여하려는 외부 참여자가 공개 작업 목록에서 관심 있는 단위를 고릅니다. P 대 NP라는 큰 질문을 어디서부터 살펴볼지 고민하는 대신, 프로젝트가 공개한 구체적인 과제를 출발점으로 삼을 수 있습니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "2026년 11월 29일 관측 시점에 Hacker News의 Show HN 게시물 한 건은 게시 약 7시간 뒤 90점과 댓글 84개를 기록했습니다. 제공 자료에는 댓글 본문이나 별도의 이슈 기록이 없어 어떤 장점과 문제가 제기됐는지, 문제가 열려 있는지 해결됐는지는 미확인입니다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다. 제공 자료에서 공식 벤치마크도 확인되지 않으며, 게시물 점수와 댓글 수는 관심을 보여주는 지표입니다.",
+          "evidenceIds": [
+            "s2",
+            "s1"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "공개 웹 페이지에서 과제 지도와 작업 현황을 열람할 수 있고, 프로젝트는 결과 확인에 Lean을 사용한다고 설명합니다. 외부 기여에 필요한 실행 환경과 설치 절차, 라이선스, 모델·API 요금과 참여자 부담 여부는 자료에서 미확인입니다. 페이지에 표시된 5,000달러는 로고 후원 항목입니다. 계산복잡도 연구의 진행 상황을 살피거나 공개 과제에 참여할 주제를 찾는 사람에게 적합하며, P 대 NP의 최종 해결은 아직 확인되지 않았습니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "AI 에이전트와 공개 협업으로 P 대 NP를 탐구하다",
+      "topic": "AI 에이전트 기반 수학 연구",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
+          "url": "https://pequalnp.com/pnp",
+          "kind": "reporting"
+        },
+        {
+          "id": "s2",
+          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
+          "url": "https://news.ycombinator.com/item?id=50687817",
+          "kind": "community"
+        }
+      ],
+      "reviewedAt": "2026-11-29T20:00:53.477Z"
+    },
+    {
+      "id": "05870a7b5a7e3cff",
+      "category": "project",
+      "title": "elementalsouls/Claude-BugHunter",
+      "source": "GitHub",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 51.3,
+        "components": {
+          "dailyAttention": 25.8,
+          "measuredVelocity": 26,
+          "freshness": 0,
+          "activity": 7.3,
+          "earlyDiscovery": 0,
+          "totalAttention": 3.6,
+          "curationPenalty": 0,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "GitHub 오늘 별 +1,514개",
+          "별 +790개 / 11.1시간 · 시간당 71.2개",
+          "최근 7일 내 코드 변경 관측"
+        ],
+        "signals": [
+          {
+            "label": "GitHub 오늘 별 +1,514개",
+            "url": "https://github.com/trending?since=daily"
+          },
+          {
+            "label": "별 +790개 / 11.1시간 · 시간당 71.2개",
+            "url": "https://github.com/elementalsouls/claude-bughunter"
+          },
+          {
+            "label": "최근 7일 내 코드 변경 관측",
+            "url": "https://github.com/elementalsouls/claude-bughunter"
+          }
+        ],
+        "growth": {
+          "metric": "stars",
+          "baselineAt": "2026-11-30T08:00:21.692Z",
+          "observedAt": "2026-11-30T19:05:47.522Z",
+          "baseline": 29084,
+          "current": 29874,
+          "delta": 790,
+          "hours": 11.1,
+          "perHour": 71.2
+        },
+        "family": "AI 보안 점검",
+        "owner": "elementalsouls",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": "elementalsouls/Claude-BugHunter",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": "2026-11-30T04:30:51Z",
+      "stars": 29874,
+      "likes": null,
+      "url": "https://github.com/elementalsouls/claude-bughunter",
+      "publishedAt": "2026-05-05T11:22:32Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
+      "summary": "Claude-BugHunter는 공개 취약점 보고서에서 정리한 분야별 지침과 검증·보고 양식을 Claude Code에 추가하는 스킬 묶음입니다. 자체 웹 앱과 API를 점검하는 개발자나 보안팀이 검토 결과를 분류하고, 민감정보를 가린 증빙과 함께 수정 담당자에게 전달하는 데 활용할 수 있습니다.",
+      "tags": [
+        "AI 보안 점검"
+      ],
+      "stats": [
+        {
+          "label": "오늘",
+          "value": 1514,
+          "suffix": " stars"
+        },
+        {
+          "label": "전체",
+          "value": 29874,
+          "suffix": " stars"
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "검토 주제에 맞는 지침을 불러옵니다",
+          "body": "Claude-BugHunter는 공개 취약점 보고서에서 얻은 지식과 보안 검토 절차를 Claude Code에 추가하는 스킬 묶음입니다. 일반적인 보안 프롬프트 하나에 모든 지침을 담는 방식과 달리, 사용자가 자연어로 작업을 설명하면 관련 스킬을 불러옵니다. 웹 앱과 API 등 인터넷에 노출된 시스템을 중심으로 검토 방법, 제보 전 확인 항목, 증빙의 민감정보 가리기, 보고서 작성 양식을 제공합니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 공개한 스킬과 보고서 자료",
+          "body": "제작자 Sachin Sharma는 핵심 취약점 유형 24개를 다루는 공개 보고서 패턴 681개를 정리했으며, 그중 608개에는 개별 출처를 달아 추적할 수 있다고 설명합니다. README는 스킬 85개와 슬래시 명령 16개를 제공한다고 소개합니다. 제작자가 강조하는 보고 기능에는 제출 전 일곱 가지 질문으로 허용 범위와 인정되는 영향 등을 점검하는 절차와 Bugcrowd의 VRT를 참고해 심각도를 정리하는 양식이 포함됩니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "자체 코드 검토와 증빙 정리에 쓰는 두 가지 예",
+          "body": "활용 예시 1. 자체 API를 관리하는 개발자가 코드와 검토 범위를 입력하고 OWASP Top 10 관점의 방어적 리뷰를 요청합니다. 의심 항목과 수정 방향을 정리해 코드 리뷰에 활용할 수 있습니다. 활용 예시 2. 보안팀 담당자가 이미 확인한 결함의 메모와 스크린샷을 입력합니다. 증빙에서 쿠키와 개인정보를 가리고 확인된 영향을 보고서 양식에 정리해 수정 담당자에게 전달할 초안을 만들 수 있습니다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "공개 이슈 두 건이 짚은 문서와 증빙의 빈틈",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 11월 30일 수집 당시 공개 이슈 표본 두 건은 모두 열려 있었습니다. 11월 29일 기여자가 올린 #312는 취약점 분류 세 개에서 보고서 수치를 개별 인용으로 검증하기 어렵다고 지적했고, 댓글은 1개였습니다. 11월 30일 저장소 소속 표시가 없는 작성자의 #318은 PDF 메타데이터, 숨은 유니코드, MCP 설정의 검사를 보강하자고 제안했고, 댓글은 0개였습니다. README의 현장 검증은 제작자 설명이며, 제공 자료에서 정량 벤치마크는 확인되지 않습니다.",
+          "evidenceIds": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "설치 환경과 라이선스로 보는 도입 조건",
+          "body": "README는 Claude Code 플러그인 설치와 macOS·Linux·Windows에서의 파일 복사 설치를 안내합니다. 스킬 지식은 OpenCode와 Codex CLI 등에서도 불러올 수 있다고 설명하며, 슬래시 명령은 Claude Code 전용입니다. 저장소는 MIT로 표시되고 방법론과 문서에는 CC BY 4.0이 안내됩니다. HackerOne API 자격 증명은 비공개 프로그램과 본인 보고서를 읽을 때 필요하며, 모델 API 비용은 제공 자료에서 미확인입니다. 내부 Active Directory 진단은 작업 범위에서 제외돼 있어, 자체 웹 앱과 API의 코드 검토 및 보고 절차를 표준화하려는 팀에 맞습니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "Claude Code에 보안 검토와 보고 기능을 더하는 스킬",
+      "topic": "AI 보안 점검",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "저장소 공식 정보",
+          "url": "https://github.com/elementalsouls/claude-bughunter",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "label": "제작자 README",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s3",
+          "label": "공개 이슈 #318",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter/issues/318",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "공개 이슈 #312",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter/issues/312",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-11-30T08:04:19.139Z"
+    },
+    {
+      "id": "fb828fc93bb9d0c8",
+      "category": "model",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "source": "Hugging Face",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 48.8,
+        "components": {
+          "nativeTrend": 29.7,
+          "freshness": 11.6,
+          "measuredVelocity": 15.6,
+          "totalAttention": 3.2,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "Hugging Face 트렌딩 2위 관측",
+          "좋아요 +61개 / 11.1시간",
+          "공개 7일 이내 모델"
+        ],
+        "signals": [
+          {
+            "label": "Hugging Face 트렌딩 2위 관측",
+            "url": "https://huggingface.co/models?sort=trending"
+          },
+          {
+            "label": "좋아요 +61개 / 11.1시간",
+            "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+          },
+          {
+            "label": "공개 7일 이내 모델",
+            "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+          }
+        ],
+        "growth": {
+          "metric": "likes",
+          "baselineAt": "2026-11-30T08:00:21.692Z",
+          "observedAt": "2026-11-30T19:05:47.522Z",
+          "baseline": 896,
+          "current": 957,
+          "delta": 61,
+          "hours": 11.1,
+          "perHour": 5.5
+        },
+        "family": "추론·인프라",
+        "owner": "prism-ml",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": null,
+      "topics": [
+        "llama.cpp",
+        "gguf",
+        "ternary",
+        "2-bit",
+        "llama-cpp",
+        "cuda",
+        "metal",
+        "on-device",
+        "hybrid-attention",
+        "agentic",
+        "tool-calling",
+        "speculative-decoding",
+        "mtp",
+        "prismml",
+        "bonsai",
+        "text-generation",
+        "base_model:Qwen/Qwen3.8-27B",
+        "base_model:quantized:Qwen/Qwen3.8-27B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": "text-generation",
+      "pushedAt": null,
+      "stars": null,
+      "likes": 957,
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "publishedAt": "2026-11-24T16:32:20.000Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
+      "summary": "Ternary Bonsai 2.5 27B는 Qwen3.8-27B를 삼진 가중치로 압축해 llama.cpp에서 실행할 수 있게 공개한 GGUF 모델입니다. 여러 단계에 걸쳐 도구를 호출하거나 코드를 수정하는 에이전트를 자체 장비에서 운영하려는 개발자에게 유용합니다. 실행 환경에 따라 호환되는 파일 형식이 달라집니다.",
+      "tags": [
+        "온디바이스 에이전트 모델"
+      ],
+      "stats": [
+        {
+          "label": "Downloads",
+          "value": 659285
+        },
+        {
+          "label": "Likes",
+          "value": 957
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "27B 에이전트 모델을 작은 파일로",
+          "body": "Ternary Bonsai 2.5 27B는 여러 단계의 도구 호출과 코딩을 처리하는 모델을 자체 장비에서 구동하기 위해 가중치 저장 용량을 줄였습니다. Qwen3.8-27B의 하이브리드 어텐션 구조를 유지하면서, 가중치를 블록 단위로 회전한 뒤 −1, 0, +1 세 값으로 표현합니다. 가중치 128개마다 FP16 스케일 하나를 공유하며, 촘촘하게 저장하는 PTQ1_0 파일은 가중치당 1.76비트로 5.93GB입니다. 다른 저비트 GGUF 빌드와 구분되는 부분은 이 삼진 표현과 실행 중 적용하는 회전 변환입니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 측정한 도구 호출과 코딩",
+          "body": "Prism ML은 같은 추론 설정인 `xhigh`에서 도구 호출 벤치마크 5종의 평균이 77.2로, FP16 원본의 77.7에 근접했다고 설명합니다. 세부 항목인 BFCL v4에서는 FP16보다 3.6점 낮았습니다. 에이전트 코딩 벤치마크 3종의 평균은 54.2로 FP16의 60.5 대비 약 90%였다고 보고했습니다. 여러 토큰을 미리 예측하는 MTP 변형은 제작자가 측정한 NVIDIA GPU 환경에서 토큰 생성 속도가 1.5~1.8배였다고 설명합니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "상담 요청 처리와 코드 수정에 활용",
+          "body": "활용 예시 1. 고객지원팀이 모의 고객의 예약 변경 요청과 테스트용 조회·변경 함수를 입력합니다. 에이전트는 예약을 조회하고 필요한 조건을 대화로 확인한 뒤 변경 함수를 호출해 처리 결과를 안내합니다. 제작자의 τ²-Bench와 τ³-Bench는 이런 다단계 상담과 도구 호출을 평가합니다. 활용 예시 2. 개발자가 버그 설명과 코드 저장소를 주고 에이전트에 파일·터미널 도구를 연결합니다. 에이전트는 관련 코드를 찾아 수정하고 테스트를 실행한 뒤 변경 사항과 실행 결과를 정리합니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "외부 사용자가 올린 실행 기록",
+          "body": "Hugging Face 사용자 토론 4건은 2026년 11월 28~29일에 올라왔고, 수집 시점에 모두 열려 있었습니다. 제목 기준으로 RTX 2060 SUPER 8GB에서 MTP·57K 문맥·2비트 V 캐시로 초당 57토큰을 기록했다는 글과, M2 Pro 16GB에서 Metal 관련 수정 후 MTP로 초당 14.5토큰이 15.3~15.8토큰으로 늘었다는 글이 있었습니다. 채굴용 카드로 코딩 에이전트 30개를 구동했다는 글과 YaRN·LongRoPE로 문맥 확장을 요청한 글도 있었습니다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다. 도구 호출과 코딩 점수는 제작자 벤치마크입니다.",
+          "evidenceIds": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 전 확인할 실행 환경",
+          "body": "Apache 2.0으로 공개됐으며, GGUF 파일과 호환되는 llama.cpp 바이너리가 있으면 로컬에서 실행할 수 있습니다. `Q2_0`은 기본 llama.cpp b11556 이상이 필요하며, 이전 빌드에서는 경고 없이 비정상 출력을 낼 수 있습니다. `PTQ1_0`과 `PQ2_0`은 Prism ML 포크가 필요합니다. NVIDIA CUDA와 Apple Metal, CPU 실행이 안내돼 있고 이미지 입력에는 별도 `mmproj`가 필요합니다. GPU 메모리가 빠듯한 단일 요청 서버에서는 `-np 1`로 슬롯을 제한할 수 있습니다. 로컬 실행에 유료 API는 필요 없으며, 호스팅 API 요금과 설정별 최소 메모리는 자료에서 미확인입니다. 런타임과 메모리 설정을 관리할 수 있는 자체 운영팀에 적합합니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "도구를 호출하는 27B 모델을 5.93GB로 압축",
+      "topic": "온디바이스 에이전트 모델",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "모델 제작자 설명",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s2",
+          "label": "모델 공개 정보",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "label": "모델 토론 #28",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/28",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "모델 토론 #27",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/27",
+          "kind": "user-report"
+        },
+        {
+          "id": "s5",
+          "label": "모델 토론 #26",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/26",
+          "kind": "user-report"
+        },
+        {
+          "id": "s6",
+          "label": "모델 토론 #25",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/25",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-11-30T08:05:50.528Z"
+    },
+    {
+      "id": "76ac18d9863f0a95",
+      "category": "news",
+      "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "source": "arXiv",
+      "sourceKind": "paper",
+      "channel": "research",
+      "discoveryUrl": "https://arxiv.org/abs/2611.34956",
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 47.9,
+        "components": {
+          "freshness": 59.2,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "논문·연구",
+        "reasons": [
+          "연구 논문 15시간 경과",
+          "논문 등록은 동료심사 통과를 뜻하지 않음"
+        ],
+        "signals": [
+          {
+            "label": "연구 논문 15시간 경과",
+            "url": "https://arxiv.org/abs/2611.34956"
+          },
+          {
+            "label": "논문 등록은 동료심사 통과를 뜻하지 않음",
+            "url": "https://arxiv.org/abs/2611.34956"
+          }
+        ],
+        "growth": null,
+        "family": "AI 영어 작문 피드백",
+        "owner": "arXiv",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": null,
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": null,
+      "stars": null,
+      "likes": null,
+      "url": "https://arxiv.org/abs/2611.34956",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
+      "summary": "이 연구는 중급 영어 학습자가 ChatGPT의 작문 피드백에 설명을 함께 받으면 어떤 능력이 달라지는지 살폈습니다. 저자들은 설명에서 다룬 오류의 수정 정확도가 높았다고 보고했지만, 전반적인 글쓰기 성과와 메타인지 인식에서는 집단 간 유의한 차이를 확인하지 못했습니다. 영어 교사와 학습자가 설명형 피드백의 적용 범위를 판단하는 데 참고할 수 있습니다.",
+      "tags": [
+        "AI 영어 작문 피드백"
+      ],
+      "stats": [],
+      "signalLabel": "논문·연구",
+      "slides": [
+        {
+          "title": "무엇을 비교했나",
+          "body": "외국어로 영어를 배우는 중급 학습자가 글을 고칠 때, 피드백에 설명을 덧붙이면 오류 수정과 자기 점검에 어떤 차이가 생길까요? 연구진은 학습자가 쓴 논증형 에세이에 ChatGPT로 자동 피드백을 제공하고, 설명을 포함한 조건과 설명 없이 제공한 조건을 비교했습니다. 두 조건 모두 ChatGPT를 사용했으며, 비교의 초점은 피드백에 설명을 포함했을 때 오류 수정 정확도, 글쓰기 성과, 메타인지 인식이 어떻게 달라지는지였습니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "연구진이 보고한 결과",
+          "body": "저자들은 이란의 중급 영어 학습자 50명을 두 집단에 25명씩 무작위 배정하고, 5주간 논증형 에세이를 쓰게 했다고 설명합니다. 메타인지 인식은 MAI 설문, 오류 수정 정확도는 오류 수정 비율, 글쓰기 성과는 TCAP/WA 채점 기준으로 평가했습니다. 저자들은 설명형 피드백 집단이 설명에서 다룬 특정 과제에서 유의하게 높은 수정 정확도를 보였다고 보고했습니다. 전반적인 글쓰기 성과와 메타인지 인식에서는 집단 간 유의한 차이가 없었다고 설명합니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 연구자의 설명"
+        },
+        {
+          "title": "학습자와 교사의 활용 예시",
+          "body": "활용 예시 1. 중급 영어 학습자가 논증형 에세이 초안을 넣고, 수정할 부분과 그 이유를 설명해 달라고 요청합니다. 피드백을 읽고 해당 문장을 고쳐 수정본을 만듭니다. 활용 예시 2. 영어 교사가 학생의 논증형 글에서 한 문단을 골라 설명형 피드백을 받은 뒤, 학생에게 설명을 읽고 해당 부분을 다시 쓰게 합니다. 교사는 원문과 수정본을 대조해 설명에서 다룬 오류가 바로잡혔는지 확인합니다. 두 예시는 연구 설계를 바탕으로 구성했습니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "연구 결과와 외부 평가",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 제공 자료에서 확인되는 평가는 이란의 중급 영어 학습자 50명을 대상으로 5주간 진행한 연구의 저자 보고입니다. 실험 실시 날짜, 외부 사용자 댓글이나 토론, 이슈의 열림·해결 상태는 자료에서 확인되지 않습니다. arXiv 등록은 동료심사 통과를 뜻하지 않으며, 이 논문의 동료심사 여부도 미확인입니다. 독립적으로 같은 결과가 재현됐는지도 확인되지 않습니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "어떤 수업에 적용할 만한가",
+          "body": "자료에서 확인되는 사용 환경은 중급 영어 학습자가 논증형 에세이를 쓰고 ChatGPT의 자동 피드백을 받는 5주 과정입니다. 사용한 모델 버전, 접속 방식, 설치 요건, 별도 연구 도구의 라이선스, API 사용 여부와 비용은 미확인입니다. 연구 대상이 이란 학습자 50명으로 한정돼 다른 학습자 집단이나 장기 수업에서도 같은 결과가 나올지는 알 수 없습니다. 설명에서 다룬 오류를 고치는 연습을 설계하는 교사에게 참고가 되며, 장기적인 자기 점검 능력 향상을 판단하려면 추가 근거가 필요합니다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "ChatGPT의 설명형 피드백이 높인 특정 오류 수정 정확도",
+      "topic": "AI 영어 작문 피드백",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "논문 저자 초록 · 동료심사 여부 미확인",
+          "url": "https://arxiv.org/abs/2611.34956",
+          "kind": "creator"
+        }
+      ],
+      "reviewedAt": "2026-11-30T08:01:59.130Z"
+    },
+    {
+      "id": "bab523c7a7a5d624",
+      "category": "news",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "source": "Hacker News · Show HN",
+      "sourceKind": "community",
+      "channel": "information",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50684534",
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 43.9,
+        "components": {
+          "freshness": 41.2,
+          "communityAttention": 10.9,
+          "repeatPenalty": -8.2
+        },
+        "badge": "커뮤니티 소식",
+        "reasons": [
+          "커뮤니티 게시 41시간 경과",
+          "Hacker News · Show HN 발견 경로",
+          "Hacker News 30점 · 댓글 10개"
+        ],
+        "signals": [
+          {
+            "label": "커뮤니티 게시 41시간 경과",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
+          },
+          {
+            "label": "Hacker News · Show HN 발견 경로",
+            "url": "https://news.ycombinator.com/item?id=50684534"
+          },
+          {
+            "label": "Hacker News 30점 · 댓글 10개",
+            "url": "https://news.ycombinator.com/item?id=50684534"
+          }
+        ],
+        "growth": null,
+        "family": "베어메탈 LLM 추론",
+        "owner": "Hacker News · Show HN",
+        "repeated": true,
+        "independentCommunity": true
+      },
+      "name": null,
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": null,
+      "stars": null,
+      "likes": null,
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "publishedAt": "2026-11-29T02:49:46.000Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
+      "summary": "llm.asm은 Linux 없이 x86-64 CPU에서 Qwen3-0.6B를 실행하고 여러 차례 대화를 이어가는 실험용 운영체제다. 24KB는 운영체제 바이너리 크기이며, 모델 가중치는 별도로 메모리에 올린다. 부팅과 CPU 추론을 한 시스템에서 실험하거나 Linux의 llama.cpp와 실행 경로를 비교하려는 개발자에게 유용하다.",
+      "tags": [
+        "베어메탈 LLM 추론"
+      ],
+      "stats": [],
+      "signalLabel": "커뮤니티 소식",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "llm.asm은 Qwen3-0.6B를 실행하는 데 필요한 부팅, CPU 추론, 채팅 입출력을 x86-64 어셈블리로 구현한 프로젝트다. Linux에서 llama.cpp를 프로세스로 실행하는 구성과 달리, Multiboot 바이너리가 CPU 코어를 활성화하고 RAM에 올라간 Q8_0 모델 가중치를 직접 매핑한다. VGA 화면과 PS/2 키보드 또는 시리얼로 입력을 주고받으며, KV 캐시를 이용해 앞선 대화의 문맥을 이어간다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 공개한 부팅·추론 수치",
+          "body": "Tom’s Hardware가 인용한 2026년 11월 25일 공개 글에서 제작자 Alexey Fateev는 Multiboot 바이너리가 24,252바이트이고 부팅에 74~94ms가 걸렸다고 설명한다. 같은 AMD EPYC 7642에서 Q8_0 CPU 추론을 비교한 결과, 제작자는 4스레드에서 llm.asm이 초당 78.89토큰, Linux의 llama.cpp가 51.08토큰으로 약 54% 차이가 났다고 설명한다. 제작자가 공개한 16스레드 차이는 약 31%였다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 원문에서 밝힌 내용"
+        },
+        {
+          "title": "실제 활용",
+          "body": "공개 사례에서 제작자는 디스크를 붙이지 않은 2GiB Proxmox VM을 부팅하고, 채팅 프롬프트에 질문을 넣어 RAM에서 응답을 생성했다. 제작자는 프롬프트가 뜨기까지 5초 미만, 응답 생성은 초당 78토큰이었다고 설명한다. 활용 예시로, 추론 엔진 개발자는 동일한 Q8_0 가중치와 프롬프트를 두 실행 환경에 입력하고 스레드 수별로 llm.asm과 Linux의 llama.cpp를 실행해 응답 생성 속도를 비교할 수 있다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "2026년 11월 29일 수집 시점에 Hacker News의 Show HN 게시물은 게시 약 6시간 만에 23점과 댓글 7개를 기록했다. 해당 자료에는 댓글 본문이 없어 구체적인 반응은 미확인이다. Tom’s Hardware에 제시된 포럼 댓글 1건은 운영체제 오버헤드만으로 54% 차이를 설명할 수 있는지 의문을 제기했다. 댓글 작성일과 이슈의 열림·해결 상태는 미확인이다. 속도 수치는 제작자 벤치마크이며, 독립적인 사용자 평가를 충분히 확보하지 못했습니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "Tom’s Hardware에 따르면 소스는 MIT 라이선스로 공개됐고 BIOS·UEFI 겸용 ISO 빌더와 Proxmox 설정 가이드가 제공된다. x86-64에서 부팅하거나 Linux용 ELF를 실행할 수 있다. 공개된 로컬 추론 절차에는 외부 API 호출이 없으며, 별도 API 제공 여부와 요금은 미확인이다. Q8_0 가중치는 제작자 설명 기준 614MiB이며, 2GiB는 VM 시연 환경으로 최소 요구량은 미확인이다. 공개 시연은 Qwen3-0.6B에 한정돼 이 모델로 부팅과 CPU 추론을 실험하려는 개발자에게 적합하다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "24KB 운영체제로 Qwen3를 직접 실행한다",
+      "topic": "베어메탈 LLM 추론",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+          "kind": "reporting"
+        },
+        {
+          "id": "s2",
+          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
+          "url": "https://news.ycombinator.com/item?id=50684534",
+          "kind": "community"
+        }
+      ],
+      "reviewedAt": "2026-11-29T08:00:58.643Z"
+    },
+    {
       "id": "b03e856411c0697d",
       "category": "project",
       "title": "jingyaogong/minimind",
@@ -782,31 +937,31 @@
       "datePrecision": null,
       "selection": {
         "version": "momentum-v2",
-        "score": 51,
+        "score": 40.9,
         "components": {
-          "dailyAttention": 20.7,
-          "measuredVelocity": 21.9,
+          "dailyAttention": 23,
+          "measuredVelocity": 21.1,
           "freshness": 0,
-          "activity": 4.5,
+          "activity": 4.3,
           "earlyDiscovery": 0,
           "totalAttention": 3.9,
           "curationPenalty": 0,
           "communityAttention": 0,
-          "repeatPenalty": 0
+          "repeatPenalty": -11.3
         },
         "badge": "단기 관심 증가",
         "reasons": [
-          "GitHub 오늘 별 +353개",
-          "별 +283개 / 7.9시간 · 시간당 36개",
+          "GitHub 오늘 별 +683개",
+          "별 +346개 / 11.1시간 · 시간당 31.2개",
           "최근 7일 내 코드 변경 관측"
         ],
         "signals": [
           {
-            "label": "GitHub 오늘 별 +353개",
+            "label": "GitHub 오늘 별 +683개",
             "url": "https://github.com/trending?since=daily"
           },
           {
-            "label": "별 +283개 / 7.9시간 · 시간당 36개",
+            "label": "별 +346개 / 11.1시간 · 시간당 31.2개",
             "url": "https://github.com/jingyaogong/minimind"
           },
           {
@@ -816,17 +971,17 @@
         ],
         "growth": {
           "metric": "stars",
-          "baselineAt": "2026-11-30T00:08:25.575Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 72964,
-          "current": 73247,
-          "delta": 283,
-          "hours": 7.9,
-          "perHour": 36
+          "baselineAt": "2026-11-30T08:00:21.692Z",
+          "observedAt": "2026-11-30T19:05:47.522Z",
+          "baseline": 73247,
+          "current": 73593,
+          "delta": 346,
+          "hours": 11.1,
+          "perHour": 31.2
         },
         "family": "학습·데이터",
         "owner": "jingyaogong",
-        "repeated": false,
+        "repeated": true,
         "independentCommunity": false
       },
       "name": "jingyaogong/minimind",
@@ -837,11 +992,11 @@
       "discoveryTopic": null,
       "pipelineTag": null,
       "pushedAt": "2026-11-26T08:55:11Z",
-      "stars": 73247,
+      "stars": 73593,
       "likes": null,
       "url": "https://github.com/jingyaogong/minimind",
       "publishedAt": "2024-07-27T04:34:12Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
       "summary": "MiniMind는 소형 언어 모델의 구조와 학습 코드를 공개한 Python 프로젝트입니다. LLM을 공부하는 개발자와 학생은 PyTorch 코드로 사전학습과 지시 미세조정을 차례로 실행하고, 만든 가중치로 응답을 생성하며 각 단계의 역할을 익힐 수 있습니다.",
       "tags": [
         "소형 언어 모델 학습"
@@ -849,12 +1004,12 @@
       "stats": [
         {
           "label": "오늘",
-          "value": 353,
+          "value": 683,
           "suffix": " stars"
         },
         {
           "label": "전체",
-          "value": 73247,
+          "value": 73593,
           "suffix": " stars"
         }
       ],
@@ -946,186 +1101,115 @@
       "reviewedAt": "2026-11-30T08:03:49.264Z"
     },
     {
-      "id": "05870a7b5a7e3cff",
-      "category": "project",
-      "title": "elementalsouls/Claude-BugHunter",
-      "source": "GitHub",
-      "sourceKind": "official",
-      "channel": "information",
-      "discoveryUrl": null,
+      "id": "2a5312629fec389d",
+      "category": "news",
+      "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+      "source": "arXiv",
+      "sourceKind": "paper",
+      "channel": "research",
+      "discoveryUrl": "https://arxiv.org/abs/2611.34954",
       "primaryUrl": null,
       "releaseDate": null,
       "datePrecision": null,
       "selection": {
         "version": "momentum-v2",
-        "score": 49,
+        "score": 47.9,
         "components": {
-          "dailyAttention": 25,
-          "measuredVelocity": 25.6,
-          "freshness": 0,
-          "activity": 7.8,
-          "earlyDiscovery": 0,
-          "totalAttention": 3.6,
-          "curationPenalty": 0,
+          "freshness": 59.2,
           "communityAttention": 0,
-          "repeatPenalty": -13
+          "repeatPenalty": -11.3
         },
-        "badge": "단기 관심 증가",
+        "badge": "논문·연구",
         "reasons": [
-          "GitHub 오늘 별 +1,221개",
-          "별 +524개 / 7.9시간 · 시간당 66.6개",
-          "최근 7일 내 코드 변경 관측"
+          "연구 논문 15시간 경과",
+          "논문 등록은 동료심사 통과를 뜻하지 않음"
         ],
         "signals": [
           {
-            "label": "GitHub 오늘 별 +1,221개",
-            "url": "https://github.com/trending?since=daily"
+            "label": "연구 논문 15시간 경과",
+            "url": "https://arxiv.org/abs/2611.34954"
           },
           {
-            "label": "별 +524개 / 7.9시간 · 시간당 66.6개",
-            "url": "https://github.com/elementalsouls/claude-bughunter"
-          },
-          {
-            "label": "최근 7일 내 코드 변경 관측",
-            "url": "https://github.com/elementalsouls/claude-bughunter"
+            "label": "논문 등록은 동료심사 통과를 뜻하지 않음",
+            "url": "https://arxiv.org/abs/2611.34954"
           }
         ],
-        "growth": {
-          "metric": "stars",
-          "baselineAt": "2026-11-30T00:08:25.575Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 28560,
-          "current": 29084,
-          "delta": 524,
-          "hours": 7.9,
-          "perHour": 66.6
-        },
-        "family": "AI 보안 점검",
-        "owner": "elementalsouls",
+        "growth": null,
+        "family": "추론·인프라",
+        "owner": "arXiv",
         "repeated": true,
         "independentCommunity": false
       },
-      "name": "elementalsouls/Claude-BugHunter",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
+      "name": null,
+      "topics": [],
       "discoveryTopic": null,
       "pipelineTag": null,
-      "pushedAt": "2026-11-30T04:30:51Z",
-      "stars": 29084,
+      "pushedAt": null,
+      "stars": null,
       "likes": null,
-      "url": "https://github.com/elementalsouls/claude-bughunter",
-      "publishedAt": "2026-05-05T11:22:32Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "Claude-BugHunter는 공개 취약점 보고서에서 정리한 분야별 지침과 검증·보고 양식을 Claude Code에 추가하는 스킬 묶음입니다. 자체 웹 앱과 API를 점검하는 개발자나 보안팀이 검토 결과를 분류하고, 민감정보를 가린 증빙과 함께 수정 담당자에게 전달하는 데 활용할 수 있습니다.",
+      "url": "https://arxiv.org/abs/2611.34954",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
+      "summary": "TRACE는 여러 도구를 쓰는 LLM 에이전트에서 현재 요청에 필요한 도구 스키마만 골라 KV 캐시에 담는 연구 기법입니다. 작업 성공률 손실을 기준으로 남길 도구 수를 보정하므로, 도구가 많은 에이전트의 추론 인프라를 운영하는 팀이 캐시 절감과 성공률 사이의 균형을 판단하는 데 도움이 됩니다.",
       "tags": [
-        "AI 보안 점검"
+        "에이전트 추론 캐시 최적화"
       ],
-      "stats": [
-        {
-          "label": "오늘",
-          "value": 1221,
-          "suffix": " stars"
-        },
-        {
-          "label": "전체",
-          "value": 29084,
-          "suffix": " stars"
-        }
-      ],
-      "signalLabel": "단기 관심 증가",
+      "stats": [],
+      "signalLabel": "논문·연구",
       "slides": [
         {
-          "title": "검토 주제에 맞는 지침을 불러옵니다",
-          "body": "Claude-BugHunter는 공개 취약점 보고서에서 얻은 지식과 보안 검토 절차를 Claude Code에 추가하는 스킬 묶음입니다. 일반적인 보안 프롬프트 하나에 모든 지침을 담는 방식과 달리, 사용자가 자연어로 작업을 설명하면 관련 스킬을 불러옵니다. 웹 앱과 API 등 인터넷에 노출된 시스템을 중심으로 검토 방법, 제보 전 확인 항목, 증빙의 민감정보 가리기, 보고서 작성 양식을 제공합니다.",
+          "title": "현재 요청에 필요한 도구만 캐시에 담는다",
+          "body": "LLM 에이전트는 호출할 도구를 고르기 위해 도구 이름과 인자 형식이 담긴 스키마를 입력에 받습니다. 도구가 많아지면 이번 요청에서 쓰지 않을 스키마도 KV 캐시를 차지합니다. TRACE는 요청마다 도구 관련도 순위를 매겨 상위 스키마만 프리필 단계에서 캐시에 담습니다. 기존 압축 방식이 퍼플렉서티 같은 대리 지표에 맞춰 조정되는 경우가 많다는 점에 착안해, TRACE는 작업 성공률 손실을 기준으로 남길 도구 수를 보정합니다.",
           "evidenceIds": [
-            "s1",
-            "s2"
+            "s1"
           ],
           "eyebrow": "01 / 무엇인가요"
         },
         {
-          "title": "제작자가 공개한 스킬과 보고서 자료",
-          "body": "제작자 Sachin Sharma는 핵심 취약점 유형 24개를 다루는 공개 보고서 패턴 681개를 정리했으며, 그중 608개에는 개별 출처를 달아 추적할 수 있다고 설명합니다. README는 스킬 85개와 슬래시 명령 16개를 제공한다고 소개합니다. 제작자가 강조하는 보고 기능에는 제출 전 일곱 가지 질문으로 허용 범위와 인정되는 영향 등을 점검하는 절차와 Bugcrowd의 VRT를 참고해 심각도를 정리하는 양식이 포함됩니다.",
+          "title": "저자가 보고한 벤치마크 결과",
+          "body": "저자는 Berkeley Function Calling 벤치마크에서 턴마다 약 28개 도구가 제시됐고 정답 호출에 쓰인 도구는 평균 1.7개였다고 설명합니다. 저자에 따르면 성공률이 3~5%p 낮아지는 설정에서 기본 프리픽스의 17%, 긴 컨텍스트 프리픽스의 25%를 유지했습니다. 또 위험 예산 α=0.10을 적용한 컨포멀 보정에서 네 가지 모델·컨텍스트 조합 모두 압축 설정이 선택됐으며, 스키마 제거만으로 프리픽스 크기가 3.9~6.2배 줄었다고 보고합니다.",
           "evidenceIds": [
-            "s1",
-            "s2"
+            "s1"
           ],
-          "eyebrow": "02 / 제작자의 설명"
+          "eyebrow": "02 / 연구자의 설명"
         },
         {
-          "title": "자체 코드 검토와 증빙 정리에 쓰는 두 가지 예",
-          "body": "활용 예시 1. 자체 API를 관리하는 개발자가 코드와 검토 범위를 입력하고 OWASP Top 10 관점의 방어적 리뷰를 요청합니다. 의심 항목과 수정 방향을 정리해 코드 리뷰에 활용할 수 있습니다. 활용 예시 2. 보안팀 담당자가 이미 확인한 결함의 메모와 스크린샷을 입력합니다. 증빙에서 쿠키와 개인정보를 가리고 확인된 영향을 보고서 양식에 정리해 수정 담당자에게 전달할 초안을 만들 수 있습니다.",
+          "title": "도구가 많은 에이전트에서 쓰는 법",
+          "body": "활용 예시 ① 고객지원 에이전트 운영자가 ‘주문 배송 상태를 알려줘’라는 요청을 받으면, TRACE가 등록된 도구의 관련도를 매겨 배송 조회처럼 순위가 높은 도구의 스키마를 캐시에 담습니다. 계정 관리처럼 순위가 낮은 스키마가 빠지면 프리픽스가 짧아집니다.\n활용 예시 ② 추론 인프라 담당자가 긴 대화와 도구 목록이 포함된 요청에서 허용할 성공률 손실 수준을 정하면, TRACE는 보정 결과에 따라 남길 도구 수를 선택합니다. 결과는 선택된 스키마만 반영한 프리픽스입니다. 두 예시는 논문 방법을 적용한 가상 시나리오입니다.",
           "evidenceIds": [
-            "s2"
+            "s1"
           ],
           "eyebrow": "03 / 어디에 쓰나요"
         },
         {
-          "title": "공개 이슈 두 건이 짚은 문서와 증빙의 빈틈",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 11월 30일 수집 당시 공개 이슈 표본 두 건은 모두 열려 있었습니다. 11월 29일 기여자가 올린 #312는 취약점 분류 세 개에서 보고서 수치를 개별 인용으로 검증하기 어렵다고 지적했고, 댓글은 1개였습니다. 11월 30일 저장소 소속 표시가 없는 작성자의 #318은 PDF 메타데이터, 숨은 유니코드, MCP 설정의 검사를 보강하자고 제안했고, 댓글은 0개였습니다. README의 현장 검증은 제작자 설명이며, 제공 자료에서 정량 벤치마크는 확인되지 않습니다.",
+          "title": "저자 실험과 독립 평가는 어디까지인가",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 11월 30일 수집 자료에는 별도로 확인할 이슈·댓글·토론 표본이 없어 게시 날짜나 해결 상태도 확인할 수 없습니다. 저자 실험에서는 정답 호출에 쓰이지 않는 도구 스키마를 프리필에서 제거했을 때 성공률이 거의 유지됐지만, 같은 수의 도구를 무작위로 제거하자 성공률이 크게 떨어졌습니다. 이는 저자의 벤치마크 관찰입니다. arXiv 등록은 동료심사 통과를 뜻하지 않습니다.",
           "evidenceIds": [
-            "s2",
-            "s3",
-            "s4"
+            "s1"
           ],
           "eyebrow": "04 / 평가와 반응"
         },
         {
-          "title": "설치 환경과 라이선스로 보는 도입 조건",
-          "body": "README는 Claude Code 플러그인 설치와 macOS·Linux·Windows에서의 파일 복사 설치를 안내합니다. 스킬 지식은 OpenCode와 Codex CLI 등에서도 불러올 수 있다고 설명하며, 슬래시 명령은 Claude Code 전용입니다. 저장소는 MIT로 표시되고 방법론과 문서에는 CC BY 4.0이 안내됩니다. HackerOne API 자격 증명은 비공개 프로그램과 본인 보고서를 읽을 때 필요하며, 모델 API 비용은 제공 자료에서 미확인입니다. 내부 Active Directory 진단은 작업 범위에서 제외돼 있어, 자체 웹 앱과 API의 코드 검토 및 보고 절차를 표준화하려는 팀에 맞습니다.",
+          "title": "스키마 비중이 크고 성공률을 측정할 수 있다면",
+          "body": "TRACE는 프리필 전에 도구 스키마를 선택할 수 있는 추론 환경에서 적용을 검토할 만합니다. 도구 스키마가 프리픽스의 큰 비중을 차지하고 작업 성공률을 측정할 수 있는 팀에 특히 적합합니다. 실험 결과는 Berkeley Function Calling 벤치마크의 네 가지 모델·컨텍스트 조합에 한정되며, 운영 환경의 지연 시간과 비용 절감 폭은 주어진 자료에서 확인되지 않습니다. 지원 런타임과 하드웨어, 코드 공개 여부, 설치 절차, 라이선스, API 필요 여부와 비용도 미확인입니다.",
           "evidenceIds": [
-            "s1",
-            "s2"
+            "s1"
           ],
           "eyebrow": "05 / 도입 전 확인"
         }
       ],
       "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "Claude Code에 보안 검토와 보고 기능을 더하는 스킬",
-      "topic": "AI 보안 점검",
+      "headline": "도구 관련도로 에이전트의 KV 캐시를 줄이는 TRACE",
+      "topic": "에이전트 추론 캐시 최적화",
       "evidence": [
         {
           "id": "s1",
-          "label": "저장소 공식 정보",
-          "url": "https://github.com/elementalsouls/claude-bughunter",
-          "kind": "official"
-        },
-        {
-          "id": "s2",
-          "label": "제작자 README",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/README.md",
+          "label": "논문 저자 초록 · 동료심사 여부 미확인",
+          "url": "https://arxiv.org/abs/2611.34954",
           "kind": "creator"
-        },
-        {
-          "id": "s3",
-          "label": "공개 이슈 #318",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter/issues/318",
-          "kind": "user-report"
-        },
-        {
-          "id": "s4",
-          "label": "공개 이슈 #312",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter/issues/312",
-          "kind": "user-report"
         }
       ],
-      "reviewedAt": "2026-11-30T08:04:19.139Z"
+      "reviewedAt": "2026-11-30T08:01:32.724Z"
     },
     {
       "id": "11418a0ccfe2dccc",
@@ -1140,31 +1224,31 @@
       "datePrecision": null,
       "selection": {
         "version": "momentum-v2",
-        "score": 53.5,
+        "score": 42.4,
         "components": {
-          "dailyAttention": 23.2,
-          "measuredVelocity": 19.2,
+          "dailyAttention": 22.2,
+          "measuredVelocity": 20.4,
           "freshness": 0,
           "activity": 8,
           "earlyDiscovery": 0,
           "totalAttention": 3.2,
           "curationPenalty": 0,
           "communityAttention": 0,
-          "repeatPenalty": 0
+          "repeatPenalty": -11.3
         },
         "badge": "단기 관심 증가",
         "reasons": [
-          "GitHub 오늘 별 +715개",
-          "별 +179개 / 7.9시간 · 시간당 22.8개",
+          "GitHub 오늘 별 +539개",
+          "별 +309개 / 11.1시간 · 시간당 27.9개",
           "최근 7일 내 코드 변경 관측"
         ],
         "signals": [
           {
-            "label": "GitHub 오늘 별 +715개",
+            "label": "GitHub 오늘 별 +539개",
             "url": "https://github.com/trending?since=daily"
           },
           {
-            "label": "별 +179개 / 7.9시간 · 시간당 22.8개",
+            "label": "별 +309개 / 11.1시간 · 시간당 27.9개",
             "url": "https://github.com/mjmirza/app-store-compliance"
           },
           {
@@ -1174,17 +1258,17 @@
         ],
         "growth": {
           "metric": "stars",
-          "baselineAt": "2026-11-30T00:08:25.575Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 9177,
-          "current": 9356,
-          "delta": 179,
-          "hours": 7.9,
-          "perHour": 22.8
+          "baselineAt": "2026-11-30T08:00:21.692Z",
+          "observedAt": "2026-11-30T19:05:47.522Z",
+          "baseline": 9356,
+          "current": 9665,
+          "delta": 309,
+          "hours": 11.1,
+          "perHour": 27.9
         },
         "family": "에이전트·개발",
         "owner": "mjmirza",
-        "repeated": false,
+        "repeated": true,
         "independentCommunity": false
       },
       "name": "mjmirza/app-store-compliance",
@@ -1212,12 +1296,12 @@
       ],
       "discoveryTopic": null,
       "pipelineTag": null,
-      "pushedAt": "2026-11-30T07:41:44Z",
-      "stars": 9356,
+      "pushedAt": "2026-11-30T19:01:48Z",
+      "stars": 9665,
       "likes": null,
       "url": "https://github.com/mjmirza/app-store-compliance",
       "publishedAt": "2026-06-06T11:29:45Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
       "summary": "App Store Compliance Playbook은 iOS·Android 앱의 심사 반려 패턴을 정리하고 프로젝트를 검사하는 제출 전 점검 도구다. 모바일 개발팀은 코드와 설정에서 수정할 항목을 찾고, 출시 담당자는 체크리스트로 계정과 스토어 등록 정보를 확인할 수 있다.",
       "tags": [
         "모바일 앱 심사 대응"
@@ -1225,12 +1309,12 @@
       "stats": [
         {
           "label": "오늘",
-          "value": 715,
+          "value": 539,
           "suffix": " stars"
         },
         {
           "label": "전체",
-          "value": 9356,
+          "value": 9665,
           "suffix": " stars"
         }
       ],
@@ -1328,569 +1412,6 @@
       "reviewedAt": "2026-11-30T08:04:51.507Z"
     },
     {
-      "id": "3de4f9f7cae59f11",
-      "category": "project",
-      "title": "sol1560/Captae",
-      "source": "GitHub",
-      "sourceKind": "official",
-      "channel": "information",
-      "discoveryUrl": null,
-      "primaryUrl": null,
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 52.6,
-        "components": {
-          "dailyAttention": 0,
-          "measuredVelocity": 19.5,
-          "freshness": 15.5,
-          "activity": 8,
-          "earlyDiscovery": 7.1,
-          "totalAttention": 2.5,
-          "curationPenalty": 0,
-          "communityAttention": 0,
-          "repeatPenalty": 0
-        },
-        "badge": "단기 관심 증가",
-        "reasons": [
-          "별 +971개 / 40.5시간 · 시간당 24개",
-          "공개 4일 이내 신규 프로젝트",
-          "최근 7일 내 코드 변경 관측"
-        ],
-        "signals": [
-          {
-            "label": "별 +971개 / 40.5시간 · 시간당 24개",
-            "url": "https://github.com/sol1560/captae"
-          },
-          {
-            "label": "공개 4일 이내 신규 프로젝트",
-            "url": "https://github.com/sol1560/captae"
-          },
-          {
-            "label": "최근 7일 내 코드 변경 관측",
-            "url": "https://github.com/sol1560/captae"
-          }
-        ],
-        "growth": {
-          "metric": "stars",
-          "baselineAt": "2026-11-28T15:28:10.916Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 395,
-          "current": 1366,
-          "delta": 971,
-          "hours": 40.5,
-          "perHour": 24
-        },
-        "family": "비전·멀티모달",
-        "owner": "sol1560",
-        "repeated": false,
-        "independentCommunity": false
-      },
-      "name": "sol1560/Captae",
-      "topics": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust",
-        "tauri",
-        "video-downloader",
-        "yt-dlp"
-      ],
-      "discoveryTopic": "mcp",
-      "pipelineTag": null,
-      "pushedAt": "2026-11-30T07:29:57Z",
-      "stars": 1366,
-      "likes": null,
-      "url": "https://github.com/sol1560/captae",
-      "publishedAt": "2026-11-26T17:28:47Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "Captae는 웹 영상과 오디오를 내려받아 내 컴퓨터에서 정리하는 오픈소스 앱입니다. 영상 편집자나 콘텐츠 조사자는 자막 속 발언으로 자료를 찾고, 자막이 없는 영상은 로컬에서 전사할 수 있습니다. Claude Desktop이나 Cursor를 연결하면 자연어로 보관 자료를 검색하거나 변환할 수 있습니다.",
-      "tags": [
-        "AI 연동 미디어 관리"
-      ],
-      "stats": [
-        {
-          "label": "Stars",
-          "value": 1366
-        },
-        {
-          "label": "Rust",
-          "value": 172,
-          "suffix": " forks"
-        }
-      ],
-      "signalLabel": "단기 관심 증가",
-      "slides": [
-        {
-          "title": "무엇인가",
-          "body": "Captae에 링크를 붙여넣거나 브라우저 확장에서 영상 옆 다운로드 버튼을 누르면, 받은 파일이 내 컴퓨터의 자료실에 자동으로 등록됩니다. 웹 영상 다운로드에는 yt-dlp를 사용하며 HLS 스트림과 미디어 파일의 직접 링크도 처리합니다. 다운로드 도구에 자막 검색이 되는 자료실을 결합한 점이 특징입니다. MCP를 연결한 AI 어시스턴트도 같은 자료실에서 제목·태그·자막을 검색하거나 파일 변환을 요청할 수 있습니다.",
-          "evidenceIds": [
-            "s1",
-            "s2"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "제작자가 강조한 기능",
-          "body": "제작자는 다운로드 전에 해상도별 파일 크기를 확인하고, 재생목록이나 영상이 여러 개 달린 게시물에서 필요한 항목을 골라 받을 수 있다고 설명합니다. 자막이 없는 영상은 faster-whisper로 오디오를 업로드하지 않고 자막과 전사문을 만든다고 안내합니다. 전사문과 주요 장면을 클립보드에 복사해 AI 대화에 붙여넣는 기능도 소개합니다. MCP는 기능별로 끌 수 있으며 호출 내역이 기록된다고 설명합니다.",
-          "evidenceIds": [
-            "s2"
-          ],
-          "eyebrow": "02 / 제작자의 설명"
-        },
-        {
-          "title": "실제 활용",
-          "body": "활용 예시 1. 영상 편집자가 다운로드 권한이 있는 YouTube 인터뷰 링크와 시작·종료 시각을 입력합니다. Captae는 지정 구간을 받아 자료실에 저장합니다. 프레임 단위로 경계를 맞춰야 하면 정밀 자르기를 켤 수 있으며, 이때는 재인코딩이 필요합니다. 활용 예시 2. 콘텐츠 조사자가 저장한 발표 영상에 자막이 없으면 로컬 전사를 실행합니다. 이후 발표자가 쓴 표현을 자료실에서 검색해 관련 영상을 다시 찾을 수 있습니다.",
-          "evidenceIds": [
-            "s2"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "평가와 반응",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 제공된 외부 사용자 이슈는 2건이며, 2026년 11월 30일 수집 당시 모두 열려 있었습니다. 11월 28일 #3 작성자는 영상 한 건을 내려받았다는 긍정적 반응을 제목에 남겼고, 본문에는 모델 다운로드 실패와 aria2 관련 문의를 적었습니다. 11월 29일 #4 작성자는 GUI에서 구간 다운로드를 요청했습니다. 수집된 README에는 해당 기능이 안내되어 있으며, 이슈가 해결됐는지는 미확인입니다. 제공 자료에는 공식 벤치마크도 없습니다.",
-          "evidenceIds": [
-            "s2",
-            "s3",
-            "s4"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "도입 판단",
-          "body": "macOS 12 이상(Apple Silicon), Windows 10·11(x64), Linux(x86_64, deb 또는 AppImage)를 지원합니다. Windows 설치 프로그램은 서명되지 않았으며, 브라우저 확장은 개발자 모드에서 수동으로 설치해야 하고 Firefox와 Safari에서는 지원되지 않습니다. Captae 자체 코드는 AGPL-3.0-or-later입니다. AI 분류에 외부 API를 쓰려면 사용자 키가 필요하며 요금은 자료에서 미확인입니다. DRM 보호 콘텐츠는 다운로드할 수 없어, 저장 권한이 있는 영상의 자막과 구간을 반복해서 찾아 쓰는 작업에 적합합니다.",
-          "evidenceIds": [
-            "s1",
-            "s2"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "영상 저장부터 자막 검색까지 이어주는 Captae",
-      "topic": "AI 연동 미디어 관리",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "저장소 공식 정보",
-          "url": "https://github.com/sol1560/captae",
-          "kind": "official"
-        },
-        {
-          "id": "s2",
-          "label": "제작자 README",
-          "url": "https://github.com/sol1560/Captae/blob/main/README.md",
-          "kind": "creator"
-        },
-        {
-          "id": "s3",
-          "label": "공개 이슈 #4",
-          "url": "https://github.com/sol1560/Captae/issues/4",
-          "kind": "user-report"
-        },
-        {
-          "id": "s4",
-          "label": "공개 이슈 #3",
-          "url": "https://github.com/sol1560/Captae/issues/3",
-          "kind": "user-report"
-        }
-      ],
-      "reviewedAt": "2026-11-30T08:05:19.180Z"
-    },
-    {
-      "id": "fb828fc93bb9d0c8",
-      "category": "model",
-      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "source": "Hugging Face",
-      "sourceKind": "official",
-      "channel": "information",
-      "discoveryUrl": null,
-      "primaryUrl": null,
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 48.9,
-        "components": {
-          "nativeTrend": 29.7,
-          "freshness": 12,
-          "measuredVelocity": 14.9,
-          "totalAttention": 3.2,
-          "communityAttention": 0,
-          "repeatPenalty": -10.9
-        },
-        "badge": "단기 관심 증가",
-        "reasons": [
-          "Hugging Face 트렌딩 2위 관측",
-          "좋아요 +39개 / 7.9시간",
-          "공개 6일 이내 모델"
-        ],
-        "signals": [
-          {
-            "label": "Hugging Face 트렌딩 2위 관측",
-            "url": "https://huggingface.co/models?sort=trending"
-          },
-          {
-            "label": "좋아요 +39개 / 7.9시간",
-            "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
-          },
-          {
-            "label": "공개 6일 이내 모델",
-            "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
-          }
-        ],
-        "growth": {
-          "metric": "likes",
-          "baselineAt": "2026-11-30T00:08:25.575Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 857,
-          "current": 896,
-          "delta": 39,
-          "hours": 7.9,
-          "perHour": 5
-        },
-        "family": "추론·인프라",
-        "owner": "prism-ml",
-        "repeated": true,
-        "independentCommunity": false
-      },
-      "name": null,
-      "topics": [
-        "llama.cpp",
-        "gguf",
-        "ternary",
-        "2-bit",
-        "llama-cpp",
-        "cuda",
-        "metal",
-        "on-device",
-        "hybrid-attention",
-        "agentic",
-        "tool-calling",
-        "speculative-decoding",
-        "mtp",
-        "prismml",
-        "bonsai",
-        "text-generation",
-        "base_model:Qwen/Qwen3.8-27B",
-        "base_model:quantized:Qwen/Qwen3.8-27B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "discoveryTopic": null,
-      "pipelineTag": "text-generation",
-      "pushedAt": null,
-      "stars": null,
-      "likes": 896,
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "publishedAt": "2026-11-24T16:32:20.000Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "Ternary Bonsai 2.5 27B는 Qwen3.8-27B를 삼진 가중치로 압축해 llama.cpp에서 실행할 수 있게 공개한 GGUF 모델입니다. 여러 단계에 걸쳐 도구를 호출하거나 코드를 수정하는 에이전트를 자체 장비에서 운영하려는 개발자에게 유용합니다. 실행 환경에 따라 호환되는 파일 형식이 달라집니다.",
-      "tags": [
-        "온디바이스 에이전트 모델"
-      ],
-      "stats": [
-        {
-          "label": "Downloads",
-          "value": 554366
-        },
-        {
-          "label": "Likes",
-          "value": 896
-        }
-      ],
-      "signalLabel": "단기 관심 증가",
-      "slides": [
-        {
-          "title": "27B 에이전트 모델을 작은 파일로",
-          "body": "Ternary Bonsai 2.5 27B는 여러 단계의 도구 호출과 코딩을 처리하는 모델을 자체 장비에서 구동하기 위해 가중치 저장 용량을 줄였습니다. Qwen3.8-27B의 하이브리드 어텐션 구조를 유지하면서, 가중치를 블록 단위로 회전한 뒤 −1, 0, +1 세 값으로 표현합니다. 가중치 128개마다 FP16 스케일 하나를 공유하며, 촘촘하게 저장하는 PTQ1_0 파일은 가중치당 1.76비트로 5.93GB입니다. 다른 저비트 GGUF 빌드와 구분되는 부분은 이 삼진 표현과 실행 중 적용하는 회전 변환입니다.",
-          "evidenceIds": [
-            "s1",
-            "s2"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "제작자가 측정한 도구 호출과 코딩",
-          "body": "Prism ML은 같은 추론 설정인 `xhigh`에서 도구 호출 벤치마크 5종의 평균이 77.2로, FP16 원본의 77.7에 근접했다고 설명합니다. 세부 항목인 BFCL v4에서는 FP16보다 3.6점 낮았습니다. 에이전트 코딩 벤치마크 3종의 평균은 54.2로 FP16의 60.5 대비 약 90%였다고 보고했습니다. 여러 토큰을 미리 예측하는 MTP 변형은 제작자가 측정한 NVIDIA GPU 환경에서 토큰 생성 속도가 1.5~1.8배였다고 설명합니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "02 / 제작자의 설명"
-        },
-        {
-          "title": "상담 요청 처리와 코드 수정에 활용",
-          "body": "활용 예시 1. 고객지원팀이 모의 고객의 예약 변경 요청과 테스트용 조회·변경 함수를 입력합니다. 에이전트는 예약을 조회하고 필요한 조건을 대화로 확인한 뒤 변경 함수를 호출해 처리 결과를 안내합니다. 제작자의 τ²-Bench와 τ³-Bench는 이런 다단계 상담과 도구 호출을 평가합니다. 활용 예시 2. 개발자가 버그 설명과 코드 저장소를 주고 에이전트에 파일·터미널 도구를 연결합니다. 에이전트는 관련 코드를 찾아 수정하고 테스트를 실행한 뒤 변경 사항과 실행 결과를 정리합니다.",
-          "evidenceIds": [
-            "s1"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "외부 사용자가 올린 실행 기록",
-          "body": "Hugging Face 사용자 토론 4건은 2026년 11월 28~29일에 올라왔고, 수집 시점에 모두 열려 있었습니다. 제목 기준으로 RTX 2060 SUPER 8GB에서 MTP·57K 문맥·2비트 V 캐시로 초당 57토큰을 기록했다는 글과, M2 Pro 16GB에서 Metal 관련 수정 후 MTP로 초당 14.5토큰이 15.3~15.8토큰으로 늘었다는 글이 있었습니다. 채굴용 카드로 코딩 에이전트 30개를 구동했다는 글과 YaRN·LongRoPE로 문맥 확장을 요청한 글도 있었습니다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다. 도구 호출과 코딩 점수는 제작자 벤치마크입니다.",
-          "evidenceIds": [
-            "s1",
-            "s3",
-            "s4",
-            "s5",
-            "s6"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "도입 전 확인할 실행 환경",
-          "body": "Apache 2.0으로 공개됐으며, GGUF 파일과 호환되는 llama.cpp 바이너리가 있으면 로컬에서 실행할 수 있습니다. `Q2_0`은 기본 llama.cpp b11556 이상이 필요하며, 이전 빌드에서는 경고 없이 비정상 출력을 낼 수 있습니다. `PTQ1_0`과 `PQ2_0`은 Prism ML 포크가 필요합니다. NVIDIA CUDA와 Apple Metal, CPU 실행이 안내돼 있고 이미지 입력에는 별도 `mmproj`가 필요합니다. GPU 메모리가 빠듯한 단일 요청 서버에서는 `-np 1`로 슬롯을 제한할 수 있습니다. 로컬 실행에 유료 API는 필요 없으며, 호스팅 API 요금과 설정별 최소 메모리는 자료에서 미확인입니다. 런타임과 메모리 설정을 관리할 수 있는 자체 운영팀에 적합합니다.",
-          "evidenceIds": [
-            "s1",
-            "s2"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "도구를 호출하는 27B 모델을 5.93GB로 압축",
-      "topic": "온디바이스 에이전트 모델",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "모델 제작자 설명",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/blob/main/README.md",
-          "kind": "creator"
-        },
-        {
-          "id": "s2",
-          "label": "모델 공개 정보",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "kind": "official"
-        },
-        {
-          "id": "s3",
-          "label": "모델 토론 #28",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/28",
-          "kind": "user-report"
-        },
-        {
-          "id": "s4",
-          "label": "모델 토론 #27",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/27",
-          "kind": "user-report"
-        },
-        {
-          "id": "s5",
-          "label": "모델 토론 #26",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/26",
-          "kind": "user-report"
-        },
-        {
-          "id": "s6",
-          "label": "모델 토론 #25",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/discussions/25",
-          "kind": "user-report"
-        }
-      ],
-      "reviewedAt": "2026-11-30T08:05:50.528Z"
-    },
-    {
-      "id": "13d84a0fbee44558",
-      "category": "project",
-      "title": "alesha-pro/llm.asm",
-      "source": "GitHub",
-      "sourceKind": "official",
-      "channel": "information",
-      "discoveryUrl": null,
-      "primaryUrl": null,
-      "releaseDate": null,
-      "datePrecision": null,
-      "selection": {
-        "version": "momentum-v2",
-        "score": 36.6,
-        "components": {
-          "dailyAttention": 0,
-          "measuredVelocity": 18.5,
-          "freshness": 14,
-          "activity": 7.4,
-          "earlyDiscovery": 6.8,
-          "totalAttention": 2.9,
-          "curationPenalty": 0,
-          "communityAttention": 0,
-          "repeatPenalty": -13
-        },
-        "badge": "단기 관심 증가",
-        "reasons": [
-          "별 +159개 / 7.9시간 · 시간당 20.2개",
-          "공개 6일 이내 신규 프로젝트",
-          "최근 7일 내 코드 변경 관측"
-        ],
-        "signals": [
-          {
-            "label": "별 +159개 / 7.9시간 · 시간당 20.2개",
-            "url": "https://github.com/alesha-pro/llm.asm"
-          },
-          {
-            "label": "공개 6일 이내 신규 프로젝트",
-            "url": "https://github.com/alesha-pro/llm.asm"
-          },
-          {
-            "label": "최근 7일 내 코드 변경 관측",
-            "url": "https://github.com/alesha-pro/llm.asm"
-          }
-        ],
-        "growth": {
-          "metric": "stars",
-          "baselineAt": "2026-11-30T00:08:25.575Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 3690,
-          "current": 3849,
-          "delta": 159,
-          "hours": 7.9,
-          "perHour": 20.2
-        },
-        "family": "학습·데이터",
-        "owner": "alesha-pro",
-        "repeated": true,
-        "independentCommunity": false
-      },
-      "name": "alesha-pro/llm.asm",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "osdev",
-        "qwen",
-        "transformer",
-        "x86-64"
-      ],
-      "discoveryTopic": "machine-learning",
-      "pipelineTag": null,
-      "pushedAt": "2026-11-29T19:35:30Z",
-      "stars": 3849,
-      "likes": null,
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "publishedAt": "2026-11-25T07:28:51Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
-      "summary": "llm.asm은 x86-64 NASM으로 Qwen3-0.6B의 Linux 추론과 베어메탈 채팅, Mini-GPT의 처음부터 학습을 구현한 공개 저장소다. CPU 추론을 최적화하거나 운영체제 개발을 공부하는 사람이 토큰 생성부터 역전파까지 코드로 살펴보고 로컬에서 실험할 수 있다.",
-      "tags": [
-        "로컬 LLM 추론·학습"
-      ],
-      "stats": [
-        {
-          "label": "Stars",
-          "value": 3849
-        },
-        {
-          "label": "Python",
-          "value": 597,
-          "suffix": " forks"
-        }
-      ],
-      "signalLabel": "단기 관심 증가",
-      "slides": [
-        {
-          "title": "무엇인가",
-          "body": "llm.asm은 토큰화, 행렬 연산, 스레드 관리를 x86-64 NASM으로 직접 구현해 CPU에서 언어 모델이 어떻게 돌아가는지 보여 준다. Linux용 실행 파일은 양자화한 Qwen3-0.6B 가중치를 읽어 텍스트를 생성하고, 베어메탈판은 같은 추론 코어를 자체 부팅 환경에서 실행한다. Mini-GPT 학습기는 역전파와 AdamW까지 구현한다. 모델을 실행하는 기능과 함께 CPU 명령어부터 부팅과 학습까지 살펴볼 수 있는 코드가 들어 있다는 점이 특징이다.",
-          "evidenceIds": [
-            "s1",
-            "s2"
-          ],
-          "eyebrow": "01 / 무엇인가요"
-        },
-        {
-          "title": "제작자의 소개",
-          "body": "제작자는 Linux용 추론 실행 파일이 14,712바이트이며 BPE 토크나이저와 대화 문맥을 유지하는 KV 캐시를 내장했다고 설명한다. 자체 AMD EPYC 7642 벤치마크에서 기본 설정인 FAST_Q8=1은 40스레드에서 3회 평균 125.86토큰/초를 기록했고, 측정한 스레드 구간에서 llama.cpp보다 생성 단계가 약 18~36% 빨랐다고 보고한다. 프롬프트 처리 방식은 두 구현이 서로 달라 이 비교 수치의 범위는 출력 토큰 생성 단계다.",
-          "evidenceIds": [
-            "s2"
-          ],
-          "eyebrow": "02 / 제작자의 설명"
-        },
-        {
-          "title": "실제 활용",
-          "body": "README의 추론 예제에서 시스템 개발자는 변환한 Qwen3-0.6B 가중치와 CPU 캐시를 세 문장으로 설명해 달라는 프롬프트를 Linux 실행 파일에 넣어 답변을 생성할 수 있다. 후속 질문은 `--chat` 모드에서 앞선 대화 문맥을 유지하며 이어갈 수 있다. README의 학습 예제에서 모델 학습을 공부하는 사람은 TinyShakespeare 텍스트를 Mini-GPT 학습기에 넣고, 터미널에서 손실 곡선과 생성 샘플을 보면서 학습한 모델을 체크포인트로 저장할 수 있다.",
-          "evidenceIds": [
-            "s2"
-          ],
-          "eyebrow": "03 / 어디에 쓰나요"
-        },
-        {
-          "title": "평가와 반응",
-          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 11월 28일 자료에 실린 저장소 소속 표시가 없는 작성자의 이슈 4건 중 3건이 열려 있었다. #29는 Ryzen 7 7800X3D의 WSL2 환경에서 실행 파일 크기와 베어메탈 부팅을 재현했다고 보고했다. 제목에는 FAST_Q8=1이 저장소의 Q8_0 참조 결과와 달랐다는 지적도 있다. #27은 기본 콘솔 폭이 좁다고 했고, #26은 Windows MSYS/UCRT64에서 Phase 2를 빌드해 약 2토큰/초를 기록했다고 했다. #25는 변환 스크립트 요청으로 닫혔으며 제목만 확인된다. README의 EPYC 속도 비교는 제작자 자체 측정이다.",
-          "evidenceIds": [
-            "s2",
-            "s3",
-            "s4",
-            "s5",
-            "s6"
-          ],
-          "eyebrow": "04 / 평가와 반응"
-        },
-        {
-          "title": "도입 판단",
-          "body": "저장소 라이선스는 MIT다. 추론과 학습에는 AVX2·FMA·F16C를 지원하는 x86-64 Linux 환경이 필요하며, 빌드에는 `nasm`과 GNU `binutils`를 쓴다. 베어메탈판은 QEMU/KVM에서도 실행할 수 있고, 이 경우 `/dev/kvm` 접근 권한이 필요하다. README의 Qwen3 가중치 변환 경로는 Python을 사용하며, 외부 재현 사례에선 `gguf`도 추가로 설치했다. 변환된 가중치 파일은 약 613.66 MiB다. 로컬 실행 예제는 외부 추론 API를 호출하지 않으며 최소 RAM은 자료에서 확인되지 않는다. 해당 CPU 환경에서 추론 최적화나 부팅 과정을 실험할 개발자에게 적합하다.",
-          "evidenceIds": [
-            "s1",
-            "s2",
-            "s3"
-          ],
-          "eyebrow": "05 / 도입 전 확인"
-        }
-      ],
-      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
-      "headline": "어셈블리로 Qwen3를 실행하고 Mini-GPT를 학습한다",
-      "topic": "로컬 LLM 추론·학습",
-      "evidence": [
-        {
-          "id": "s1",
-          "label": "저장소 공식 정보",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "kind": "official"
-        },
-        {
-          "id": "s2",
-          "label": "제작자 README",
-          "url": "https://github.com/alesha-pro/llm.asm/blob/main/README.md",
-          "kind": "creator"
-        },
-        {
-          "id": "s3",
-          "label": "공개 이슈 #29",
-          "url": "https://github.com/alesha-pro/llm.asm/issues/29",
-          "kind": "user-report"
-        },
-        {
-          "id": "s4",
-          "label": "공개 이슈 #27",
-          "url": "https://github.com/alesha-pro/llm.asm/issues/27",
-          "kind": "user-report"
-        },
-        {
-          "id": "s5",
-          "label": "공개 이슈 #26",
-          "url": "https://github.com/alesha-pro/llm.asm/issues/26",
-          "kind": "user-report"
-        },
-        {
-          "id": "s6",
-          "label": "공개 이슈 #25",
-          "url": "https://github.com/alesha-pro/llm.asm/issues/25",
-          "kind": "user-report"
-        },
-        {
-          "id": "s7",
-          "label": "Hacker News 댓글 표본",
-          "url": "https://news.ycombinator.com/item?id=50649498",
-          "kind": "community"
-        }
-      ],
-      "reviewedAt": "2026-11-28T20:04:04.506Z"
-    },
-    {
       "id": "9c939c7199afd9a6",
       "category": "project",
       "title": "cathrynlavery/diagram-design",
@@ -1903,31 +1424,31 @@
       "datePrecision": null,
       "selection": {
         "version": "momentum-v2",
-        "score": 39.3,
+        "score": 41.3,
         "components": {
-          "dailyAttention": 22.1,
-          "measuredVelocity": 21.4,
+          "dailyAttention": 23,
+          "measuredVelocity": 21.2,
           "freshness": 0,
-          "activity": 4.8,
+          "activity": 4.5,
           "earlyDiscovery": 0,
           "totalAttention": 3.9,
           "curationPenalty": 0,
           "communityAttention": 0,
-          "repeatPenalty": -13
+          "repeatPenalty": -11.3
         },
         "badge": "단기 관심 증가",
         "reasons": [
-          "GitHub 오늘 별 +530개",
-          "별 +259개 / 7.9시간 · 시간당 32.9개",
+          "GitHub 오늘 별 +685개",
+          "별 +354개 / 11.1시간 · 시간당 31.9개",
           "최근 7일 내 코드 변경 관측"
         ],
         "signals": [
           {
-            "label": "GitHub 오늘 별 +530개",
+            "label": "GitHub 오늘 별 +685개",
             "url": "https://github.com/trending?since=daily"
           },
           {
-            "label": "별 +259개 / 7.9시간 · 시간당 32.9개",
+            "label": "별 +354개 / 11.1시간 · 시간당 31.9개",
             "url": "https://github.com/cathrynlavery/diagram-design"
           },
           {
@@ -1937,13 +1458,13 @@
         ],
         "growth": {
           "metric": "stars",
-          "baselineAt": "2026-11-30T00:08:25.575Z",
-          "observedAt": "2026-11-30T08:00:21.692Z",
-          "baseline": 75471,
-          "current": 75730,
-          "delta": 259,
-          "hours": 7.9,
-          "perHour": 32.9
+          "baselineAt": "2026-11-30T08:00:21.692Z",
+          "observedAt": "2026-11-30T19:05:47.522Z",
+          "baseline": 75730,
+          "current": 76084,
+          "delta": 354,
+          "hours": 11.1,
+          "perHour": 31.9
         },
         "family": "에이전트·개발",
         "owner": "cathrynlavery",
@@ -1964,11 +1485,11 @@
       "discoveryTopic": null,
       "pipelineTag": null,
       "pushedAt": "2026-11-26T19:48:58Z",
-      "stars": 75730,
+      "stars": 76084,
       "likes": null,
       "url": "https://github.com/cathrynlavery/diagram-design",
       "publishedAt": "2026-04-16T18:01:16Z",
-      "discoveredAt": "2026-11-30T08:00:21.692Z",
+      "discoveredAt": "2026-11-30T19:05:47.522Z",
       "summary": "Diagram Design은 Codex나 Claude Code 같은 코딩 에이전트에 설치해 쓰는 다이어그램 제작 스킬이다. 자연어로 설명한 구조나 흐름을 브라우저에서 열 수 있는 단일 HTML·SVG 파일로 만든다. 블로그, 발표 자료, 대외 문서에 브랜드 스타일을 맞춘 그림이 필요한 개발자와 콘텐츠 제작자에게 유용하다.",
       "tags": [
         "다이어그램 생성"
@@ -1976,12 +1497,12 @@
       "stats": [
         {
           "label": "오늘",
-          "value": 530,
+          "value": 685,
           "suffix": " stars"
         },
         {
           "label": "전체",
-          "value": 75730,
+          "value": 76084,
           "suffix": " stars"
         }
       ],
@@ -2074,146 +1595,142 @@
   ],
   "sources": [
     {
-      "name": "Product Hunt",
-      "url": "https://www.producthunt.com/feed",
+      "name": "Hugging Face Models",
+      "url": "https://huggingface.co/models?sort=trending",
       "status": "ok",
-      "count": 8,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "OpenAI",
-      "url": "https://openai.com/news/rss.xml",
-      "status": "ok",
-      "count": 6,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "count": 12,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "Reddit r/LocalLLaMA",
       "url": "https://www.reddit.com/r/LocalLLaMA/new/.rss?limit=30",
       "status": "error",
       "detail": "HTTP 404",
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "Hugging Face Models",
-      "url": "https://huggingface.co/models?sort=trending",
-      "status": "ok",
-      "count": 12,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 7,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "count": 8,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/feed",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://feeds.feedburner.com/GoogleAppsUpdates",
+      "status": "ok",
+      "count": 3,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "Anthropic Engineering",
       "url": "https://www.anthropic.com/engineering",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "Gemini 변경 기록",
-      "url": "https://gemini.google/release-notes/",
-      "status": "ok",
-      "count": 0,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "Techmeme",
-      "url": "https://www.techmeme.com/feed.xml",
-      "status": "ok",
-      "count": 7,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/feed.xml",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "alphaXiv",
-      "url": "https://www.alphaxiv.org/",
-      "status": "ok",
-      "count": 10,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "Google Workspace Updates",
-      "url": "https://feeds.feedburner.com/GoogleAppsUpdates",
-      "status": "ok",
-      "count": 4,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "GeekNews",
-      "url": "https://news.hada.io/rss/news",
-      "status": "ok",
-      "count": 8,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
-    },
-    {
-      "name": "RUTINELABO",
-      "url": "https://rutinelabo.com/feed/",
-      "status": "ok",
-      "count": 5,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "AI News / Latent Space",
       "url": "https://latent.space/feeds/news.xml",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "alphaXiv",
+      "url": "https://www.alphaxiv.org/",
+      "status": "ok",
+      "count": 10,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "arXiv",
       "url": "https://rss.arxiv.org/atom/cs.AI+cs.LG+cs.CL+cs.CV",
       "status": "ok",
       "count": 18,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
-      "name": "GitHub Trending",
-      "url": "https://github.com/trending?since=daily",
+      "name": "Gemini 변경 기록",
+      "url": "https://gemini.google/release-notes/",
       "status": "ok",
-      "count": 10,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "count": 0,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "Hacker News · Show HN",
+      "url": "https://news.ycombinator.com/",
+      "status": "ok",
+      "count": 38,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "GeekNews",
+      "url": "https://news.hada.io/rss/news",
+      "status": "ok",
+      "count": 6,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
+    },
+    {
+      "name": "RUTINELABO",
+      "url": "https://rutinelabo.com/feed/",
+      "status": "ok",
+      "count": 5,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
       "name": "GitHub New AI",
       "url": "https://github.com/topics/llm",
       "status": "ok",
       "count": 72,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     },
     {
-      "name": "Hacker News · Show HN",
-      "url": "https://news.ycombinator.com/",
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending?since=daily",
       "status": "ok",
-      "count": 36,
-      "checkedAt": "2026-11-30T08:00:21.692Z"
+      "count": 10,
+      "checkedAt": "2026-11-30T19:05:47.522Z"
     }
   ],
   "selectionPolicy": "momentum-v2",
   "metricHistory": {
     "https://huggingface.co/Lightricks/LTX-2.5": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 13787
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 13828
@@ -2241,13 +1758,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 14001
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 14065
       }
     ],
     "https://github.com/timoncool/speech-studio": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 363
-      },
       {
         "at": "2026-11-29T15:29:57.793Z",
         "stars": 371
@@ -2273,10 +1790,6 @@
     ],
     "https://github.com/sunososobro-hub/tinglongwu": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 170
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 170
       },
@@ -2290,6 +1803,10 @@
       },
       {
         "at": "2026-11-30T00:08:25.575Z",
+        "stars": 170
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
         "stars": 170
       }
     ],
@@ -2321,13 +1838,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 427
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 427
       }
     ],
     "https://github.com/agentes-chat/agentes-chat": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 2092
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 2095
@@ -2369,13 +1886,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 12
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 12
       }
     ],
     "https://github.com/elementalsouls/claude-bughunter": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 26857
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 27130
@@ -2403,13 +1920,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 29084
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 29874
       }
     ],
     "https://github.com/google-labs-code/stitch-skills": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 13785
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 13851
@@ -2437,13 +1954,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 14527
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 14786
       }
     ],
     "https://github.com/mvanhorn/last30days-skill": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 76667
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 76772
@@ -2471,13 +1988,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 77746
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 78091
       }
     ],
     "https://github.com/saasagelabs/twring": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 16
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 16
@@ -2505,13 +2022,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 16
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 16
       }
     ],
     "https://github.com/jingyaogong/minimind": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 72463
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 72527
@@ -2539,13 +2056,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 73247
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 73593
       }
     ],
     "https://github.com/renakoni/voicebox": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 489
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 494
@@ -2573,13 +2090,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 504
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 512
       }
     ],
     "https://github.com/hkuds/cli-anything": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 67312
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 67438
@@ -2607,13 +2124,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 68432
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 68711
       }
     ],
     "https://github.com/openvinotoolkit/openvino": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 13001
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 13015
@@ -2641,13 +2158,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 13212
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 13272
       }
     ],
     "https://github.com/firecrawl/firecrawl": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 212061
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 212186
@@ -2675,13 +2192,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 213217
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 213610
       }
     ],
     "https://github.com/pgmergulhao75-dot/openbb-calvona-market-research": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 45
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 45
@@ -2709,13 +2226,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 45
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 45
       }
     ],
     "https://huggingface.co/inworld/voice-isolator": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 1023
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 1053
@@ -2743,13 +2260,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 1089
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 1103
       }
     ],
     "https://github.com/mjmirza/app-store-compliance": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 8341
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 8481
@@ -2777,13 +2294,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 9356
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 9665
       }
     ],
     "https://github.com/cathrynlavery/diagram-design": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 74757
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 74862
@@ -2811,23 +2328,19 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 75730
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 76084
       }
     ],
     "https://github.com/atluri0001/neuromirror": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 58
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 58
       }
     ],
     "https://github.com/tracer-cloud/opensre": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 16293
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 16361
@@ -2855,6 +2368,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 16811
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 16955
       }
     ],
     "https://github.com/expo/exact": [
@@ -2881,6 +2398,10 @@
       {
         "at": "2026-11-30T00:08:25.575Z",
         "stars": 5331
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 5396
       }
     ],
     "https://github.com/frigadehq/yogurt": [
@@ -2899,6 +2420,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 3914
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 3941
       }
     ],
     "https://github.com/sarthzk/internship-tracker": [
@@ -2908,6 +2433,10 @@
       },
       {
         "at": "2026-11-30T08:00:21.692Z",
+        "stars": 179
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
         "stars": 179
       }
     ],
@@ -2949,13 +2478,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 11
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 11
       }
     ],
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 6546
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 6588
@@ -2983,13 +2512,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 6807
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 6890
       }
     ],
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 1646
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 1679
@@ -3017,13 +2546,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 1761
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 1790
       }
     ],
     "https://github.com/delexw/motion-graphics-agent": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 144
-      },
       {
         "at": "2026-11-28T23:39:16.378Z",
         "stars": 143
@@ -3034,10 +2563,6 @@
       }
     ],
     "https://github.com/kettuai/kettu": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 239
-      },
       {
         "at": "2026-11-29T08:00:18.073Z",
         "stars": 246
@@ -3052,10 +2577,6 @@
       }
     ],
     "https://github.com/somastllc/nlp-for-machine-learning-bootcamp": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 119
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 119
@@ -3083,19 +2604,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 120
-      }
-    ],
-    "https://github.com/seira-bot/seira": [
+      },
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 62
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 120
       }
     ],
     "https://github.com/xueyuannnn/okww-dualpc": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 43
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 43
@@ -3109,6 +2624,10 @@
       {
         "at": "2026-11-29T15:29:57.793Z",
         "stars": 10250
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 10395
       }
     ],
     "https://huggingface.co/apple/DepthPro2": [
@@ -3161,10 +2680,6 @@
     ],
     "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 1062
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 1091
       },
@@ -3191,13 +2706,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 1173
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 1184
       }
     ],
     "https://github.com/bryan-pakulski/munet-releases": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 24
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 24
@@ -3225,23 +2740,19 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 24
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 24
       }
     ],
     "https://github.com/hyeonsang010716/opendockit": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 54
-      },
       {
         "at": "2026-11-29T15:29:57.793Z",
         "stars": 55
       }
     ],
     "https://huggingface.co/SulphurAI/Sulphur-3": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 1412
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 1445
@@ -3269,13 +2780,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 1533
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 1550
       }
     ],
     "https://github.com/viniciusscience/fishid-studio": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 36
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 37
@@ -3303,6 +2814,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 41
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 41
       }
     ],
     "https://github.com/skyzh/taskboard": [
@@ -3323,10 +2838,6 @@
     ],
     "https://github.com/arthurpendragon9876/deepsync": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 17
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 17
       },
@@ -3345,6 +2856,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 17
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 18
       }
     ],
     "https://github.com/atakann/dgx-spark-recipes": [
@@ -3372,10 +2887,6 @@
       }
     ],
     "https://github.com/mrnerf/lichtfeld-blender-plugin": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 16
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 16
@@ -3407,10 +2918,6 @@
     ],
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 679
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 725
       },
@@ -3437,6 +2944,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 896
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 957
       }
     ],
     "https://github.com/haruhi764/omnicad-skill": [
@@ -3446,10 +2957,6 @@
       }
     ],
     "https://github.com/animan-ai/duckbuddy": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 104
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 103
@@ -3481,10 +2988,6 @@
     ],
     "https://github.com/alesha-pro/llm.asm": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 2610
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 2801
       },
@@ -3511,13 +3014,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 3849
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 4097
       }
     ],
     "https://huggingface.co/llamaindex/OCRia-nano-1": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 380
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 402
@@ -3545,6 +3048,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 464
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 477
       }
     ],
     "https://github.com/brokspace/brok": [
@@ -3554,10 +3061,6 @@
       }
     ],
     "https://github.com/horizonwind2004/i2v-transfer": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 49
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 50
@@ -3585,6 +3088,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 52
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 53
       }
     ],
     "https://github.com/caprichooms/capricore": [
@@ -3598,10 +3105,6 @@
       }
     ],
     "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 354
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 382
@@ -3629,13 +3132,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 455
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 478
       }
     ],
     "https://github.com/egatari/egatari-studio": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 11
-      },
       {
         "at": "2026-11-28T23:39:16.378Z",
         "stars": 11
@@ -3655,23 +3158,19 @@
     ],
     "https://github.com/nexu-io/opengame": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 2787
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 2896
       },
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 3852
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 4069
       }
     ],
     "https://github.com/tuanminh26596/genshin-helper": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 39
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 45
@@ -3699,6 +3198,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 52
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 52
       }
     ],
     "https://github.com/fyrr-ai/fyrr": [
@@ -3723,12 +3226,6 @@
         "stars": 54
       }
     ],
-    "https://github.com/leancodepl/tandem": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 10
-      }
-    ],
     "https://github.com/enwove/flyx": [
       {
         "at": "2026-11-28T20:00:17.208Z",
@@ -3743,17 +3240,7 @@
         "stars": 163
       }
     ],
-    "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 320
-      }
-    ],
     "https://github.com/di37/animated-machine-learning-algorithm": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 30
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 30
@@ -3785,10 +3272,6 @@
     ],
     "https://github.com/tarpetos/mimvox": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 169
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 172
       },
@@ -3815,6 +3298,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 178
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 179
       }
     ],
     "https://github.com/pjmbatman/ml4sci": [
@@ -3829,6 +3316,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 18
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 18
       }
     ],
     "https://github.com/orbefab/orbe": [
@@ -3838,10 +3329,6 @@
       }
     ],
     "https://github.com/white-yc/pixelmatte": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 55
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 58
@@ -3883,10 +3370,6 @@
     ],
     "https://github.com/orkestralai/codesignflo": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 5
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 5
       },
@@ -3905,10 +3388,6 @@
     ],
     "https://github.com/red2076-arch/waifu2x-image-upscaler-windows": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 1117
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 1117
       },
@@ -3925,12 +3404,6 @@
         "stars": 1116
       }
     ],
-    "https://github.com/aashritha-2005/motioniq-squat-analysis": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 16
-      }
-    ],
     "https://github.com/yutingxu/waffle-eda": [
       {
         "at": "2026-11-28T20:00:17.208Z",
@@ -3943,19 +3416,11 @@
     ],
     "https://github.com/sresarehumantoo/artex-cc": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 327
-      },
-      {
         "at": "2026-11-30T00:08:25.575Z",
         "stars": 377
       }
     ],
     "https://github.com/lofisu/offerhunter": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 97
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 113
@@ -3967,19 +3432,11 @@
     ],
     "https://github.com/afrispeech/africa-tts": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 40
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 40
       }
     ],
     "https://github.com/silaseigen/neb": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 11
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 11
@@ -4007,13 +3464,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 11
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 12
       }
     ],
     "https://github.com/88lookingupatthestars88/quolune": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 14
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 14
@@ -4031,33 +3488,17 @@
         "stars": 15
       }
     ],
-    "https://github.com/fwilhe2/grind": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 10
-      }
-    ],
     "https://github.com/dsdred/1c-naparnik-admin": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 13
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 14
-      }
-    ],
-    "https://github.com/0xtaoz/onebrain": [
+      },
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 35
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 15
       }
     ],
     "https://github.com/mvplab-ai/agentdream": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 19
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 19
@@ -4085,13 +3526,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 26
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 29
       }
     ],
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 320
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "likes": 354
@@ -4119,19 +3560,13 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 433
-      }
-    ],
-    "https://github.com/svayatta/pratidhvani": [
+      },
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 26
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 454
       }
     ],
     "https://github.com/erkamyaman/rust-anything": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 11045
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 11098
@@ -4169,6 +3604,10 @@
       {
         "at": "2026-11-29T20:00:18.051Z",
         "stars": 47
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 47
       }
     ],
     "https://github.com/backmeupplz/tugport": [
@@ -4185,19 +3624,11 @@
     ],
     "https://github.com/legend-of-alan/ghostmode": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 13
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 13
       }
     ],
     "https://github.com/skeeto/prospero": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 301
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 306
@@ -4225,22 +3656,16 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 324
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 326
       }
     ],
     "https://github.com/sol1560/captae": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 395
-      },
-      {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 1366
-      }
-    ],
-    "https://github.com/alpacakit/alpacawork": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 10
       }
     ],
     "https://github.com/gogoymh/auto-ontology-mcp": [
@@ -4250,10 +3675,6 @@
       }
     ],
     "https://github.com/muhammadmustafa18/visionharness": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 10
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 10
@@ -4268,6 +3689,10 @@
       },
       {
         "at": "2026-11-30T08:00:21.692Z",
+        "stars": 10
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
         "stars": 10
       }
     ],
@@ -4289,22 +3714,12 @@
     ],
     "https://github.com/juneyaooo/caregiving-eye": [
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 43
-      },
-      {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 43
       },
       {
         "at": "2026-11-28T23:39:16.378Z",
         "stars": 43
-      }
-    ],
-    "https://huggingface.co/sand-ai/MAGI-2-preview": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "likes": 387
       }
     ],
     "https://github.com/anton-abyzov/specwithcode": [
@@ -4319,19 +3734,13 @@
       {
         "at": "2026-11-29T20:00:18.051Z",
         "stars": 26
-      }
-    ],
-    "https://github.com/srpadmanabhuni/agentest": [
+      },
       {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 48
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 26
       }
     ],
     "https://github.com/fkroune/phone2cad": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 15
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 15
@@ -4341,23 +3750,7 @@
         "stars": 15
       }
     ],
-    "https://github.com/kingsoftcloud/agentkit-studio": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 11
-      }
-    ],
-    "https://github.com/erkamyaman/safe-anything": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 847
-      }
-    ],
     "https://github.com/yanyi-he/ai-engineer-roadmap": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 10
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 10
@@ -4387,61 +3780,23 @@
         "stars": 12
       }
     ],
-    "https://github.com/gouravraghuwanshi/saturn-agent": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 13
-      }
-    ],
-    "https://github.com/kilolonion/agent-vscreen": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 196
-      }
-    ],
     "https://github.com/staysup/agentbus": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 92
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 93
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 95
       }
     ],
     "https://github.com/oliverhees/paibot": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 20
-      },
       {
         "at": "2026-11-29T20:00:18.051Z",
         "stars": 22
       }
     ],
-    "https://github.com/afel6/section-team": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 14
-      }
-    ],
-    "https://github.com/matsurimw/obsidian-agent-deck": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 60
-      }
-    ],
-    "https://github.com/5235aa-web/pebbleagent": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 124
-      }
-    ],
     "https://github.com/artlite-project/artlite": [
-      {
-        "at": "2026-11-28T15:28:10.916Z",
-        "stars": 30
-      },
       {
         "at": "2026-11-28T20:00:17.208Z",
         "stars": 30
@@ -4456,6 +3811,10 @@
       },
       {
         "at": "2026-11-30T00:08:25.575Z",
+        "stars": 30
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
         "stars": 30
       }
     ],
@@ -4487,6 +3846,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 435
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 483
       }
     ],
     "https://github.com/wlaeg/antigravity-pet": [
@@ -4523,6 +3886,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 168
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 175
       }
     ],
     "https://github.com/wimo-dev/turno": [
@@ -4549,6 +3916,10 @@
       {
         "at": "2026-11-28T23:39:16.378Z",
         "stars": 15
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 18
       }
     ],
     "https://github.com/berryuiki/catcup-tavern": [
@@ -4559,6 +3930,10 @@
       {
         "at": "2026-11-29T15:29:57.793Z",
         "stars": 71
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 82
       }
     ],
     "https://github.com/ai-timon/timon": [
@@ -4642,6 +4017,10 @@
       },
       {
         "at": "2026-11-30T08:00:21.692Z",
+        "stars": 66
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
         "stars": 66
       }
     ],
@@ -4777,6 +4156,10 @@
       {
         "at": "2026-11-30T00:08:25.575Z",
         "stars": 144
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 162
       }
     ],
     "https://github.com/sirwinstontea/motiq": [
@@ -4851,6 +4234,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 11
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 11
       }
     ],
     "https://github.com/19zbhy/antigravity-codex": [
@@ -4885,6 +4272,10 @@
       {
         "at": "2026-11-29T08:00:18.073Z",
         "stars": 71
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 74
       }
     ],
     "https://github.com/world-snapshot/wsms": [
@@ -4997,6 +4388,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 66
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 67
       }
     ],
     "https://github.com/saksham10arora-dotcom/everything-claude-codex": [
@@ -5057,6 +4452,10 @@
       {
         "at": "2026-11-30T00:08:25.575Z",
         "stars": 945
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 955
       }
     ],
     "https://github.com/graiz/kittybrowser": [
@@ -5087,6 +4486,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 22
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 22
       }
     ],
     "https://github.com/josssphzhou/poki": [
@@ -5111,6 +4514,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 99
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 100
       }
     ],
     "https://github.com/everythings-gonna-be-alright/hostwatch": [
@@ -5173,6 +4580,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 14
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 15
       }
     ],
     "https://github.com/shifulegend/claude-ready": [
@@ -5193,6 +4604,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 14
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 18
       }
     ],
     "https://github.com/gary23w/f-ck_data_brokers": [
@@ -5237,6 +4652,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 24
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 25
       }
     ],
     "https://github.com/lifan-builds/faster-mac-use": [
@@ -5349,6 +4768,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 10
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 10
       }
     ],
     "https://github.com/aaryanrwt/athena": [
@@ -5367,6 +4790,10 @@
       {
         "at": "2026-11-30T08:00:21.692Z",
         "likes": 474
+      },
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "likes": 487
       }
     ],
     "https://github.com/newdee/unifyterm": [
@@ -5482,96 +4909,211 @@
         "at": "2026-11-30T08:00:21.692Z",
         "stars": 141
       }
+    ],
+    "https://github.com/hal-xp/halxp-voice-gamemaster": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/macwulf/neuronia": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 13
+      }
+    ],
+    "https://github.com/seunggabi/agent-kakao": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 22
+      }
+    ],
+    "https://github.com/rootsiemen/seo-agent-tools": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 31
+      }
+    ],
+    "https://github.com/idosal/agentpolyfill": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/fballiano/drivecraft": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 136
+      }
+    ],
+    "https://github.com/im-xray/khkt27": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 16
+      }
+    ],
+    "https://github.com/gouravraghuwanshi/saturn-agent": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 15
+      }
+    ],
+    "https://github.com/electronicarts/perf-gs": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 291
+      }
+    ],
+    "https://github.com/voxdance-lab/voxmel": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 423
+      }
+    ],
+    "https://github.com/samhoon000/oribi": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 22
+      }
+    ],
+    "https://github.com/relai-ai/agent-eval-loop": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 78
+      }
+    ],
+    "https://github.com/permitzip/mutinybim": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 134
+      }
+    ],
+    "https://github.com/wey-gu/ducter": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 99
+      }
+    ],
+    "https://github.com/fluxvita/saveslot": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/eduwxyz/tucano": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 495
+      }
+    ],
+    "https://github.com/islandmed/sculptforge": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 816
+      }
+    ],
+    "https://github.com/rafaelmatosdasilva/rms-design-system-engine": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 14
+      }
+    ],
+    "https://github.com/usestrider/strider": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 14
+      }
+    ],
+    "https://github.com/georgeguimaraes/transmuter": [
+      {
+        "at": "2026-11-30T19:05:47.522Z",
+        "stars": 26
+      }
     ]
   },
   "repositoryMetrics": {
-    "mjmirza/app-store-compliance": 9356,
-    "google-labs-code/stitch-skills": 14527,
-    "sol1560/Captae": 1366,
-    "nexu-io/opengame": 3852,
-    "jingyaogong/minimind": 73247,
-    "HKUDS/CLI-Anything": 68432,
-    "elementalsouls/Claude-BugHunter": 29084,
-    "Tracer-Cloud/opensre": 16811,
-    "firecrawl/firecrawl": 213217,
-    "mvanhorn/last30days-skill": 77746,
-    "erkamyaman/rust-anything": 11730,
-    "JustVugg/bunshin": 14,
-    "cathrynlavery/diagram-design": 75730,
-    "Garfield-kh/ProxyVerse-15K": 14,
-    "alesha-pro/llm.asm": 3849,
-    "ccch1mneyyy/dsh-Go": 34807,
-    "sous-labs/songe": 1135,
+    "google-labs-code/stitch-skills": 14786,
+    "elementalsouls/Claude-BugHunter": 29874,
+    "firecrawl/firecrawl": 213610,
+    "nexu-io/opengame": 4069,
+    "mvanhorn/last30days-skill": 78091,
+    "HKUDS/CLI-Anything": 68711,
+    "Tracer-Cloud/opensre": 16955,
+    "mjmirza/app-store-compliance": 9665,
+    "cathrynlavery/diagram-design": 76084,
+    "jingyaogong/minimind": 73593,
+    "JustVugg/bunshin": 15,
+    "alesha-pro/llm.asm": 4097,
+    "Garfield-kh/ProxyVerse-15K": 18,
+    "HAL-XP/halxp-voice-gamemaster": 11,
+    "MacWulf/neuronia": 13,
+    "seunggabi/agent-kakao": 22,
+    "openvinotoolkit/openvino": 13272,
     "4ditya-sharma/job-radar": 11,
-    "RiccardoSottini/AffrescoUI": 168,
-    "skeeto/prospero": 324,
-    "HorizonWind2004/i2v-transfer": 52,
-    "openvinotoolkit/openvino": 13212,
-    "aiwatchdogsindia/aiwatchdogs.in": 35,
-    "mvplab-ai/agentdream": 26,
-    "FrigadeHQ/yogurt": 3914,
-    "vercel-labs/ui": 8066,
+    "rootsiemen/seo-agent-tools": 31,
+    "dsdred/1c-naparnik-admin": 15,
+    "mvplab-ai/agentdream": 29,
+    "skeeto/prospero": 326,
+    "RiccardoSottini/AffrescoUI": 175,
+    "HorizonWind2004/i2v-transfer": 53,
+    "idosal/AgentPolyfill": 10,
+    "FrigadeHQ/yogurt": 3941,
+    "fballiano/drivecraft": 136,
+    "wangzan101/Mika": 10395,
+    "expo/exact": 5396,
     "viniciusscience/fishid-studio": 41,
-    "Yanyi-He/ai-engineer-roadmap": 12,
+    "datadrivenconstruction/OpenConstructionDesign": 74,
+    "Im-xRay/KHKT27": 16,
+    "Renakoni/Voicebox": 512,
+    "n4ze3m/tiny-voca": 955,
     "tuanminh26596/Genshin-helper": 52,
-    "1Beyond1/railside": 19,
+    "gouravraghuwanshi/saturn-agent": 15,
     "pgmergulhao75-dot/openbb-calvona-market-research": 45,
-    "Renakoni/Voicebox": 504,
-    "newdee/unifyterm": 19,
-    "mvp-ai-lab/SpatialArena": 24,
-    "jasonsutter87/sketchcraft": 223,
-    "erict16/ragdoll-mail": 10,
-    "di37/animated-machine-learning-algorithm": 30,
-    "tarpetos/mimvox": 178,
-    "DIYgod/pinky": 2898,
+    "mvp-ai-lab/SpatialArena": 25,
+    "tarpetos/mimvox": 179,
+    "lefinehq/nakkash": 18,
+    "yoslo59/TRELLIS-Studio": 162,
+    "BerryUIKI/CatCup-Tavern": 82,
+    "electronicarts/perf-gs": 291,
+    "VoxDance-Lab/VoxMel": 423,
+    "samhoon000/Oribi": 22,
+    "relai-ai/agent-eval-loop": 78,
+    "permitzip/mutinybim": 134,
+    "sunososobro-hub/tinglongwu": 170,
+    "wey-gu/ducter": 99,
+    "fluxvita/saveslot": 11,
     "pjmbatman/ml4sci": 18,
+    "StaysUp/agentbus": 95,
     "SAOS-3624/see-on-phone": 22,
-    "yunwei37/modelos": 66,
-    "kubai087/kubai-icons": 1506,
-    "myco-ai/myco": 194,
-    "zeekk0/OpenAmika": 728,
+    "SilasEigen/neb": 12,
     "MuhammadMustafa18/VisionHarness": 10,
-    "komako-workshop/stringers": 80,
-    "mdiri-ai/SoduWork": 9158,
-    "rhinoc/xprite-pixelate": 99,
-    "sisyphuslabs/doriterm": 64,
-    "zann06/AksesAI": 17,
-    "Galhoom22/software-factory-all-in-one": 24,
-    "qybaihe/bla": 7299,
+    "Arthurpendragon9876/DeepSync": 18,
+    "rhinoc/xprite-pixelate": 100,
+    "yunwei37/modelos": 67,
     "saasagelabs/twring": 16,
-    "SilasEigen/neb": 11,
-    "Arthurpendragon9876/DeepSync": 17,
-    "Banan1cee/whale_girl": 1104,
-    "wici-ai/inferssd": 1222,
-    "alexsergivan/kwant": 700,
-    "MrNeRF/lichtfeld-blender-plugin": 16,
-    "Sarthzk/internship-tracker": 179,
-    "bryan-pakulski/munet-releases": 24,
-    "octelium/cordium": 94,
-    "hpoenixf/open-etf-agent": 28,
-    "BuffMcBigHuge/Comfiest": 10,
+    "eduwxyz/tucano": 495,
     "Kugelaudio/curb.js": 11,
-    "oliver-zehentleitner/maity": 66,
-    "C4rohan/Lampline": 239,
+    "islandmed/SculptForge": 816,
+    "anton-abyzov/specwithcode": 26,
+    "bryan-pakulski/munet-releases": 24,
+    "Sarthzk/internship-tracker": 179,
     "ntars/Ondra": 12,
-    "EveningStudy/books-plus": 34,
-    "LumioGames/LGUI": 181,
-    "Dami-wq-k03/nano-lmcache": 46,
+    "conahmorgan2304/sentient": 47,
+    "oliver-zehentleitner/maity": 66,
     "somastllc/nlp-for-machine-learning-bootcamp": 120,
-    "Shikasar7/CicaTavern": 120,
+    "rafaelmatosdasilva/rms-design-system-engine": 14,
+    "usestrider/strider": 14,
+    "georgeguimaraes/transmuter": 26,
+    "artlite-project/artlite": 30,
     "nihatxp/clash-of-clans-vision": 10,
-    "emirmrkaljevic/iotaudit": 14,
-    "VincFreitas/projeto-canais": 12,
-    "Animan-AI/DuckBuddy": 104,
-    "vibevalleyhq/vibevalley": 141,
     "Xin-YuXiao/Awesome-AI-for-Astronomy": 427
   },
   "editorial": "최근 관심 증가·공개 시점·개발 활동과 실제 커뮤니티 신호로 후보를 비교합니다. 누적 인기도의 영향은 낮추고 반복 노출·분야·제작자 쏠림을 완화합니다. GitHub·Hugging Face와 SNS·정보 소스, arXiv·alphaXiv 연구 채널을 확인합니다. 공식 발표·제품 소개·커뮤니티 글·보도·논문을 구분하며 논문 등록은 동료심사 통과를 뜻하지 않습니다. 본문을 확보한 한글 심층 카드만 발행하며 각 카드의 ‘선정 이유’에서 관측 근거를 확인할 수 있습니다. 선정 신호는 품질 평가가 아닙니다.",
-  "pendingCount": 8,
-  "candidateCount": 208,
+  "pendingCount": 11,
+  "candidateCount": 206,
   "exposureHistory": {
     "https://github.com/elementalsouls/claude-bughunter": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://huggingface.co/higurashi-ai/Haru-4B": {
       "lastFeaturedAt": "2026-11-24T20:00:18.465Z"
@@ -5583,7 +5125,7 @@
       "lastFeaturedAt": "2026-11-29T20:00:18.051Z"
     },
     "https://github.com/jingyaogong/minimind": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://huggingface.co/inworld/voice-isolator": {
       "lastFeaturedAt": "2026-11-28T01:26:11.893Z"
@@ -5598,16 +5140,16 @@
       "lastFeaturedAt": "2026-11-27T20:00:30.945Z"
     },
     "https://github.com/mjmirza/app-store-compliance": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
       "lastFeaturedAt": "2026-11-28T20:00:17.208Z"
     },
     "https://github.com/cathrynlavery/diagram-design": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://github.com/sous-labs/songe": {
       "lastFeaturedAt": "2026-11-24T20:00:18.465Z"
@@ -5615,20 +5157,11 @@
     "https://github.com/openvinotoolkit/openvino": {
       "lastFeaturedAt": "2026-11-29T20:00:18.051Z"
     },
-    "https://openai.com/index/perplexity-and-intelligence": {
-      "lastFeaturedAt": "2026-11-23T18:01:34.168Z"
-    },
     "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
       "lastFeaturedAt": "2026-11-27T01:43:17.728Z"
     },
     "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth": {
       "lastFeaturedAt": "2026-11-24T03:56:58.923Z"
-    },
-    "https://0rwx.com/": {
-      "lastFeaturedAt": "2026-11-23T18:01:34.168Z"
-    },
-    "https://arxiv.org/abs/2611.26663": {
-      "lastFeaturedAt": "2026-11-23T18:01:34.168Z"
     },
     "https://arxiv.org/abs/2611.26702": {
       "lastFeaturedAt": "2026-11-24T03:56:58.923Z"
@@ -5709,7 +5242,7 @@
       "lastFeaturedAt": "2026-11-25T17:09:57.283Z"
     },
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
       "lastFeaturedAt": "2026-11-26T01:45:46.676Z"
@@ -5847,22 +5380,22 @@
       "lastFeaturedAt": "2026-11-28T20:00:17.208Z"
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster": {
-      "lastFeaturedAt": "2026-11-30T00:08:25.575Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://koppar.ai/blog/lte-modem-bring-up": {
       "lastFeaturedAt": "2026-11-29T08:00:18.073Z"
     },
     "https://pequalnp.com/pnp": {
-      "lastFeaturedAt": "2026-11-30T00:08:25.575Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://mingent.org/": {
       "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
     },
     "https://arxiv.org/abs/2611.34954": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://arxiv.org/abs/2611.34956": {
-      "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
+      "lastFeaturedAt": "2026-11-30T19:05:47.522Z"
     },
     "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
       "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
@@ -5874,5 +5407,5 @@
       "lastFeaturedAt": "2026-11-30T08:00:21.692Z"
     }
   },
-  "lastCheckedAt": "2026-11-30T08:00:21.692Z"
+  "lastCheckedAt": "2026-11-30T19:05:47.522Z"
 }
