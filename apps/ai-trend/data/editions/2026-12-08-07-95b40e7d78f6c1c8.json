@@ -1,0 +1,5992 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T19:11:49.119Z",
+  "cards": [
+    {
+      "id": "479aad624a0c9377",
+      "category": "model",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 67.6,
+        "components": {
+          "nativeTrend": 42,
+          "freshness": 12.9,
+          "measuredVelocity": 20,
+          "totalAttention": 4,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "Hugging Face 트렌딩 1위 관측",
+          "좋아요 +304개 / 11.2시간",
+          "공개 5일 이내 모델"
+        ],
+        "signals": [
+          {
+            "label": "Hugging Face 트렌딩 1위 관측",
+            "url": "https://huggingface.co/models?sort=trending"
+          },
+          {
+            "label": "좋아요 +304개 / 11.2시간",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+          },
+          {
+            "label": "공개 5일 이내 모델",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+          }
+        ],
+        "growth": {
+          "metric": "likes",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 6026,
+          "current": 6330,
+          "delta": 304,
+          "hours": 11.2,
+          "perHour": 27.2
+        },
+        "family": "비전·멀티모달",
+        "owner": "qwen",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": null,
+      "topics": [
+        "transformers",
+        "safetensors",
+        "qwen4_moe",
+        "image-text-to-text",
+        "license:apache-2.0",
+        "eval-results",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": "image-text-to-text",
+      "pushedAt": null,
+      "stars": null,
+      "likes": 6330,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "Qwen4-35B-A3B는 긴 텍스트와 이미지·영상에 대한 질문에 텍스트로 답하는 공개 가중치 모델이다. 여러 자료를 한 요청에서 다루는 앱 개발팀은 자체 서버에서 구동하거나 Qwen Cloud API로 연동할 수 있다.",
+      "tags": [
+        "장문 멀티모달 모델"
+      ],
+      "stats": [
+        {
+          "label": "Downloads",
+          "value": 133411
+        },
+        {
+          "label": "Likes",
+          "value": 6330
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "Qwen4-35B-A3B는 긴 문서와 시각 자료를 함께 다루는 작업을 겨냥한 모델이다. 비전 인코더가 이미지와 영상 프레임을 처리하고, 언어 모델은 질문과 시각 정보를 바탕으로 텍스트 답변을 생성한다. 텍스트 전용 모델과 달리 그림이나 영상 속 단서를 질문에 활용할 수 있다. 언어 모델은 선형 어텐션과 희소 어텐션을 섞고, 전문가 혼합 구조에서 입력 토큰마다 일부 전문가를 골라 계산한다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자의 소개",
+          "body": "제작자는 언어 모델의 350억 파라미터 중 30억이 활성화되며, 별도로 200억 규모의 n-gram 임베딩과 20억 규모의 MTP가 포함된다고 설명한다. 두 어텐션 방식을 결합해 긴 입력에서 추론 속도를 높이고 캐시 사용량을 줄였으며, 기본 문맥 길이는 1,048,576토큰이라고 설명한다. 응답에 들이는 추론 강도는 `reasoning_effort`로 네 단계 중 하나를 선택할 수 있고, 기본값은 `high`다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "실제 활용",
+          "body": "README의 이미지·영상 API 예시를 응용할 수 있다. 활용 예시 ① 수학 교사는 원 네 개가 맞닿은 도형 이미지와 반지름 비율을 묻는 객관식 문제를 입력해, 그림의 배치와 접점을 바탕으로 답변 초안을 얻을 수 있다. 활용 예시 ② 영상 아카이브 담당자는 무덤 발굴 영상과 주실 벽감에서 발견된 도자기 항아리의 개수를 묻는 질문을 함께 보내, 영상에 근거한 수량 답변을 텍스트로 받을 수 있다. 공개 예제에는 두 요청의 실제 응답이 제시되지 않았다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "2026년 12월 7일에 올라온 Hugging Face 토론 4건은 수집 시점에 모두 열려 있었다. 제목 기준으로 #103은 모델 사용법과 대화 시작 방법을 묻는 글이며, #101은 14B 버전 공개를 요청하는 글이다. 댓글 본문이 없어 답변이나 해결 여부는 확인하지 못했다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다. 제작자 README의 벤치마크는 자체 평가인 Work360과 Artificial Analysis·Mercor에서 인용한 점수를 함께 제시한다. 제공 자료에는 점수 이미지의 수치가 포함되지 않았다.",
+          "evidenceIds": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "가중치는 Apache 2.0으로 공개되어 있다. 자체 서버를 운영하는 팀은 vLLM·SGLang·TokenSpeed로 배포할 수 있고, 공식 참조 토크나이저를 쓸 경우 `tiktoken` 설치와 `trust_remote_code=True` 설정이 필요하다. 영상 프레임 샘플링을 요청별로 조정하는 방식은 README 기준 vLLM에서 지원한다. 서버 관리 부담을 줄이려는 팀은 Qwen Cloud에서 `qwen4-35b-a3b`를 호출할 수 있다. API 요금과 자체 배포에 필요한 최소 GPU 메모리는 제공 자료에서 확인되지 않았다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "텍스트·이미지·영상을 처리하는 Qwen4-35B-A3B",
+      "topic": "장문 멀티모달 모델",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "모델 제작자 설명",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s2",
+          "label": "모델 공개 정보",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "label": "모델 토론 #103",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/103",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "모델 토론 #102",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/102",
+          "kind": "user-report"
+        },
+        {
+          "id": "s5",
+          "label": "모델 토론 #101",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/101",
+          "kind": "user-report"
+        },
+        {
+          "id": "s6",
+          "label": "모델 토론 #100",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/100",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-07T08:03:17.240Z"
+    },
+    {
+      "id": "4346a676d698d15a",
+      "category": "news",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "source": "Hacker News · Show HN",
+      "sourceKind": "community",
+      "channel": "information",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50785466",
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 56.9,
+        "components": {
+          "freshness": 50.1,
+          "communityAttention": 14.9,
+          "repeatPenalty": -8.1
+        },
+        "badge": "커뮤니티 소식",
+        "reasons": [
+          "커뮤니티 게시 27시간 경과",
+          "Hacker News · Show HN 발견 경로",
+          "Hacker News 99점 · 댓글 34개"
+        ],
+        "signals": [
+          {
+            "label": "커뮤니티 게시 27시간 경과",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+          },
+          {
+            "label": "Hacker News · Show HN 발견 경로",
+            "url": "https://news.ycombinator.com/item?id=50785466"
+          },
+          {
+            "label": "Hacker News 99점 · 댓글 34개",
+            "url": "https://news.ycombinator.com/item?id=50785466"
+          }
+        ],
+        "growth": null,
+        "family": "에이전트·개발",
+        "owner": "Hacker News · Show HN",
+        "repeated": true,
+        "independentCommunity": true
+      },
+      "name": null,
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": null,
+      "stars": null,
+      "likes": null,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "publishedAt": "2026-12-06T17:08:35.000Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "Gemini API의 Interactions API 공개 프리뷰에서 개발자는 대화 도중 시스템 지침과 호출 가능한 함수 도구를 바꿀 수 있다. 이전 대화의 프롬프트 캐시를 재사용할 수 있어, 세션이 길고 도중에 정책이나 권한이 달라지는 고객지원·운영 에이전트에 유용하다.",
+      "tags": [
+        "에이전트 세션 관리"
+      ],
+      "stats": [],
+      "signalLabel": "커뮤니티 소식",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "대화가 길어지면 시작할 때 정한 규칙이나 도구가 중간에 달라질 수 있다. Interactions API는 `previous_interaction_id`로 이전 요청을 잇고, `user_input` 바로 앞에 `system_input`을 추가해 그 시점의 변경 사항을 전달한다. 사용자 메시지에 규칙을 적는 방식과 달리 시스템 지침의 우선순위가 적용된다. 최상위 `system_instruction`과 도구 목록을 매번 동일하게 보내면 이전 대화의 프롬프트 캐시를 재사용할 수 있다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 소개한 기능",
+          "body": "Google의 제품 담당자들은 2026년 12월 3일자 소개 글에서 턴마다 `system_input`을 한 번 넣어 지침과 함수 도구 변경을 함께 전달할 수 있다고 설명한다. 지침이 충돌하면 모델이 최신 지침을 우선하며, 서로 다른 주제의 규칙은 함께 적용된다. 도구 변경은 다음 업데이트까지 유지된다. 대화 기록을 조회하면 시스템 지침이 추가된 시점과 사용자 입력, 모델 응답을 순서대로 확인할 수 있다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 원문에서 밝힌 내용"
+        },
+        {
+          "title": "실제 활용",
+          "body": "소개 글의 예시 ① 서비스 지연을 조사하던 운영 담당자가 새 버전의 배포 명령을 요청한다. 앱이 같은 턴에 배포 동결 지침을 추가하면, 에이전트는 배포 요청을 거절하고 읽기 전용 진단을 안내한다. ② 결제 검토 중인 고객이 주문 환불을 요청한다. 앱은 `issue_refund`를 제거하고 `create_escalation_ticket`을 추가한다. 에이전트는 환불이 보류된 이유를 설명하고 지원팀에 검토를 요청할 수 있다고 안내한다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "2026년 12월 6일 수집 시점에 Hacker News의 Show HN 게시물은 게시 약 3시간 뒤 51점과 댓글 10개를 기록했다. 제공 자료에는 댓글 본문이나 이슈 목록이 없어 사용자가 지적한 장단점과 문제의 해결 상태는 미확인이다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다. 캐시 재사용은 Google 제품 담당자의 기능 설명이며, 제공 자료에는 공식 벤치마크와 외부 성능 측정 결과가 모두 없다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "공개 프리뷰는 Interactions API의 `v1beta`에서 Gemini 4 전 모델을 지원하며, 소개 글은 Python `google.genai` 사용 예를 제시한다. 패키지 버전, 설치 절차, 라이선스 조건과 모델별 단가는 미확인이다. 별도 기능 요금은 없고, 새 지침은 일반 입력 토큰 단가가 적용된다. 이전 턴에는 캐시 토큰 요금이 적용될 수 있다. 변경 대상은 함수 도구로 제한되며 MCP 서버 도구는 제외된다. 백엔드에서 함수 호출을 별도로 인가하고, 긴 세션 중 호출 가능한 함수를 바꿔야 하는 팀에 적합하다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "Gemini API, 캐시를 유지하며 대화 중 규칙 변경",
+      "topic": "에이전트 세션 관리",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "kind": "reporting"
+        },
+        {
+          "id": "s2",
+          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
+          "url": "https://news.ycombinator.com/item?id=50785466",
+          "kind": "community"
+        }
+      ],
+      "reviewedAt": "2026-12-06T20:00:56.231Z"
+    },
+    {
+      "id": "63aed789bb90d69e",
+      "category": "project",
+      "title": "Niko1221/Strata",
+      "source": "GitHub",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 53.9,
+        "components": {
+          "dailyAttention": 28,
+          "measuredVelocity": 27.2,
+          "freshness": 0.1,
+          "activity": 6.1,
+          "earlyDiscovery": 0,
+          "totalAttention": 3.8,
+          "curationPenalty": 0,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "GitHub 오늘 별 +2,847개",
+          "별 +974개 / 11.2시간 · 시간당 87개",
+          "최근 7일 내 코드 변경 관측"
+        ],
+        "signals": [
+          {
+            "label": "GitHub 오늘 별 +2,847개",
+            "url": "https://github.com/trending?since=daily"
+          },
+          {
+            "label": "별 +974개 / 11.2시간 · 시간당 87개",
+            "url": "https://github.com/niko1221/strata"
+          },
+          {
+            "label": "최근 7일 내 코드 변경 관측",
+            "url": "https://github.com/niko1221/strata"
+          }
+        ],
+        "growth": {
+          "metric": "stars",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 54952,
+          "current": 55926,
+          "delta": 974,
+          "hours": 11.2,
+          "perHour": 87
+        },
+        "family": "로컬 AI 추론",
+        "owner": "niko1221",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": "Niko1221/Strata",
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": "2026-12-05T21:13:44Z",
+      "stars": 55926,
+      "likes": null,
+      "url": "https://github.com/niko1221/strata",
+      "publishedAt": "2026-09-24T16:40:20Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "Strata는 개인용 컴퓨터에서 호환 AI 모델을 실행하는 오픈소스 추론 엔진입니다. 데스크톱 앱에서 채팅·코딩·이미지 작업을 하거나 로컬 API로 Codex CLI 같은 기존 도구에 연결할 수 있어, 자기 장비에서 모델을 구동하려는 개인과 개발자에게 유용합니다.",
+      "tags": [
+        "로컬 AI 추론"
+      ],
+      "stats": [
+        {
+          "label": "오늘",
+          "value": 2847,
+          "suffix": " stars"
+        },
+        {
+          "label": "전체",
+          "value": 55926,
+          "suffix": " stars"
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "Strata는 개인용 컴퓨터에서 대형 AI 모델을 돌릴 때 필요한 엔진 설치와 모델 선택을 한곳에서 처리하는 프로젝트입니다. 데스크톱 앱은 처음 실행할 때 그래픽카드에 맞는 엔진을 내려받고, 사용자는 장비의 메모리에 맞는 모델 팩을 골라 실행합니다. 채팅 화면에서 바로 모델을 쓰는 동시에 OpenAI·Anthropic 호환 API를 통해 기존 코딩 도구에도 같은 로컬 추론 엔진을 연결할 수 있다는 점이 특징입니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 소개하는 기능",
+          "body": "제작자는 README에서 계정 없이 쓸 수 있는 데스크톱 앱과 터미널 실행 방식, 채팅·파일·실시간 코드 미리보기를 한 창에 배치한 작업 화면을 소개합니다. 제작자는 Qwen4-35B-A3B의 Compact, Balanced, Ultra 팩이 각각 12·24·32 GiB 그래픽카드에 맞춰져 있다고 설명합니다. 세 팩 모두 6 GiB 그래픽카드 또는 16 GiB 메모리의 Mac에서 구동을 시작할 수 있고, 메모리가 많을수록 더 빠르다는 설명도 README에 실려 있습니다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "실제 활용",
+          "body": "공개 이슈 사례에서 Windows 11 사용자는 RTX 2070 SUPER로 Qwen4-35B-A3B Compact를 실행하고 로컬 OpenAI 호환 API에 28토큰짜리 프롬프트를 보냈습니다. 이 요청에서는 600토큰 응답을 받았지만, 약 250토큰을 입력한 요청에서는 엔진이 종료됐다고 보고했습니다. 활용 예시로, 개발자는 `strata connect`의 안내에 따라 Codex CLI를 로컬 모델에 연결한 뒤 함수 코드와 질문을 입력해 코드 설명을 받을 수 있습니다.",
+          "evidenceIds": [
+            "s2",
+            "s4"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "2026년 12월 7일 등록된 GitHub 이슈 표본 4건은 저장소 소속 표시가 없는 작성자가 올렸고, 제공 자료에서 모두 열린 상태입니다. RTX 2070 SUPER에서는 짧은 입력에 응답했지만 입력이 길어지면 엔진이 종료됐다는 보고가 있었습니다. 다른 세 건은 Debian 13에서 파일 첨부 시 웹 화면으로 전환되는 문제, Windows의 SMB/Samba 공유 폴더 저장 실패, 모델 재로딩 직후 에이전트 응답 지연을 다룹니다. README는 벤치마크 문서를 안내합니다. 이슈 표본은 특정 환경의 경험을 담고 있어 독립적인 사용자 평가를 충분히 확보하지 못했습니다.",
+          "evidenceIds": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "MIT 라이선스인 Strata는 Windows x64, Linux x86_64, macOS arm64용 데스크톱 설치 파일을 안내하며 첫 실행 때 엔진을 내려받습니다. README에서 Intel Arc는 Linux, Apple Silicon은 M1 이상이며 Radeon RX 6800·6900 지원은 실험 단계입니다. 로컬 추론에 외부 API 호출은 필요 없으며, 모델별 라이선스와 외부 서비스 요금은 제공 자료에서 미확인입니다. 지원 장비에서 채팅이나 코딩 도구를 로컬로 쓰려는 개인에게 적합합니다. RTX 2070 SUPER에서 긴 입력을 처리하거나 Windows에서 SMB 공유 폴더를 편집하는 작업에는 열린 오류 보고가 있습니다.",
+          "evidenceIds": [
+            "s1",
+            "s2",
+            "s4",
+            "s5"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "내 PC에서 AI 모델을 실행하고 코딩 도구에 연결하는 Strata",
+      "topic": "로컬 AI 추론",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "저장소 공식 정보",
+          "url": "https://github.com/niko1221/strata",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "label": "제작자 README",
+          "url": "https://github.com/Niko1221/Strata/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s3",
+          "label": "공개 이슈 #8580",
+          "url": "https://github.com/Niko1221/Strata/issues/8580",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "공개 이슈 #8577",
+          "url": "https://github.com/Niko1221/Strata/issues/8577",
+          "kind": "user-report"
+        },
+        {
+          "id": "s5",
+          "label": "공개 이슈 #8573",
+          "url": "https://github.com/Niko1221/Strata/issues/8573",
+          "kind": "user-report"
+        },
+        {
+          "id": "s6",
+          "label": "공개 이슈 #8571",
+          "url": "https://github.com/Niko1221/Strata/issues/8571",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-07T08:05:06.276Z"
+    },
+    {
+      "id": "472ef9fe5379b397",
+      "category": "news",
+      "title": "Show HN: Agum – A Good User Messenger",
+      "source": "Hacker News · Show HN",
+      "sourceKind": "community",
+      "channel": "information",
+      "discoveryUrl": "https://news.ycombinator.com/item?id=50789218",
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 48.9,
+        "components": {
+          "freshness": 55.1,
+          "communityAttention": 5.1,
+          "repeatPenalty": -11.3
+        },
+        "badge": "커뮤니티 소식",
+        "reasons": [
+          "커뮤니티 게시 20시간 경과",
+          "Hacker News · Show HN 발견 경로",
+          "Hacker News 4점 · 댓글 2개"
+        ],
+        "signals": [
+          {
+            "label": "커뮤니티 게시 20시간 경과",
+            "url": "https://agum.com/"
+          },
+          {
+            "label": "Hacker News · Show HN 발견 경로",
+            "url": "https://news.ycombinator.com/item?id=50789218"
+          },
+          {
+            "label": "Hacker News 4점 · 댓글 2개",
+            "url": "https://news.ycombinator.com/item?id=50789218"
+          }
+        ],
+        "growth": null,
+        "family": "암호화 데스크톱 메신저",
+        "owner": "Hacker News · Show HN",
+        "repeated": true,
+        "independentCommunity": true
+      },
+      "name": null,
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": null,
+      "stars": null,
+      "likes": null,
+      "url": "https://agum.com/",
+      "publishedAt": "2026-12-06T23:57:47.000Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "Agum은 세 단어로 된 WHIM ID로 친구를 추가하고, 메시지와 파일을 직접 연결하거나 암호화된 중계로 보내는 데스크톱 메신저다. 클라우드 드라이브에 파일을 올려 공유하는 과정을 줄이고 싶거나 대화 기록을 자기 기기에만 보관하려는 사용자에게 유용하다.",
+      "tags": [
+        "암호화 데스크톱 메신저"
+      ],
+      "stats": [],
+      "signalLabel": "커뮤니티 소식",
+      "slides": [
+        {
+          "title": "Agum은 어떻게 작동하나",
+          "body": "Agum은 친구와 대화하고 파일을 주고받는 데스크톱 메신저다. 공개 규격인 WHIM 1.0에서 서버는 계정과 친구 목록, 접속 상태를 관리한다. 메시지와 파일은 별도 경로를 따라 기기 간 직접 연결이나 Magic Wormhole의 암호화 중계를 통해 전달된다. 제품 페이지에 따르면 서버는 메시지와 파일을 저장하지 않으며, 대화 기록은 각 기기에 남는다. 클라우드 드라이브에 파일을 올리고 공유 링크를 만드는 과정 없이 친구에게 보낼 수 있다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 강조한 친구 목록과 테마",
+          "body": "제품 페이지에서 제작자는 기억하기 쉬운 세 단어짜리 WHIM ID로 친구를 추가할 수 있다고 설명한다. 친구 목록에는 실시간으로 온라인 또는 자리 비움 상태가 표시되며, 자리 비움 메시지는 사용자가 설정할 수 있다. 텍스트 채팅에는 AIM에서 착안한 서식을 적용했다. ICQ, AIM, MSN에서 영감을 얻은 화면과 소리도 제품의 특징으로 소개한다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 원문에서 밝힌 내용"
+        },
+        {
+          "title": "영상과 개인 문서를 보내는 두 가지 예",
+          "body": "활용 예시 ① 영상 편집자는 친구의 WHIM ID로 친구를 추가하고, 클라우드 저장 공간을 많이 차지하는 촬영 원본을 Agum에서 파일로 보낼 수 있다. 친구는 메신저에서 원본을 받는다. 활용 예시 ② 개인 문서를 지인에게 전달하려는 사용자는 대화창에서 보낼 문서를 선택해 전송할 수 있다. 전송에는 기기 간 직접 연결이나 암호화 중계가 쓰이며, 클라우드 드라이브에 공유용 사본을 올리는 절차를 생략할 수 있다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "Show HN에서 확인된 초기 반응",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 12월 7일 수집 시점에 Hacker News의 Show HN 게시물은 게시 후 약 9시간이 지났고 4점과 댓글 1개가 기록됐다. 제공 자료에는 댓글 본문과 작성자 정보가 없어 실제 사용자가 언급한 장점이나 문제, 해결 여부를 확인할 수 없다. 제품 페이지는 제작자의 기능 설명을 담고 있으며, 공식 벤치마크 수치와 독립적인 성능 측정 결과는 제공 자료에서 확인되지 않는다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "지원 환경과 도입 전 확인할 조건",
+          "body": "제품 페이지에서 Windows와 Mac용 설치 파일을 받을 수 있다. Mac은 M1용과 Intel용이 안내되며, 1.0.0 기준 Windows 파일은 101MB, M1용 Mac 파일은 116MB로 표시된다. Agum 앱의 소스는 비공개이며, 공개된 WHIM 1.0 명세를 바탕으로 호환 클라이언트를 개발하거나 자체 서버를 운영할 수 있다. 앱 라이선스의 세부 조건, API 이용료, 최소 OS 버전과 파일 전송 상한은 미확인이다. 지원 환경을 쓰는 지인끼리 클라우드 드라이브 업로드 없이 파일을 주고받으려는 경우에 적합하다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "친구에게 메시지와 파일을 암호화해 보내는 Agum",
+      "topic": "암호화 데스크톱 메신저",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
+          "url": "https://agum.com/",
+          "kind": "reporting"
+        },
+        {
+          "id": "s2",
+          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
+          "url": "https://news.ycombinator.com/item?id=50789218",
+          "kind": "community"
+        }
+      ],
+      "reviewedAt": "2026-12-07T08:02:23.724Z"
+    },
+    {
+      "id": "5bf6ba9b9a78018f",
+      "category": "news",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "source": "arXiv",
+      "sourceKind": "paper",
+      "channel": "research",
+      "discoveryUrl": "https://arxiv.org/abs/2612.06327",
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 47.8,
+        "components": {
+          "freshness": 59.1,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "논문·연구",
+        "reasons": [
+          "연구 논문 15시간 경과",
+          "논문 등록은 동료심사 통과를 뜻하지 않음"
+        ],
+        "signals": [
+          {
+            "label": "연구 논문 15시간 경과",
+            "url": "https://arxiv.org/abs/2612.06327"
+          },
+          {
+            "label": "논문 등록은 동료심사 통과를 뜻하지 않음",
+            "url": "https://arxiv.org/abs/2612.06327"
+          }
+        ],
+        "growth": null,
+        "family": "LLM 기반 의사결정 분석",
+        "owner": "arXiv",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": null,
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": null,
+      "stars": null,
+      "likes": null,
+      "url": "https://arxiv.org/abs/2612.06327",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "의사결정 문제를 LLM이 직접 풀 때와 계산 프로그램을 작성할 때의 정확도를 비교한 연구다. 의사결정 분석을 자동화하려는 데이터 분석가와 개발자에게 코드가 계산 오류를 줄일 수 있는 범위와 매몰비용·확률 정의처럼 사람이 검토해야 할 문제 명세를 보여 준다.",
+      "tags": [
+        "LLM 기반 의사결정 분석"
+      ],
+      "stats": [],
+      "signalLabel": "논문·연구",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "정답이 알려진 고전 의사결정 문제인 Oil Wildcatter 영향도에서 LLM이 어디까지 자율적으로 분석할 수 있는지 시험한 연구다. 영향도는 선택지, 불확실한 사건, 결과 가치의 관계를 나타낸다. 저자들은 4개 제공사의 모델 7개를 대상으로 모델이 응답 안에서 직접 수치를 계산하는 방식과 계산 프로그램을 작성하는 방식을 비교했다. 같은 문제를 푸는 두 방식에서 계산 단계와 문제를 계산 가능한 형태로 옮기는 단계에 각각 어떤 오류가 생기는지 살폈다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "논문 저자의 소개",
+          "body": "저자들은 7개 모델 전체에서 프로그램을 작성한 실행의 82%가 완전히 정답이었고, 직접 답한 실행은 39%, 오차 허용 범위를 넓히면 60%였다고 설명한다. 성적이 가장 좋았던 4개 모델은 자연어 명세를 받아 작성한 풀이 프로그램이 20회 모두 정답 기반 테스트 29개를 통과했고, 영어로 제시된 의사결정 문제 4개를 128회 모두 올바르게 정식화했다고 보고했다. 직접 계산의 단일 단계에서는 구조화 출력에서 추론 필드를 숫자 답보다 앞에 뒀을 때 결과가 안정적이었다고 설명한다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 연구자의 설명"
+        },
+        {
+          "title": "실제 활용",
+          "body": "활용 예시 1. 탐사 투자 분석가가 시험 결과의 확률과 시추 비용, 결과별 수익을 입력한다. LLM이 선택지별 기대값을 계산하는 코드를 작성하고, 코드가 결과를 산출하면 분석가는 가정과 선택지별 결과를 검토한다. 활용 예시 2. 의사결정 분석 수업의 강사가 자연어 문제와 정답이 알려진 테스트 입력을 준비한다. LLM이 문제를 정식화해 풀이 프로그램을 작성하고, 강사는 테스트별 출력과 정답을 비교해 확률 해석이나 비용 처리에서 생긴 오류를 찾는다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 12월 7일 수집 자료에는 외부 이슈·댓글·토론의 표본이 없어 게시일이나 열림·해결 상태도 확인할 수 없다. 저자 실험에서는 DeepSeek가 정식화 32회 중 21회에 매몰비용을 의사결정에 관련된 비용으로 처리했고, GPT-4o는 민감도가 필요한 곳에 양성예측도를 넣어 해당 평가 8회에서 정답을 얻지 못했다. 이는 논문 저자가 보고한 벤치마크 결과다. arXiv 등록 자체로는 동료심사 통과 여부를 알 수 없다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "저자들이 제안한 방식은 LLM이 계산할 대상을 정하고, 코드 실행 환경이 값을 구한 뒤, 검증 절차가 정식화와 계산을 점검하는 흐름이다. 제공된 초록에서는 실행 언어·버전, 설치 절차, 배포 코드의 라이선스, API 비용을 확인할 수 없다. 실험 범위에는 고전 영향도 과제와 자연어 의사결정 문제 4개가 포함됐으며, 직접 계산에서는 여러 단계를 연결할 때 오류가 발생했다. 확률의 정의와 비용 항목을 검토할 담당자가 있고 정답이 알려진 사례로 결과를 검사할 수 있는 분석팀에 적합하다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "LLM이 분석을 설계하고 코드가 계산하면",
+      "topic": "LLM 기반 의사결정 분석",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "논문 저자 초록 · 동료심사 여부 미확인",
+          "url": "https://arxiv.org/abs/2612.06327",
+          "kind": "creator"
+        }
+      ],
+      "reviewedAt": "2026-12-07T08:02:50.061Z"
+    },
+    {
+      "id": "9647b08a450e2820",
+      "category": "project",
+      "title": "thesysdev/openui",
+      "source": "GitHub",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 53.2,
+        "components": {
+          "dailyAttention": 25.3,
+          "measuredVelocity": 24.7,
+          "freshness": 0,
+          "activity": 7.9,
+          "earlyDiscovery": 0,
+          "totalAttention": 3.4,
+          "curationPenalty": 0,
+          "communityAttention": 0,
+          "repeatPenalty": -8.1
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "GitHub 오늘 별 +1,306개",
+          "별 +641개 / 11.2시간 · 시간당 57.3개",
+          "최근 7일 내 코드 변경 관측"
+        ],
+        "signals": [
+          {
+            "label": "GitHub 오늘 별 +1,306개",
+            "url": "https://github.com/trending?since=daily"
+          },
+          {
+            "label": "별 +641개 / 11.2시간 · 시간당 57.3개",
+            "url": "https://github.com/thesysdev/openui"
+          },
+          {
+            "label": "최근 7일 내 코드 변경 관측",
+            "url": "https://github.com/thesysdev/openui"
+          }
+        ],
+        "growth": {
+          "metric": "stars",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 19743,
+          "current": 20384,
+          "delta": 641,
+          "hours": 11.2,
+          "perHour": 57.3
+        },
+        "family": "에이전트·개발",
+        "owner": "thesysdev",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": "thesysdev/openui",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": "2026-12-07T18:02:39Z",
+      "stars": 20384,
+      "likes": null,
+      "url": "https://github.com/thesysdev/openui",
+      "publishedAt": "2024-12-02T10:40:06Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "OpenUI는 언어 모델이 만드는 응답을 차트, 표, 입력 폼 같은 화면으로 바꿔 주는 오픈소스 프레임워크다. 개발자가 사용할 컴포넌트를 정해 두면 모델은 그 범위에서 화면을 구성하고, 렌더러는 응답이 도착하는 대로 화면을 그린다. 챗봇이나 업무용 코파일럿에 기존 디자인을 유지하면서 대화형 화면을 붙이려는 개발자에게 유용하다.",
+      "tags": [
+        "생성형 UI"
+      ],
+      "stats": [
+        {
+          "label": "오늘",
+          "value": 1306,
+          "suffix": " stars"
+        },
+        {
+          "label": "전체",
+          "value": 20384,
+          "suffix": " stars"
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "OpenUI는 챗봇의 응답에 표나 입력 폼이 필요할 때, 개발자가 등록한 컴포넌트로 그 화면을 구성할 수 있게 한다. 컴포넌트 정의에서 시스템 프롬프트를 만들고, 모델이 반환한 OpenUI Lang 출력을 렌더러가 토큰이 도착하는 순서에 따라 해석해 화면을 점진적으로 그린다. 전용 언어와 스트리밍 렌더러를 함께 제공하며, 컴포넌트에 전달할 속성의 구조는 Zod 스키마로 정할 수 있다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 강조한 기능",
+          "body": "제작자는 React, Vue, Svelte, Angular용 런타임을 제공하며, React에는 차트·폼·표 라이브러리와 미리 구성된 채팅 화면도 포함한다고 설명한다. 제작자는 또 7가지 UI 시나리오를 GPT-5 인코더로 계산했을 때 OpenUI Lang의 총 토큰 수가 Vercel JSON-Render보다 52.8%, Thesys C1 JSON보다 51.7% 적었다고 설명한다. 단일 시나리오의 최대 감소율은 문의 폼에서 Vercel JSON-Render 대비 67.1%였다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "실제로 어떻게 쓸까",
+          "body": "활용 예시 1. 사내 분석 담당자가 챗봇에 월별 매출 집계 데이터를 넣고 추세를 보여 달라고 요청한다. 모델은 등록된 차트와 표를 조합하고, 채팅 화면에는 그래프와 월별 수치가 차례로 나타난다.\n활용 예시 2. 고객지원팀이 상담 도우미에 이름, 이메일, 문의 내용을 받는 화면을 만들어 달라고 요청한다. 모델은 등록된 입력 컴포넌트로 폼을 구성하고, 상담 화면에 고객이 기입할 필드를 표시한다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "공개 이슈에서 확인된 반응",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 12월 6일 UTC에 등록된 이슈 3건을 제목 기준으로 보면 발신자 ID 등록 요청(#1837), 지갑 데모 코드(#1836), 모의 출금 안내(#1834)였다. 수집 시점에 #1836은 열려 있었고 나머지 2건은 닫혀 있었다. 모두 댓글이 0개였고 본문에는 기본 버그 신고 양식만 있어 OpenUI의 장점이나 재현 가능한 문제, 해결 여부를 확인하기 어려웠다. 토큰 비교 수치는 제작자의 벤치마크다.",
+          "evidenceIds": [
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 전에 볼 조건",
+          "body": "TypeScript 기반의 MIT 라이선스 프로젝트다. npm·npx를 쓸 수 있는 환경에서 `npx @openuidev/cli@latest create --name genui-chat-app`으로 예제 앱을 만들 수 있고, Vue 3와 Svelte 5용 패키지도 제공된다. 최소 Node.js 버전과 모델 API 요금은 제공 자료에서 미확인이다. 벤치마크는 7개 화면의 토큰 수를 비교한 결과여서 실제 응답 시간이나 운영비를 산정하기에는 자료가 부족하다. 컴포넌트를 등록하고 모델 호출을 연결할 수 있는 웹 앱 팀에 적합하다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "모델 응답을 차트와 폼으로 그려 주는 OpenUI",
+      "topic": "생성형 UI",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "저장소 공식 정보",
+          "url": "https://github.com/thesysdev/openui",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "label": "제작자 README",
+          "url": "https://github.com/thesysdev/openui/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s3",
+          "label": "공개 이슈 #1837",
+          "url": "https://github.com/thesysdev/openui/issues/1837",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "공개 이슈 #1836",
+          "url": "https://github.com/thesysdev/openui/issues/1836",
+          "kind": "user-report"
+        },
+        {
+          "id": "s5",
+          "label": "공개 이슈 #1834",
+          "url": "https://github.com/thesysdev/openui/issues/1834",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-06T20:04:58.241Z"
+    },
+    {
+      "id": "1970f2aab6a882fb",
+      "category": "project",
+      "title": "unslothai/unsloth",
+      "source": "GitHub",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 40.8,
+        "components": {
+          "dailyAttention": 21.8,
+          "measuredVelocity": 18.4,
+          "freshness": 0,
+          "activity": 8,
+          "earlyDiscovery": 0,
+          "totalAttention": 3.9,
+          "curationPenalty": 0,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "GitHub 오늘 별 +483개",
+          "별 +222개 / 11.2시간 · 시간당 19.8개",
+          "최근 7일 내 코드 변경 관측"
+        ],
+        "signals": [
+          {
+            "label": "GitHub 오늘 별 +483개",
+            "url": "https://github.com/trending?since=daily"
+          },
+          {
+            "label": "별 +222개 / 11.2시간 · 시간당 19.8개",
+            "url": "https://github.com/unslothai/unsloth"
+          },
+          {
+            "label": "최근 7일 내 코드 변경 관측",
+            "url": "https://github.com/unslothai/unsloth"
+          }
+        ],
+        "growth": {
+          "metric": "stars",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 81815,
+          "current": 82037,
+          "delta": 222,
+          "hours": 11.2,
+          "perHour": 19.8
+        },
+        "family": "음성·오디오",
+        "owner": "unslothai",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": "unslothai/unsloth",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": "2026-12-07T19:10:03Z",
+      "stars": 82037,
+      "likes": null,
+      "url": "https://github.com/unslothai/unsloth",
+      "publishedAt": "2023-11-29T16:50:09Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "Unsloth는 대형 언어 모델과 확산 모델을 로컬에서 실행하고 미세조정하는 도구다. 데스크톱 앱과 웹 화면에서 모델을 다루거나 Python 코드로 학습을 구성할 수 있다. 로컬 모델을 코딩 에이전트에 연결하려는 개발자와 자체 데이터로 모델을 학습해 배포하려는 팀에 유용하다.",
+      "tags": [
+        "로컬 AI 모델 실행·학습"
+      ],
+      "stats": [
+        {
+          "label": "오늘",
+          "value": 483,
+          "suffix": " stars"
+        },
+        {
+          "label": "전체",
+          "value": 82037,
+          "suffix": " stars"
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "모델 실행부터 미세조정까지",
+          "body": "Unsloth는 내 컴퓨터에서 AI 모델을 실행하고, 목적에 맞게 학습한 뒤 내보내는 작업을 한 프로젝트에서 다룬다. 사용자는 Desktop 앱이나 Studio 웹 화면에서 모델을 다루거나, Core를 Python 코드에서 사용할 수 있다. 기존 GGUF 모델로 응답을 생성하고, 별도의 작업으로 자체 데이터셋을 써 모델을 미세조정한 뒤 GGUF 등으로 내보낼 수 있다. 로컬 추론 도구에서 한발 더 나아가 데이터셋 준비와 학습도 지원하는 것이 특징이다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 강조한 학습과 연결 기능",
+          "body": "제작자는 README에서 LoRA·QLoRA·전체 미세조정과 GRPO·DPO를 지원하며, Data Recipes로 PDF·CSV·DOCX에서 학습용 데이터셋을 만들 수 있다고 설명한다. 또 미세조정 속도가 2배이고 VRAM 사용량이 70% 적으면서 정확도 손실이 없다고 설명한다. 같은 README의 노트북 표에는 모델과 학습 방식에 따라 서로 다른 수치가 제시된다. 실행 기능으로는 OpenAI 호환 API와 Unsloth Start를 통한 Claude Code·Codex 연결을 소개한다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "코딩과 사내 문서 학습에 쓰는 법",
+          "body": "활용 예시 ① 개발자가 README에 나온 Qwen4-35B-A3B-GGUF를 Unsloth Start에서 지정해 Claude Code에 연결한다. 문서 오탈자를 고쳐 달라고 요청하면 에이전트가 로컬 모델을 사용해 파일을 읽고 수정할 수 있다.\n활용 예시 ② 사내 지원팀이 제품 매뉴얼 PDF와 문의 사례 CSV를 Data Recipes에 넣어 학습용 데이터셋을 만든다. 이 데이터셋으로 언어 모델을 LoRA로 미세조정한 뒤 GGUF로 내보내, 배포 전에 기존 모델과 답변을 비교할 수 있다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "공개 이슈에서 확인한 Windows 제약",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 제공된 공개 이슈 2건은 모두 2026년 12월 7일에 등록됐고 수집 당시 열려 있었다. CONTRIBUTOR가 작성한 #21986은 Windows Studio에서 끝에 역슬래시가 없는 UNC 공유 루트를 쓰면 그 아래 파일을 정상적으로 인식하지 못할 수 있다고 보고했다. 댓글은 1개였고 해결 여부는 확인되지 않았다. #21987은 미작성 양식이며 댓글이 0개였다. README의 학습 성능 수치는 제작자가 제시한 자료다.",
+          "evidenceIds": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "운영체제와 저장 경로가 도입을 가른다",
+          "body": "저장소 라이선스는 Apache-2.0이다. Desktop은 Windows x64·ARM64, macOS, Linux용 설치 파일을 제공하고 Studio는 WSL이나 Docker로도 실행할 수 있다. 제작자는 NVIDIA·AMD·Intel GPU와 CPU 지원을 안내하지만, 모델별 최소 사양과 운영체제·장치별 학습 범위는 제공 자료에서 미확인이다. 로컬 OpenAI 호환 API와 외부 서비스 연결을 지원하며, API 과금 조건과 외부 서비스 요금은 미확인이다. 로컬 실행과 미세조정을 함께 하려는 팀에 맞으며, Windows 공유 폴더를 주 저장소로 쓰는 팀은 보고된 경로 인식 문제를 도입 판단에 반영할 필요가 있다.",
+          "evidenceIds": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "Unsloth로 AI 모델을 내 PC에서 실행하고 학습하기",
+      "topic": "로컬 AI 모델 실행·학습",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "저장소 공식 정보",
+          "url": "https://github.com/unslothai/unsloth",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "label": "제작자 README",
+          "url": "https://github.com/unslothai/unsloth/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s3",
+          "label": "공개 이슈 #21987",
+          "url": "https://github.com/unslothai/unsloth/issues/21987",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "공개 이슈 #21986",
+          "url": "https://github.com/unslothai/unsloth/issues/21986",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-07T08:06:30.674Z"
+    },
+    {
+      "id": "9808a458e52f9d0b",
+      "category": "project",
+      "title": "jesdga95/basalt",
+      "source": "GitHub",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 40.3,
+        "components": {
+          "dailyAttention": 20.1,
+          "measuredVelocity": 20.4,
+          "freshness": 0.2,
+          "activity": 8,
+          "earlyDiscovery": 0,
+          "totalAttention": 2.9,
+          "curationPenalty": 0,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "GitHub 오늘 별 +304개",
+          "별 +311개 / 11.2시간 · 시간당 27.8개",
+          "최근 7일 내 코드 변경 관측"
+        ],
+        "signals": [
+          {
+            "label": "GitHub 오늘 별 +304개",
+            "url": "https://github.com/trending?since=daily"
+          },
+          {
+            "label": "별 +311개 / 11.2시간 · 시간당 27.8개",
+            "url": "https://github.com/jesdga95/basalt"
+          },
+          {
+            "label": "최근 7일 내 코드 변경 관측",
+            "url": "https://github.com/jesdga95/basalt"
+          }
+        ],
+        "growth": {
+          "metric": "stars",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 3628,
+          "current": 3939,
+          "delta": 311,
+          "hours": 11.2,
+          "perHour": 27.8
+        },
+        "family": "로컬 LLM 추론",
+        "owner": "jesdga95",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": "jesdga95/basalt",
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": "2026-12-07T18:29:33Z",
+      "stars": 3939,
+      "likes": null,
+      "url": "https://github.com/jesdga95/basalt",
+      "publishedAt": "2026-10-06T22:17:02Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "Basalt는 NVIDIA Blackwell 장비에서 대형 언어 모델을 돌리는 로컬 추론 엔진입니다. GPU 메모리에 다 담기지 않는 모델의 일부를 시스템 RAM에 두고, OpenAI·Anthropic API 형식으로 요청을 받습니다. 지원 모델을 자체 장비에서 실행하고 기존 앱에 연결하려는 개발자에게 적합합니다.",
+      "tags": [
+        "로컬 LLM 추론"
+      ],
+      "stats": [
+        {
+          "label": "오늘",
+          "value": 304,
+          "suffix": " stars"
+        },
+        {
+          "label": "전체",
+          "value": 3939,
+          "suffix": " stars"
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "1. 무엇인가",
+          "body": "Basalt는 Qwen3.8-Flash-Next나 DeepSeek-V4.1-Flash 같은 대형 언어 모델을 자체 장비에서 실행하는 C++ 추론 엔진입니다. VRAM에 다 담기지 않는 MoE 모델의 전문가 가중치를 시스템 RAM에 두고, 설정에 따라 여러 GPU도 활용합니다. 클라우드 API를 호출하는 앱이 OpenAI나 Anthropic API와 호환되는 로컬 서버에 요청을 보낼 수 있도록 연결 지점을 제공합니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "2. 제작자가 소개하는 기능",
+          "body": "제작자는 README에 나열한 모델이 모두 PDF와 텍스트 문서를 읽고, 이미지·동영상 입력은 모델별로 다르다고 설명합니다. 동영상 입력을 지원하는 모델로 Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B를 제시합니다. 동영상을 처리하려면 실행 장비에 FFmpeg를 설치하고 `--vision` 옵션을 켜야 합니다. 제작자에 따르면 Qwen3.8-Flash-Next는 NVDEC로 GPU에서 프레임을 디코딩하고, Qwen3.8-27B는 CPU에서 처리합니다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "3. 실제 활용과 활용 예시",
+          "body": "공개 사례에서 DeepSeek Harness 플러그인 개발자는 Basalt v0.7.1 콘솔의 로컬 주소를 사이드바 탭에 연결했습니다. 그 결과 운영자는 코딩 에이전트 화면에서 처리 속도, 메모리 사용 상태, 요청 대기열과 로그를 볼 수 있었습니다. 활용 예시로는 사내 문서를 검토하는 개발자가 PDF와 질문을 로컬 서버에 보내고, 지원 모델로부터 문서 요약과 검토 항목을 답변으로 받는 흐름이 있습니다.",
+          "evidenceIds": [
+            "s2",
+            "s3"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "4. 공개 이슈에서 확인한 반응",
+          "body": "2026년 12월 7일 수집 자료에서 본문을 확인한 공개 이슈는 2건이며, 둘 다 열려 있었습니다. #1737에서는 기여자가 콘솔 연동 사례를 공유했고, 댓글은 0개였습니다. #1734에서는 저장소와 소속 관계가 표시되지 않은 작성자가 GB10에서 Qwen4-35B-A3B와 `nvfp4` KV 설정을 사용했을 때 첫 요청이 멈춰 약 60초 뒤 엔진이 종료된다고 보고했습니다. 댓글은 1개였고 수정 완료는 확인되지 않았습니다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다.",
+          "evidenceIds": [
+            "s3",
+            "s4"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "5. 도입 전에 확인할 조건",
+          "body": "CUDA 13과 Blackwell GPU가 필요합니다. x86-64는 AVX2를 갖춘 Linux 또는 Windows 10 1903+를 지원하고, GB10은 Linux Arm64에서 실행됩니다. RTX Spark의 Windows on Arm은 소스 빌드가 필요합니다. Ubuntu 22.04는 glibc 버전 제약으로 사전 빌드판 대신 소스 빌드나 컨테이너를 써야 합니다. 엔진은 MIT이며 모델은 각 카드의 라이선스를 따릅니다. 호환 API는 로컬에서 실행되며 호출 요금은 자료에서 미확인입니다. 지원 장비와 모델에 필요한 시스템 RAM을 확보한 팀에 적합합니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "Blackwell에서 GPU와 RAM을 함께 쓰는 Basalt",
+      "topic": "로컬 LLM 추론",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "저장소 공식 정보",
+          "url": "https://github.com/jesdga95/basalt",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "label": "제작자 README",
+          "url": "https://github.com/jesdga95/basalt/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s3",
+          "label": "공개 이슈 #1737",
+          "url": "https://github.com/jesdga95/basalt/issues/1737",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "공개 이슈 #1734",
+          "url": "https://github.com/jesdga95/basalt/issues/1734",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-07T08:04:37.976Z"
+    },
+    {
+      "id": "1a0b3b89eb0d40e0",
+      "category": "model",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 47.7,
+        "components": {
+          "nativeTrend": 17.1,
+          "freshness": 15.6,
+          "measuredVelocity": 20,
+          "totalAttention": 3.1,
+          "communityAttention": 0,
+          "repeatPenalty": -8.1
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "Hugging Face 트렌딩 6위 관측",
+          "좋아요 +135개 / 11.2시간",
+          "공개 3일 이내 모델"
+        ],
+        "signals": [
+          {
+            "label": "Hugging Face 트렌딩 6위 관측",
+            "url": "https://huggingface.co/models?sort=trending"
+          },
+          {
+            "label": "좋아요 +135개 / 11.2시간",
+            "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+          },
+          {
+            "label": "공개 3일 이내 모델",
+            "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+          }
+        ],
+        "growth": {
+          "metric": "likes",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 658,
+          "current": 793,
+          "delta": 135,
+          "hours": 11.2,
+          "perHour": 12.1
+        },
+        "family": "비전·멀티모달",
+        "owner": "ista-daslab",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": null,
+      "topics": [
+        "gguf",
+        "gsq",
+        "rco",
+        "quantization",
+        "mixed-precision",
+        "ist-daslab",
+        "moe",
+        "qwen4",
+        "image-text-to-text",
+        "arxiv:2604.18556",
+        "arxiv:2605.00649",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": "image-text-to-text",
+      "pushedAt": null,
+      "stars": null,
+      "likes": 793,
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "publishedAt": "2026-12-05T18:27:15.000Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "ISTA-DASLab이 Qwen4-35B-A3B의 가중치를 텐서별로 다른 정밀도로 압축해 GGUF 네 가지로 공개했다. Qwen4를 지원하는 llama.cpp로 모델을 직접 구동하려는 개발자는 GPU에 올라가는 가중치 크기를 기준으로 파일을 고를 수 있다. 구동에는 별도의 n-gram 테이블도 필요하다.",
+      "tags": [
+        "모델 양자화"
+      ],
+      "stats": [
+        {
+          "label": "Downloads",
+          "value": 491350
+        },
+        {
+          "label": "Likes",
+          "value": 793
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "무엇인가 — 텐서마다 다른 정밀도로 압축",
+          "body": "Qwen4-35B-A3B를 로컬에서 구동할 때 GPU에 올라가는 가중치 용량을 줄인 GGUF 모델 모음이다. 모든 가중치 텐서에 같은 양자화 형식을 적용하는 균일 방식과 달리, GSQ로 각 텐서의 압축 후보를 만들고 RCO로 전체 용량 한도 안에서 텐서별 형식을 고른다. 그 결과 평균 2.75~3.50비트의 네 가지 GGUF가 나온다. 이 평균에는 입력 토큰 임베딩, 별도 n-gram 테이블, 다중 토큰 예측 계층이 포함되지 않는다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자의 소개 — 자체 벤치마크와 측정 조건",
+          "body": "제작자는 AIME25, GPQA-Diamond, LiveCodeBench v6의 평균 점수에서 IQ3_XXS가 원본 BF16 모델의 99.6%, IQ3_S가 99.1%를 기록했으며, 두 버전의 점수 차이는 측정 오차 범위라고 설명한다. 세 시험은 BF16 n-gram 테이블과 추론 설정 `xhigh`를 사용했고, AIME25는 10회, 나머지 두 시험은 각각 3회 실행해 평균을 냈다. 제작자가 소개한 GSQ와 RCO의 arXiv 등록은 동료심사 통과를 뜻하지 않는다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "실제 활용 — 터미널에서 묻고 이미지로 질문하기",
+          "body": "README 실행 예시에서 로컬 모델을 시험하는 개발자는 IQ3_XXS와 BF16 n-gram 테이블을 준비한 뒤 `llama-cli`에 혼합 정밀도 양자화를 설명해 달라는 프롬프트를 넣어 텍스트 응답을 생성할 수 있다. 활용 예시로, 이미지 입력을 시험하는 개발자는 `--mmproj`로 비전 프로젝터를 불러온 `llama-server`에 화면 캡처와 보이는 항목을 설명해 달라는 질문을 보내고, 화면에 대한 텍스트 설명을 받을 수 있다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응 — 열린 토론 4건에서 확인한 내용",
+          "body": "2026년 12월 6일(UTC)에 올라온 Hugging Face 토론 4건은 수집 시점에 모두 열린 상태였다. 제목 기준으로 #15는 loop transformer 적용 여부를 묻고, #16은 비판적인 반응을 보인다. 제공된 자료에는 댓글 본문이 없어 구체적인 장단점이나 답변은 확인하기 어렵다. n-gram 사용법을 다룬 고정 글 #14는 저장소 소유자 측이 작성했다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다. 성능 수치는 제작자의 자체 벤치마크에 근거한다.",
+          "evidenceIds": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단 — GPU 가중치와 시스템 메모리를 함께 고려",
+          "body": "Qwen4를 지원하는 llama.cpp가 필요하다. 모델 파일과 n-gram 테이블을 받아 테이블을 두 번째 GGUF로 연결하거나, 지원 빌드에서 `--ple`로 지정한다. 제작자 표에서 `-ngl 99` 기준 GPU에 올라가는 가중치는 11.88~15.11 GB다. 시스템 메모리에서 읽는 테이블은 BF16 40.96 GB, Q8_0 21.76 GB이며 제작자는 Q8_0 벤치마크를 공개하지 않았다. 가중치 라이선스는 Apache 2.0이다. 최소 시스템 RAM과 호스팅 API 요금은 미확인이다. 파일 용량과 실행 환경을 감당하며 로컬 추론을 운영할 개발자에게 적합하다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "Qwen4 가중치를 텐서별로 압축한 GGUF",
+      "topic": "모델 양자화",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "모델 제작자 설명",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s2",
+          "label": "모델 공개 정보",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "label": "모델 토론 #14",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/14",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "모델 토론 #16",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/16",
+          "kind": "user-report"
+        },
+        {
+          "id": "s5",
+          "label": "모델 토론 #15",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/15",
+          "kind": "user-report"
+        },
+        {
+          "id": "s6",
+          "label": "모델 토론 #13",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/13",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-06T20:04:04.160Z"
+    },
+    {
+      "id": "0bcb55082c56199e",
+      "category": "project",
+      "title": "jundot/omlx",
+      "source": "GitHub",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 38.2,
+        "components": {
+          "dailyAttention": 20.2,
+          "measuredVelocity": 15.5,
+          "freshness": 0,
+          "activity": 7.2,
+          "earlyDiscovery": 0,
+          "totalAttention": 3.5,
+          "curationPenalty": 0,
+          "communityAttention": 0,
+          "repeatPenalty": -8.1
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "GitHub 오늘 별 +305개",
+          "별 +132개 / 11.2시간 · 시간당 11.8개",
+          "최근 7일 내 코드 변경 관측"
+        ],
+        "signals": [
+          {
+            "label": "GitHub 오늘 별 +305개",
+            "url": "https://github.com/trending?since=daily"
+          },
+          {
+            "label": "별 +132개 / 11.2시간 · 시간당 11.8개",
+            "url": "https://github.com/jundot/omlx"
+          },
+          {
+            "label": "최근 7일 내 코드 변경 관측",
+            "url": "https://github.com/jundot/omlx"
+          }
+        ],
+        "growth": {
+          "metric": "stars",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 24850,
+          "current": 24982,
+          "delta": 132,
+          "hours": 11.2,
+          "perHour": 11.8
+        },
+        "family": "추론·인프라",
+        "owner": "jundot",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": "jundot/omlx",
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": "2026-12-07T02:30:46Z",
+      "stars": 24982,
+      "likes": null,
+      "url": "https://github.com/jundot/omlx",
+      "publishedAt": "2026-02-13T14:13:27Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "oMLX는 Apple Silicon Mac에서 여러 AI 모델을 로컬 API로 제공하는 추론 서버입니다. 들어오는 요청을 묶어 처리하고, 반복되는 입력의 계산 결과를 RAM과 SSD에 저장해 재사용합니다. 코딩 도구를 로컬 모델에 연결하거나, 여러 모델을 한곳에서 관리하려는 개발자에게 유용합니다.",
+      "tags": [
+        "로컬 LLM 추론 인프라"
+      ],
+      "stats": [
+        {
+          "label": "오늘",
+          "value": 305,
+          "suffix": " stars"
+        },
+        {
+          "label": "전체",
+          "value": 24982,
+          "suffix": " stars"
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "oMLX는 모델 폴더에서 LLM과 이미지 입력을 받는 VLM 등을 찾아 OpenAI·Anthropic 호환 API로 제공하는 서버입니다. 여러 요청이 들어오면 연속 배치로 묶어 처리합니다. 입력 앞부분이 같은 요청은 RAM이나 SSD의 KV 캐시에서 이전 계산 결과를 불러옵니다. Mac 메뉴 막대에서 서버를 시작하고, 관리 화면에서 자주 쓰는 모델을 메모리에 고정하거나 모델별 설정을 바꿀 수 있는 점이 특징입니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 강조한 기능",
+          "body": "제작자는 RAM 캐시가 차면 KV 블록을 SSD로 옮기고, 같은 입력 앞부분이 다시 들어오면 서버를 재시작한 뒤에도 블록을 불러올 수 있다고 설명합니다. Claude Code 연동에서는 모델의 실제 컨텍스트 한도를 전달해 대화 압축에 반영하고, 긴 입력을 처리하는 동안 연결 유지 신호를 보낸다고 설명합니다. 관리 화면의 벤치마크는 입력을 처리하는 속도와 새 토큰을 생성하는 속도를 따로 측정하며, 입력 앞부분의 캐시가 일부 맞는 조건도 시험할 수 있습니다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "실제 활용",
+          "body": "활용 예시 1. 개발자가 Codex에 함수 코드와 변경 요청을 입력합니다. oMLX에 연결한 Codex에서 로컬 모델을 선택하면, 해당 모델이 코드 수정안을 응답으로 생성합니다.\n활용 예시 2. 회의록을 만드는 담당자가 VibeVoice-ASR을 설치한 뒤 회의 녹음 파일과 모델 ID를 전사 API에 보냅니다. 응답에는 전체 전사문과 녹음 길이, 발화 구간별 시작·종료 시각과 화자 라벨이 담깁니다. 화자 라벨은 해당 녹음 안에서만 유효합니다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 12월 6일에 접수된 외부 사용자 보고 3건은 수집 시점에 모두 열려 있었고 댓글은 0개였습니다. #6101은 0.8.5로 업데이트한 뒤 Inkling-2-Mini 모델이 로드되지 않았다고 보고했고, #6093은 특정 Qwen4 체크포인트에서 가중치 차원 불일치를 보고했습니다. #6096의 M1 Max 단일 요청 테스트에서는 MTP를 켰을 때 짧은 코드 입력이 58에서 65토큰/초로 빨라졌지만, 99k 컨텍스트에서는 40에서 23토큰/초로 느려졌습니다. 이 수치는 사용자 1명의 측정이며 제작자 벤치마크와 별개입니다.",
+          "evidenceIds": [
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "Apache-2.0으로 배포되며 Apple Silicon Mac과 macOS 15.0 이상이 필요합니다. 소스 설치 요구 사항은 Python 3.11~3.13입니다. DMG에는 네이티브 커널이 포함되며, Homebrew나 소스에서 직접 빌드하려면 전체 Xcode와 Metal 도구가 필요합니다. 일부 모델 계열은 커널 없이 실행하면 더 느린 범용 경로를 사용한다고 제작자는 설명합니다. API 요청은 Mac에서 처리하며 외부 연동 도구의 요금은 자료에서 미확인입니다. 모델별 로드 실패와 긴 입력에서의 속도 저하가 보고된 만큼, 사용할 체크포인트와 입력 길이가 정해진 Apple Silicon 개발 환경에 적합합니다.",
+          "evidenceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "Mac에서 모델을 돌리고 SSD에 캐시를 남기는 oMLX",
+      "topic": "로컬 LLM 추론 인프라",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "저장소 공식 정보",
+          "url": "https://github.com/jundot/omlx",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "label": "제작자 README",
+          "url": "https://github.com/jundot/omlx/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s3",
+          "label": "공개 이슈 #6101",
+          "url": "https://github.com/jundot/omlx/issues/6101",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "공개 이슈 #6096",
+          "url": "https://github.com/jundot/omlx/issues/6096",
+          "kind": "user-report"
+        },
+        {
+          "id": "s5",
+          "label": "공개 이슈 #6093",
+          "url": "https://github.com/jundot/omlx/issues/6093",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-06T20:05:51.229Z"
+    },
+    {
+      "id": "c3885bfd56234a6b",
+      "category": "model",
+      "title": "Amazon-FMR/Ergo",
+      "source": "Hugging Face",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 36.9,
+        "components": {
+          "nativeTrend": 24.2,
+          "freshness": 6.6,
+          "measuredVelocity": 13.6,
+          "totalAttention": 3.7,
+          "communityAttention": 0,
+          "repeatPenalty": -11.3
+        },
+        "badge": "단기 관심 증가",
+        "reasons": [
+          "Hugging Face 트렌딩 3위 관측",
+          "좋아요 +46개 / 11.2시간",
+          "공개 14일 이내 모델"
+        ],
+        "signals": [
+          {
+            "label": "Hugging Face 트렌딩 3위 관측",
+            "url": "https://huggingface.co/models?sort=trending"
+          },
+          {
+            "label": "좋아요 +46개 / 11.2시간",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo"
+          },
+          {
+            "label": "공개 14일 이내 모델",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo"
+          }
+        ],
+        "growth": {
+          "metric": "likes",
+          "baselineAt": "2026-12-07T08:00:20.211Z",
+          "observedAt": "2026-12-07T19:11:49.119Z",
+          "baseline": 2576,
+          "current": 2622,
+          "delta": 46,
+          "hours": 11.2,
+          "perHour": 4.1
+        },
+        "family": "추론·인프라",
+        "owner": "amazon-fmr",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": null,
+      "topics": [
+        "transformers",
+        "safetensors",
+        "ergo",
+        "text-generation",
+        "conversational",
+        "moe",
+        "coding",
+        "en",
+        "base_model:Amazon-FMR/Ergo-bf16",
+        "base_model:quantized:Amazon-FMR/Ergo-bf16",
+        "license:other",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "mxfp4",
+        "region:us"
+      ],
+      "discoveryTopic": null,
+      "pipelineTag": "text-generation",
+      "pushedAt": null,
+      "stars": null,
+      "likes": 2622,
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "publishedAt": "2026-11-23T19:59:25.000Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "Amazon Ergo는 복잡한 소프트웨어 작업을 여러 단계에 걸쳐 처리하도록 설계된 공개 가중치 언어 모델이다. 100만 토큰 규모의 문맥에 코드, 설계 문서, 테스트 로그를 함께 담을 수 있어 여러 파일을 다루는 개발팀이나 코딩 에이전트를 구축하는 팀에 유용하다. Amazon Bedrock API와 자체 호스팅을 지원한다.",
+      "tags": [
+        "코딩 에이전트 모델"
+      ],
+      "stats": [
+        {
+          "label": "Downloads",
+          "value": 27306
+        },
+        {
+          "label": "Likes",
+          "value": 2622
+        }
+      ],
+      "signalLabel": "단기 관심 증가",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "Amazon Frontier Model Research(FMR)가 개발한 Ergo는 여러 파일과 작업 단계를 오가는 소프트웨어 엔지니어링을 겨냥한다. 제작자 설명에 따르면 Mixture-of-Experts(MoE) 구조로 전체 1조 1,000억 개 파라미터 중 토큰당 약 550억 개를 활성화한다. 코드와 문서를 한 요청에 담을 수 있는 약 100만 토큰의 문맥과, 실행 환경을 직접 구성할 수 있도록 MXFP4·MXFP8·BF16 가중치를 공개한 점이 특징이다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자의 소개",
+          "body": "제작자는 복잡하고 오래 걸리는 코딩 작업과 빠른 텍스트 생성을 핵심으로 내세운다. Amazon이 직접 실행한 평가에서 DeepSWE는 첫 시도 통과율 74.2%, Terminal-Bench 4.0은 46.2%, 사내 FMR-Bench AI SWE는 65.4%였다고 설명한다. 생성 속도는 Amazon Bedrock에서 초당 출력 토큰 400개 이상, 제한적으로 제공하는 Turbo 모드에서 초당 2,200개에 이른다고 밝힌다. Turbo 요금은 추후 공개할 예정이다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "실제 활용",
+          "body": "활용 예시 1. 백엔드 개발자가 관련 소스와 실패한 테스트 로그를 입력한다. 코딩 에이전트에 수정과 재검증을 맡기고, 검토할 코드 변경안과 테스트 결과를 받는다.\n활용 예시 2. 플랫폼 엔지니어가 여러 서비스의 코드와 API 변경 명세를 입력한다. 모델이 기존 인터페이스를 호출하는 곳을 찾아, 서비스별 수정 목록과 변경 초안을 작성하도록 한다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "2026년 12월 4~6일에 올라온 Hugging Face 토론 4건은 자료 수집 당시 모두 열려 있었고, 댓글은 건당 1~4개였다. 제목 기준으로 #30은 B200 8개 노드의 SGLang 실행과 Bedrock 비교를, #29는 2비트 변형이 GPU 2개에서 초당 11토큰, MacBook에서 3토큰을 냈다는 보고를 담았다. 측정 조건과 재현 여부는 미확인이다. 제작자 표는 자체 실행과 공개 리더보드 결과를 구분한다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다.",
+          "evidenceIds": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "Amazon Bedrock은 100만 토큰당 입력 $1, 캐시된 입력 $0.03, 출력 $3이다. 자체 실행은 SGLang과 vLLM을 지원하며, Hugging Face Transformers로 추론하거나 미세조정할 때는 BF16을 권장한다. 다운로드 용량은 MXFP4 626GB~BF16 2.22TB이며 최소 GPU·메모리 요건은 미확인이다. Amazon Ergo Open-Weights License는 허용 사용 정책을 지키면 상업 이용과 재배포를 무료로 허용한다. 이미지를 읽을 수 없고 간단한 작업에도 추론 토큰을 쓰므로, 긴 코드 작업이 잦은 개발팀에 적합하다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "긴 코드 작업을 위한 공개 가중치 모델 Amazon Ergo",
+      "topic": "코딩 에이전트 모델",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "모델 제작자 설명",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/README.md",
+          "kind": "creator"
+        },
+        {
+          "id": "s2",
+          "label": "모델 공개 정보",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "label": "모델 토론 #30",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo/discussions/30",
+          "kind": "user-report"
+        },
+        {
+          "id": "s4",
+          "label": "모델 토론 #29",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo/discussions/29",
+          "kind": "user-report"
+        },
+        {
+          "id": "s5",
+          "label": "모델 토론 #28",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo/discussions/28",
+          "kind": "user-report"
+        },
+        {
+          "id": "s6",
+          "label": "모델 토론 #27",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo/discussions/27",
+          "kind": "user-report"
+        }
+      ],
+      "reviewedAt": "2026-12-07T08:03:44.150Z"
+    },
+    {
+      "id": "21f8cfe8d198376b",
+      "category": "project",
+      "title": "Oiltheexemplify/ai-crypto-signals",
+      "source": "GitHub",
+      "sourceKind": "official",
+      "channel": "information",
+      "discoveryUrl": null,
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 24.5,
+        "components": {
+          "dailyAttention": 0,
+          "measuredVelocity": 0,
+          "freshness": 16.7,
+          "activity": 6.8,
+          "earlyDiscovery": 7.3,
+          "totalAttention": 1.8,
+          "curationPenalty": 0,
+          "communityAttention": 0,
+          "repeatPenalty": -8.1
+        },
+        "badge": "새로운 발견",
+        "reasons": [
+          "공개 3일 이내 신규 프로젝트",
+          "최근 7일 내 코드 변경 관측"
+        ],
+        "signals": [
+          {
+            "label": "공개 3일 이내 신규 프로젝트",
+            "url": "https://github.com/oiltheexemplify/ai-crypto-signals"
+          },
+          {
+            "label": "최근 7일 내 코드 변경 관측",
+            "url": "https://github.com/oiltheexemplify/ai-crypto-signals"
+          }
+        ],
+        "growth": null,
+        "family": "암호화폐 매매 신호",
+        "owner": "oiltheexemplify",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": "Oiltheexemplify/ai-crypto-signals",
+      "topics": [
+        "ai",
+        "bitcoin",
+        "crypto",
+        "ethereum",
+        "machine-learning",
+        "telegram-bot",
+        "trading",
+        "trading-signals",
+        "windows"
+      ],
+      "discoveryTopic": "machine-learning",
+      "pipelineTag": null,
+      "pushedAt": "2026-12-06T16:25:58Z",
+      "stars": 176,
+      "likes": null,
+      "url": "https://github.com/oiltheexemplify/ai-crypto-signals",
+      "publishedAt": "2026-12-05T05:53:18Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "AI Crypto Signals는 시세·거래량·호가를 읽어 Windows에서 매매 신호를 계산하고 데스크톱이나 Telegram으로 전달하는 도구입니다. 암호화폐를 직접 매매하는 사용자가 진입가·익절가·손절가와 신호의 근거를 함께 살펴볼 수 있습니다. 신호 정확도에 대한 독립 평가는 제공 자료에서 확인되지 않았습니다.",
+      "tags": [
+        "암호화폐 매매 신호"
+      ],
+      "stats": [
+        {
+          "label": "Stars",
+          "value": 176
+        },
+        {
+          "label": "Code",
+          "value": 87,
+          "suffix": " forks"
+        }
+      ],
+      "signalLabel": "새로운 발견",
+      "slides": [
+        {
+          "title": "무엇인가",
+          "body": "AI Crypto Signals는 시세를 계속 지켜보기 어려운 사용자를 위해 매매 조건이 맞을 때 알림을 보내는 도구입니다. README에 따르면 Windows에서 실행되는 모델은 두 시간 구간의 이동평균 기울기로 추세를 보고, 가격 변화율로 모멘텀을 살피며, 거래량과 호가 잔량으로 움직임을 확인합니다. 조건이 맞으면 진입가·익절가·손절가를 제시합니다. 제작자가 기존 신호 채널과의 차이로 내세우는 점은 각 알림에 시간 구간, 신뢰도 점수, 판단 이유를 함께 표시한다는 것입니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "제작자가 소개한 기능",
+          "body": "제작자는 BTC·ETH·SOL과 주요 알트코인 30종을 대상으로 15분·1시간·4시간 신호를 제공하고, 최근 6개월 데이터를 살펴볼 수 있는 백테스트 패널을 갖췄다고 설명합니다. 저유동성 필터는 기본으로 켜져 있으며, 사용자가 정한 위험 수준에 따라 포지션 크기를 계산하는 기능도 소개합니다. 제작자 설명에서 0~100점의 신뢰도는 필터가 얼마나 일치하는지 보여주는 대략적인 지표이며, 승률은 별도로 검증해야 합니다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "02 / 제작자의 설명"
+        },
+        {
+          "title": "실제 활용",
+          "body": "README의 신호 형식 예시에서 ETH/USDT를 보는 사용자는 시세·거래량·호가를 바탕으로 생성된 1시간 롱 알림을 받습니다. 알림에는 진입가 3,412.50, 익절가 3,498.00, 손절가 3,366.00과 점수 78이 표시돼 매매 계획과 대조할 수 있습니다. 또 다른 활용 예시로, 자리를 자주 비우는 사용자가 Windows 앱에 Telegram 봇 토큰을 등록하고 데스크톱 알림을 끄면 휴대전화 채팅에서 같은 신호를 받아볼 수 있습니다.",
+          "evidenceIds": [
+            "s2"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "평가와 반응",
+          "body": "독립적인 사용자 평가를 충분히 확보하지 못했습니다. 2026년 12월 6일 수집 당시 저장소에 표시된 열린 이슈는 0건입니다. 제공 자료에는 개별 이슈·댓글·토론이 없어 사용자 반응을 인용할 표본이 없고, 닫힌 이슈나 해결 내역도 확인되지 않습니다. 제작자 README는 최근 6개월을 대상으로 하는 백테스트 기능을 소개하지만 공식 벤치마크 결과는 제시하지 않습니다. 외부에서 신호 정확도나 실거래 성과를 평가한 결과도 확인되지 않습니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "도입 판단",
+          "body": "README 기준 실행 환경은 64비트 Windows 10·11이며, 최소 RAM 4GB와 여유 공간 300MB, 상시 인터넷 연결이 필요합니다. 라이선스는 MIT입니다. 제작자는 구독과 신호 조회용 API 키가 필요 없다고 설명하며, 포지션 추적에는 읽기 전용 키를 사용합니다. 해당 API의 비용과 설치 파일의 실제 배포 상태는 미확인입니다. README의 설치 링크는 대상과 소유자가 다른 저장소를 가리킵니다. 자동 주문은 로드맵에 있어, Windows에서 알림을 보며 주문을 직접 판단하는 사용자에게 맞습니다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "로컬 모델로 암호화폐 진입·익절·손절 알림",
+      "topic": "암호화폐 매매 신호",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "저장소 공식 정보",
+          "url": "https://github.com/oiltheexemplify/ai-crypto-signals",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "label": "제작자 README",
+          "url": "https://github.com/Oiltheexemplify/ai-crypto-signals/blob/main/README.md",
+          "kind": "creator"
+        }
+      ],
+      "reviewedAt": "2026-12-06T20:06:17.562Z"
+    },
+    {
+      "id": "5b437a27c07c95f7",
+      "category": "news",
+      "title": "【13課題】GLM-5.4はFable 5.2に届く？料金と使い方",
+      "source": "RUTINELABO",
+      "sourceKind": "reporting",
+      "channel": "information",
+      "discoveryUrl": "https://rutinelabo.com/glm-5-4/",
+      "primaryUrl": null,
+      "releaseDate": null,
+      "datePrecision": null,
+      "selection": {
+        "version": "momentum-v2",
+        "score": 37.6,
+        "components": {
+          "freshness": 45.8,
+          "communityAttention": 0,
+          "repeatPenalty": -8.1
+        },
+        "badge": "보도·종합 소식",
+        "reasons": [
+          "보도·종합 소식 33시간 경과",
+          "RUTINELABO 발견 경로"
+        ],
+        "signals": [
+          {
+            "label": "보도·종합 소식 33시간 경과",
+            "url": "https://rutinelabo.com/glm-5-4"
+          },
+          {
+            "label": "RUTINELABO 발견 경로",
+            "url": "https://rutinelabo.com/glm-5-4/"
+          }
+        ],
+        "growth": null,
+        "family": "비전·멀티모달",
+        "owner": "RUTINELABO",
+        "repeated": true,
+        "independentCommunity": false
+      },
+      "name": null,
+      "topics": [],
+      "discoveryTopic": null,
+      "pipelineTag": null,
+      "pushedAt": null,
+      "stars": null,
+      "likes": null,
+      "url": "https://rutinelabo.com/glm-5-4",
+      "publishedAt": "2026-12-06T10:34:07.000Z",
+      "discoveredAt": "2026-12-07T19:11:49.119Z",
+      "summary": "GLM-5.4는 이미지·영상·파일을 읽고 코드와 글을 생성하는 Z.ai의 모델이다. RUTINELABO의 게임 과제 비교에서는 바로 실행되는 결과가 적었지만, 오류를 알려 주자 여러 작품이 작동했다. 결과를 직접 실행하고 수정할 수 있는 개발자가 코드 초안이나 게임 시제품에 활용할 만하다.",
+      "tags": [
+        "멀티모달 코딩 모델"
+      ],
+      "stats": [],
+      "signalLabel": "보도·종합 소식",
+      "slides": [
+        {
+          "title": "GLM-5.4는 무엇인가",
+          "body": "GLM-5.4는 개발자가 텍스트 지시와 시각 자료를 함께 주고 코드나 설명을 받아볼 수 있는 Z.ai의 모델이다. RUTINELABO에 따르면 Loop Transformer 구조로 GLM-5의 28개 층을 두 번 통과해 입력을 처리한다. 텍스트를 받던 GLM-5.3에서 입력 범위가 넓어져 이미지·영상·파일도 읽으며, 응답은 텍스트로 나온다. Claude Code 같은 개발 도구에서 연결해 쓰는 모델이다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "01 / 무엇인가요"
+        },
+        {
+          "title": "Z.ai가 강조한 입력 범위와 추론 설정",
+          "body": "RUTINELABO가 인용한 공식 설명에서 제작자는 GLM-5.4가 최대 100만 토큰의 맥락을 처리하며, 추론 강도를 low·high·max 세 단계로 조절할 수 있다고 설명한다. 기본값은 max다. 같은 보도에 따르면 제작자는 내부 과제 200개에서 GLM-5.3과 비교해 51.1%를 이기고 25.7%를 비겼다고 설명한다. RUTINELABO는 이 수치가 Z.ai 자체 판정에서 나왔으며, 보도 당시 공식 SWE-bench와 Terminal-Bench 점수는 공개되지 않았다고 전했다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "02 / 원문에서 밝힌 내용"
+        },
+        {
+          "title": "게임 시제품 제작과 오류 수정",
+          "body": "RUTINELABO의 제작 사례에서 평가자는 이미지 소재 없이 수식과 셰이더로 숲과 새를 그려 달라고 요청했다. GLM-5.4는 새를 확대해 초점을 맞추고 촬영 결과를 도감에 기록하는 3D 관찰 시제품을 만들었다. 별도의 수정 사례에서는 평가자가 실행에 문제가 있던 로봇 조립 게임의 증상과 브라우저 오류를 전달했다. 모델은 코드 한 줄을 추가했고, 보도에 따르면 6분 뒤 게임을 플레이할 수 있었다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "03 / 어디에 쓰나요"
+        },
+        {
+          "title": "13개 과제에서 드러난 완성도 차이",
+          "body": "RUTINELABO의 2026년 11월 13개 과제 비교에서 플레이 가능한 결과는 GLM-5.4가 4개, Claude Fable 5.2가 13개였다. GLM-5.4의 4개에는 재시도 성공 2개가 포함됐고, 추론 설정은 각각 high와 xhigh였다. 11월 29~30일 후속 수정에서는 8개 중 7개가 작동했다. 이 비교와 보도가 인용한 개인 테스트는 Z.ai의 사내 평가와 별개다. 독립적인 사용자 평가를 충분히 확보하지 못했습니다. 이슈·댓글 원문과 이슈의 열림·해결 상태도 미확인이다.",
+          "evidenceIds": [
+            "s1",
+            "s2"
+          ],
+          "eyebrow": "04 / 평가와 반응"
+        },
+        {
+          "title": "월 18달러로 도입할 때 따져볼 점",
+          "body": "2026년 12월 6일 보도 기준 GLM Coding Plan Lite는 월 18달러다. Claude Code에서는 터미널 세션의 접속 주소와 모델을 지정하고 플랜 전용 키로 연결할 수 있다. 독립 호출용 API와 모델 가중치는 당시 미공개였으며, API 종량제 가격과 모델 라이선스는 미확인이다. 플랜 키는 지원 도구에서만 쓸 수 있어 자체 앱이나 봇에서 호출할 수 없다. 보도 테스트에서는 장시간 작업이 중단되거나 5시간 사용량 한도에 닿았다. 결과를 직접 실행하고 오류를 되돌려 줄 수 있는 개발자의 초안·시제품 작업에 적합하다.",
+          "evidenceIds": [
+            "s1"
+          ],
+          "eyebrow": "05 / 도입 전 확인"
+        }
+      ],
+      "summaryMethod": "원문·공개 반응 근거를 사용한 AI 한국어 요약",
+      "headline": "이미지와 영상도 읽는 코딩 모델 GLM-5.4",
+      "topic": "멀티모달 코딩 모델",
+      "evidence": [
+        {
+          "id": "s1",
+          "label": "보도·게시 원문 · 제작자 공식 발표와 구분",
+          "url": "https://rutinelabo.com/glm-5-4",
+          "kind": "reporting"
+        },
+        {
+          "id": "s2",
+          "label": "발견 경로와 관측 지표 · 독립 품질 평가 아님",
+          "url": "https://rutinelabo.com/glm-5-4/",
+          "kind": "community"
+        }
+      ],
+      "reviewedAt": "2026-12-06T20:03:05.600Z"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/feed",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/new/.rss?limit=30",
+      "status": "error",
+      "detail": "HTTP 404",
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Hugging Face Models",
+      "url": "https://huggingface.co/models?sort=trending",
+      "status": "ok",
+      "count": 12,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/feed.xml",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Anthropic Engineering",
+      "url": "https://www.anthropic.com/engineering",
+      "status": "ok",
+      "count": 0,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://feeds.feedburner.com/GoogleAppsUpdates",
+      "status": "ok",
+      "count": 3,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "alphaXiv",
+      "url": "https://www.alphaxiv.org/",
+      "status": "ok",
+      "count": 10,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "arXiv",
+      "url": "https://rss.arxiv.org/atom/cs.AI+cs.LG+cs.CL+cs.CV",
+      "status": "ok",
+      "count": 18,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Google AI",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "count": 3,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "GeekNews",
+      "url": "https://news.hada.io/rss/news",
+      "status": "ok",
+      "count": 8,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Hacker News · Show HN",
+      "url": "https://news.ycombinator.com/",
+      "status": "ok",
+      "count": 42,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "AI News / Latent Space",
+      "url": "https://latent.space/feeds/news.xml",
+      "status": "ok",
+      "count": 5,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "RUTINELABO",
+      "url": "https://rutinelabo.com/feed/",
+      "status": "ok",
+      "count": 4,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "Gemini 변경 기록",
+      "url": "https://gemini.google/release-notes/",
+      "status": "ok",
+      "count": 0,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "GitHub New AI",
+      "url": "https://github.com/topics/llm",
+      "status": "ok",
+      "count": 72,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    },
+    {
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending?since=daily",
+      "status": "ok",
+      "count": 10,
+      "checkedAt": "2026-12-07T19:11:49.119Z"
+    }
+  ],
+  "selectionPolicy": "momentum-v2",
+  "metricHistory": {
+    "https://github.com/xin-yuxiao/awesome-ai-for-astronomy": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 431
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 431
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 431
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 431
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 431
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 433
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 433
+      }
+    ],
+    "https://github.com/ntars/ondra": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/saasagelabs/twring": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 25
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 25
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 25
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 26
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 26
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 26
+      }
+    ],
+    "https://github.com/pgmergulhao75-dot/openbb-calvona-market-research": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 44
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 44
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 44
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 44
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 43
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 43
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 43
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 43
+      }
+    ],
+    "https://github.com/expo/exact": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 5976
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 5982
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 5984
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 5999
+      }
+    ],
+    "https://github.com/sarthzk/internship-tracker": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 190
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 190
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 190
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 191
+      }
+    ],
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 3982
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 4003
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 4522
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 4003
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 4013
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 4022
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 4066
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 4559
+      }
+    ],
+    "https://github.com/arthurpendragon9876/deepsync": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 21
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 21
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 23
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 23
+      }
+    ],
+    "https://github.com/mrnerf/lichtfeld-blender-plugin": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 17
+      }
+    ],
+    "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 1270
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 1294
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 1309
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 1319
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 1323
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 1325
+      }
+    ],
+    "https://github.com/alesha-pro/llm.asm": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 6031
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 6111
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 6199
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 6290
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 6336
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 6389
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 6468
+      }
+    ],
+    "https://github.com/nexu-io/opengame": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 5701
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 5771
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 5920
+      }
+    ],
+    "https://github.com/enwove/flyx": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 256
+      }
+    ],
+    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 757
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 784
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 801
+      }
+    ],
+    "https://github.com/ccch1mneyyy/dsh-go": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 38851
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 38887
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 39156
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 39468
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 39573
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 39602
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 39829
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 40166
+      }
+    ],
+    "https://github.com/datadrivenconstruction/openconstructiondesign": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 133
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 134
+      }
+    ],
+    "https://github.com/xuzhougeng/wispstudy": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 65
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 68
+      }
+    ],
+    "https://github.com/yunwei37/modelos": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 98
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 98
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 99
+      }
+    ],
+    "https://github.com/electronicarts/perf-gs": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 348
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 349
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 352
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 353
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 355
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 356
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 356
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 359
+      }
+    ],
+    "https://github.com/islandmed/sculptforge": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 846
+      }
+    ],
+    "https://huggingface.co/baidu/Unlimited-SVG": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 1901
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 1934
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 2371
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 2422
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 2456
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 2488
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 2588
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 2670
+      }
+    ],
+    "https://huggingface.co/ibm-granite/granite-docling-v2-2b": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 537
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 558
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 573
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 622
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 654
+      }
+    ],
+    "https://github.com/xueyuannnn/okww-dualpc": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 51
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 52
+      }
+    ],
+    "https://huggingface.co/Amazon-FMR/Ergo": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 2335
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 2362
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 2410
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 2446
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 2469
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 2489
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 2576
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 2622
+      }
+    ],
+    "https://github.com/renakoni/voicebag": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 577
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 580
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 582
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 582
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 592
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 603
+      }
+    ],
+    "https://github.com/world-snapshot/wsms": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 33
+      }
+    ],
+    "https://github.com/gheubj/adaptive": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 20
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 20
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 19
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 19
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 19
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 19
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 19
+      }
+    ],
+    "https://github.com/1012905/deepseek-reasonix-rs": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 14
+      }
+    ],
+    "https://github.com/nandhakishorm/sthiti": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 148
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 151
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 159
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 159
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 160
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 164
+      }
+    ],
+    "https://github.com/simplexai-labs/linger": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 6262
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 6285
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 6321
+      }
+    ],
+    "https://github.com/aaryan1524/visualize": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 873
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 1053
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 1123
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 1156
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 1221
+      }
+    ],
+    "https://github.com/vinjivani777/awesome-free-ai": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/kleinicke/fastforks": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 46
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 47
+      }
+    ],
+    "https://github.com/aicivilization/dsh-her": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/insync-robotics/insync": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 38
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 38
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 40
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 46
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 48
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 51
+      }
+    ],
+    "https://github.com/infinitary-labs/infinitary-apps": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 740
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 757
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 769
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 790
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 808
+      }
+    ],
+    "https://huggingface.co/google/cellgemma-e4b": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 557
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 585
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 601
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 613
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 618
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 625
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 670
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 687
+      }
+    ],
+    "https://github.com/wrong-nebula/forma": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 10839
+      }
+    ],
+    "https://github.com/seearms/keystone": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 1047
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 1078
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 1121
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 1149
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 1175
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 1198
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 1227
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 1292
+      }
+    ],
+    "https://github.com/zou172866/antigravity-agy-dart": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 349
+      }
+    ],
+    "https://github.com/erkamyaman/rust-anything": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 14353
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 14644
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 14687
+      }
+    ],
+    "https://github.com/agentes-chat/agentes-chat": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 2209
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 2214
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 2219
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 2226
+      }
+    ],
+    "https://github.com/nitidio/nitid": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 17
+      }
+    ],
+    "https://github.com/codeyam-ai/codespaces-starter": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 3
+      }
+    ],
+    "https://github.com/permitzip/mutinybim": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 156
+      }
+    ],
+    "https://github.com/alexsergivan/kwant": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 708
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 710
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 710
+      }
+    ],
+    "https://github.com/anton-abyzov/specwithcode": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 29
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 30
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 30
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 30
+      }
+    ],
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 5056
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 5181
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 5383
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 5613
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 5740
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 5832
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 6026
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 6330
+      }
+    ],
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 1748
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 1812
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 1898
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 2004
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 2062
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 2112
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 2229
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 2373
+      }
+    ],
+    "https://github.com/hanxiao/low-budget-high-performance": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 18
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 20
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 27
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 32
+      }
+    ],
+    "https://github.com/fleetlayer/fleetlayer": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 37
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 38
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 38
+      }
+    ],
+    "https://github.com/alpacakit/alpacawork": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/adriantips/boltossource": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 78
+      }
+    ],
+    "https://github.com/yungsnat/reformed-agent": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 295
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 332
+      }
+    ],
+    "https://github.com/byte-od/mixture-of-scars": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/sisyphuslabs/doriterm": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 75
+      }
+    ],
+    "https://github.com/halley-lab/hee": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 57
+      }
+    ],
+    "https://github.com/minh-kendo25/silde-to-video-ai": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 10
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/mattpocock/skills": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 340344
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 340460
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 340742
+      }
+    ],
+    "https://github.com/molkaat/road-to-kaust": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 16
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 16
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 16
+      }
+    ],
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 485
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 543
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 546
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 605
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 633
+      }
+    ],
+    "https://github.com/thesysdev/openui": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 18046
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 18193
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 18531
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 18890
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 19098
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 19266
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 19743
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 20384
+      }
+    ],
+    "https://github.com/nmjfry/active-vision-transformers": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 128
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 129
+      }
+    ],
+    "https://github.com/chromedevtools/chrome-devtools-mcp": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 60925
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 60972
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 61103
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 61219
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 61288
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 61329
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 61494
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 61699
+      }
+    ],
+    "https://github.com/infisical/infisical": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 31845
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 31954
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 32168
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 32370
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 32481
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 32569
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 32751
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 32989
+      }
+    ],
+    "https://github.com/weavon/weavon": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 625
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 810
+      }
+    ],
+    "https://github.com/afrispeech/africa-tts": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 40
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 40
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 40
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 40
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 40
+      }
+    ],
+    "https://github.com/locotir/nexo": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/marcmayol/omoikane": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 19
+      }
+    ],
+    "https://github.com/cyanide-burnout/turbojedi": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 49
+      }
+    ],
+    "https://github.com/lingcorex-ai/lingtts": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/thesnarkitecht/pragmatik": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 0
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 0
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 0
+      }
+    ],
+    "https://huggingface.co/google/medgemma-2-26B-A4B-it": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 330
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 358
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 387
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 403
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 511
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 537
+      }
+    ],
+    "https://github.com/nakilesolutions/steno": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/michaelzhao9/cms-harness": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 65
+      }
+    ],
+    "https://github.com/bittersecurity/decepticon": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 7548
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 7681
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 7792
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 8060
+      }
+    ],
+    "https://github.com/kumarshreshtha/protuna": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 58
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 58
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 58
+      }
+    ],
+    "https://github.com/bpx03/qengine": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 107
+      }
+    ],
+    "https://github.com/ashwnn/pulse": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 0
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 1
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 1
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 1
+      }
+    ],
+    "https://github.com/oiltheexemplify/ai-crypto-signals": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 180
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 180
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 180
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 177
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 177
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 177
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 177
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 176
+      }
+    ],
+    "https://github.com/frontier-ai-next/espada": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 38
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 38
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 39
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 39
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 39
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 39
+      }
+    ],
+    "https://github.com/svetlovtech/capsa": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 45
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 46
+      }
+    ],
+    "https://github.com/aqr325/baize": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 27
+      }
+    ],
+    "https://github.com/omnimux-ai/omnimux-client": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 175
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 175
+      }
+    ],
+    "https://github.com/tarpetos/mimvox": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 696
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 755
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 868
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 1010
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 1065
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 1117
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 1220
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 1364
+      }
+    ],
+    "https://github.com/derrors/iphone-control": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 402
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 449
+      }
+    ],
+    "https://github.com/srpadmanabhuni/agentest": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 61
+      }
+    ],
+    "https://github.com/niko1221/strata": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 51851
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 51971
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 52355
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 53061
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 53485
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 53789
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 54952
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 55926
+      }
+    ],
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "likes": 627
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 699
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 795
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 950
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 1032
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 1069
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 1200
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 1358
+      }
+    ],
+    "https://github.com/alishahryar1/free-claude-code": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 77132
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 77249
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 77531
+      }
+    ],
+    "https://github.com/obiettivosalute/live-team-translation-in-gaming-cod-warzone": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 63
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 63
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 63
+      }
+    ],
+    "https://github.com/skywalker-yqz/codingdino": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 61
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 61
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 62
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 65
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 67
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 67
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 69
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 73
+      }
+    ],
+    "https://github.com/ggml-org/llama.cpp": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 137564
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 137624
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 137758
+      }
+    ],
+    "https://github.com/unslothai/unsloth": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 81123
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 81197
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 81350
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 81512
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 81597
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 81652
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 81815
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 82037
+      }
+    ],
+    "https://github.com/qiyuyu197-ctrl/anemone-echo": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 18
+      }
+    ],
+    "https://github.com/jundot/omlx": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 24416
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 24473
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 24565
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 24650
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 24701
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 24751
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 24850
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 24982
+      }
+    ],
+    "https://github.com/shunte88/eomoe": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 20
+      }
+    ],
+    "https://github.com/yanyi-he/ai-engineer-roadmap": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 14
+      }
+    ],
+    "https://github.com/figma/mcp-server-guide": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 2356
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 2390
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 2451
+      }
+    ],
+    "https://github.com/im-xray/khkt27": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 22
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 22
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 22
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 22
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 22
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 22
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 22
+      }
+    ],
+    "https://github.com/microsoft/freehand": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 2371
+      }
+    ],
+    "https://github.com/exilemoulei/pob4agents": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 250
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 270
+      }
+    ],
+    "https://github.com/caprichooms/capricore": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 458
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 458
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 459
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 459
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 461
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 461
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 462
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 462
+      }
+    ],
+    "https://github.com/cloveric/tarobird": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 442
+      }
+    ],
+    "https://github.com/bryan-pakulski/munet-releases": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 24
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 24
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 24
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 24
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 24
+      }
+    ],
+    "https://github.com/hermeshai/hermesh": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 108
+      }
+    ],
+    "https://github.com/mestrecs/skills": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 24
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 26
+      }
+    ],
+    "https://github.com/mikiyas-meles-assefa/opensourcebook": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 34
+      }
+    ],
+    "https://github.com/fyrr-ai/fyrr": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 14
+      }
+    ],
+    "https://github.com/frigadehq/yogurt": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 4233
+      }
+    ],
+    "https://github.com/linedesk/linedesk": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 33
+      }
+    ],
+    "https://github.com/lifan-builds/faster-mac-use": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 30
+      }
+    ],
+    "https://github.com/mitaku/andon": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 230
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 230
+      }
+    ],
+    "https://github.com/emplio-app/emplio": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 22
+      }
+    ],
+    "https://github.com/orbefab/orbe": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 18
+      }
+    ],
+    "https://github.com/vegardjorg/ravenseat": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 100
+      }
+    ],
+    "https://github.com/sepantapouya/kashi": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 65
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 66
+      }
+    ],
+    "https://github.com/mikhailsagalaev/openradar": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 33
+      }
+    ],
+    "https://github.com/yinnho/diting": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 16
+      }
+    ],
+    "https://github.com/brokspace/brok": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 14
+      }
+    ],
+    "https://github.com/oliver-zehentleitner/maity": [
+      {
+        "at": "2026-12-05T20:00:18.818Z",
+        "stars": 72
+      },
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 72
+      }
+    ],
+    "https://github.com/allenjoseph05/pithio": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 6
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 13
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 13
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 16
+      }
+    ],
+    "https://github.com/zellige-ai/basinkv": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 205
+      }
+    ],
+    "https://github.com/endgame-labs/cerebro": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 46
+      }
+    ],
+    "https://github.com/wennington123/omni-token-optimizer": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 18
+      }
+    ],
+    "https://github.com/lei-ctyh/macrohardtodo": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 18
+      }
+    ],
+    "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "likes": 734
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 847
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 865
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 868
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 923
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 946
+      }
+    ],
+    "https://github.com/drtikov/microbrainsforagents": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 57
+      }
+    ],
+    "https://github.com/hatchlight/hatchlight": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 22
+      }
+    ],
+    "https://github.com/yhoanes/antigravity-android": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 141
+      }
+    ],
+    "https://github.com/hyperionaidev/smolmaxxing": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 1221
+      }
+    ],
+    "https://github.com/gentleman-programming/gentle-shell-gpui": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 103
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 163
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 190
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 274
+      }
+    ],
+    "https://github.com/xtermium/xtermium": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 19
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 19
+      }
+    ],
+    "https://github.com/goadesign/chorus": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/nichochar/ari": [
+      {
+        "at": "2026-12-05T23:59:49.962Z",
+        "stars": 383
+      },
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 387
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 392
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 392
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 393
+      }
+    ],
+    "https://github.com/zjmdong/studypal": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 13
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 19
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 23
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 24
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 31
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 36
+      }
+    ],
+    "https://github.com/gabyran/gotero": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 14
+      }
+    ],
+    "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "likes": 462
+      }
+    ],
+    "https://github.com/bystrex/bystrex": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 26
+      }
+    ],
+    "https://github.com/leisurelake/agy-hakimipara": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 33
+      }
+    ],
+    "https://github.com/lyl101010/antigravity-codex-monitor": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 80
+      }
+    ],
+    "https://github.com/4ditya-sharma/job-radar": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/tiborequiem/framelens": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 21
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 35
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 37
+      }
+    ],
+    "https://github.com/gogoymh/git-ontology-agent": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 36
+      }
+    ],
+    "https://github.com/yinoni/verilays": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/cookllm/ai-phd-internships-2027": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/eugene-kamenev/infernix-dgx-spark-gb10": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 58
+      }
+    ],
+    "https://github.com/theabbie/tailshell": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 15
+      }
+    ],
+    "https://github.com/komako-workshop/stringers": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 225
+      }
+    ],
+    "https://github.com/impa365/impameet": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 15
+      }
+    ],
+    "https://github.com/yyydddkkk/nib-code": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 25
+      }
+    ],
+    "https://github.com/renatuspang/network-reuse-protocol": [
+      {
+        "at": "2026-12-06T08:00:19.859Z",
+        "stars": 17
+      }
+    ],
+    "https://github.com/fxsjy/airmind": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 2
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 3
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 4
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 4
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 4
+      }
+    ],
+    "https://github.com/borealisalastor-byte/ai-vision-lab": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 11
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 21
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 31
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 48
+      }
+    ],
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "likes": 250
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "likes": 362
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 523
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 658
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 793
+      }
+    ],
+    "https://github.com/rindig/icm-architect": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 6834
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 7091
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 7272
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 7691
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 8463
+      }
+    ],
+    "https://github.com/441777523/gemini-local-master-hub": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 57
+      }
+    ],
+    "https://github.com/rml4791lol-lang/anbot": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/andrianleah/craft-mcp-hub": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 25
+      }
+    ],
+    "https://github.com/kkkkhazix/agent-autoloop": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 7171
+      }
+    ],
+    "https://github.com/wangzan101/mika": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 10867
+      }
+    ],
+    "https://github.com/saos-3624/dsh-see-now": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 838
+      }
+    ],
+    "https://github.com/samarthy06/openvalet": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 10
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 10
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 10
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/givemotion/givemotion": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 128
+      }
+    ],
+    "https://github.com/elifalanrocha/openring": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 30
+      },
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 30
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 30
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 30
+      }
+    ],
+    "https://github.com/nbn07/agent-tracedown": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 18
+      }
+    ],
+    "https://github.com/dodo-labs-ai/apive": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 106
+      }
+    ],
+    "https://github.com/volekerb/hivemill": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 47
+      }
+    ],
+    "https://github.com/kevinchu1110/driftnet": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 27
+      }
+    ],
+    "https://github.com/yushui2022/moltskin-browser": [
+      {
+        "at": "2026-12-06T15:36:37.617Z",
+        "stars": 23
+      }
+    ],
+    "https://github.com/doveide/dove": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/alexjcomeau/marmalade": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 93
+      }
+    ],
+    "https://github.com/hazemdawahi/fewer": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 57
+      }
+    ],
+    "https://github.com/afterfault/openbase": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 24
+      }
+    ],
+    "https://github.com/n4ze3m/tiny-voca": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 994
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 994
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 997
+      }
+    ],
+    "https://github.com/fleetifydev/fleetify": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 16
+      }
+    ],
+    "https://github.com/yasakani-dev/yasakani": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 183
+      }
+    ],
+    "https://github.com/zjshen14/agy-hq": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 63
+      }
+    ],
+    "https://github.com/wey-gu/ducter": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 113
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 113
+      }
+    ],
+    "https://github.com/teydra/openautark": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 43
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 43
+      }
+    ],
+    "https://github.com/shinmegamiboson/lookatmyquant": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 802
+      }
+    ],
+    "https://github.com/makkov-design/makkov-harness": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/88lookingupatthestars88/quolune": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 15
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 15
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 15
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 17
+      }
+    ],
+    "https://github.com/tatashbar/economic-modeling-studio": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/himitsushell/himitsuobfuscator": [
+      {
+        "at": "2026-12-06T20:00:19.380Z",
+        "stars": 32
+      },
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 33
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 35
+      }
+    ],
+    "https://github.com/minpeter/pi-eni": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/petrenk0n/stepzero": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 10
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 13
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 19
+      }
+    ],
+    "https://github.com/jesdga95/basalt": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 3395
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 3628
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 3939
+      }
+    ],
+    "https://github.com/boracomet/go-anything": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 90
+      }
+    ],
+    "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "likes": 295
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "likes": 353
+      }
+    ],
+    "https://github.com/gary23w/f-ck_data_brokers": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 4835
+      }
+    ],
+    "https://github.com/obra/edition": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 49
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 50
+      }
+    ],
+    "https://github.com/yutingxu/waffle-eda": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 55
+      }
+    ],
+    "https://github.com/herval/agentbook": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 15
+      }
+    ],
+    "https://github.com/cbeeswax/software-factory": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 140
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 143
+      }
+    ],
+    "https://github.com/dougbotapp/dougbot": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 17
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 29
+      }
+    ],
+    "https://github.com/jayspiffy/gameassetstudio": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 47
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 88
+      }
+    ],
+    "https://github.com/sous-labs/songe": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 1281
+      }
+    ],
+    "https://github.com/janishar/helmstudio": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 10
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/mdhashim1011/omnitrix": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/ilyautov/llm-manual-lab": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 14
+      },
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 15
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 15
+      }
+    ],
+    "https://github.com/sumioshi/wacrew": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 17
+      }
+    ],
+    "https://github.com/celishq/openspot": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/basilelt/overseer": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/nwoolls/mailboat": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 60
+      }
+    ],
+    "https://github.com/magnumja/notchuser": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 18
+      }
+    ],
+    "https://github.com/nodemode-dev/formcut": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/postdot/postdot": [
+      {
+        "at": "2026-12-07T00:10:41.176Z",
+        "stars": 13
+      }
+    ],
+    "https://github.com/dominikmaye5/gh-star-audit": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 72
+      }
+    ],
+    "https://github.com/hkuds/game-anything": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 1222
+      }
+    ],
+    "https://github.com/eas00000n/persona-loop": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 114
+      }
+    ],
+    "https://github.com/skyxu-001/agent-keyring": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 1
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 2
+      }
+    ],
+    "https://github.com/orbiqlabs/orbiq-engine": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 17
+      }
+    ],
+    "https://github.com/md-sifat-bin-jibon/vidsearch": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 10
+      }
+    ],
+    "https://github.com/bigbluebaby/agent-deck": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 19
+      }
+    ],
+    "https://github.com/itsflownium/mercury-hermes-rust-rewrite": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 36
+      }
+    ],
+    "https://github.com/tuanminh26596/genshin-helper": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 63
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 63
+      }
+    ],
+    "https://github.com/wesleyel/flowie": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/rxolve/zpup": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 26
+      }
+    ],
+    "https://github.com/v0val0x/droidpath": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 14
+      }
+    ],
+    "https://github.com/jackulau/coding.sh": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 442
+      }
+    ],
+    "https://github.com/mifsopo1/mifblender": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 42
+      }
+    ],
+    "https://github.com/mdiri-ai/soduwork": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 10218
+      }
+    ],
+    "https://github.com/ahey1/ester-studio": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 108
+      }
+    ],
+    "https://github.com/tksuns12/maac": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 15
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 16
+      }
+    ],
+    "https://github.com/kugelaudio/curb.js": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 12
+      },
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/speicherstadt/kontext": [
+      {
+        "at": "2026-12-07T08:00:20.211Z",
+        "stars": 34
+      }
+    ],
+    "https://github.com/keirioriawy1989/freelane": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 67
+      }
+    ],
+    "https://github.com/magnitudedev/magnitude": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 11538
+      }
+    ],
+    "https://github.com/redlnx-dev/redlnx": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 13
+      }
+    ],
+    "https://github.com/hooosberg/sop.md": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 21
+      }
+    ],
+    "https://github.com/linedesk/taskdesk": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 11
+      }
+    ],
+    "https://github.com/jackwener/opencli": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 32098
+      }
+    ],
+    "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "likes": 289
+      }
+    ],
+    "https://github.com/garfield-kh/proxyverse-15k": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 37
+      }
+    ],
+    "https://github.com/mairon31/storia_studio": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 21
+      }
+    ],
+    "https://github.com/shenhanqian/flow4rt": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 17
+      }
+    ],
+    "https://github.com/ichikuruma22-star/agent-hub": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 19
+      }
+    ],
+    "https://github.com/deadinternetstudios/100x-engineer-skill": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 5208
+      }
+    ],
+    "https://github.com/aiwatchdogsindia/aiwatchdogs.in": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 36
+      }
+    ],
+    "https://github.com/hoodini/yuv-studio": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 33
+      }
+    ],
+    "https://github.com/jn6661314/ok-ww-cloud-custom": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 29
+      }
+    ],
+    "https://github.com/zhiduan-art/klipora-app": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 13
+      }
+    ],
+    "https://github.com/didroai/sap-ui-mcp": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 78
+      }
+    ],
+    "https://github.com/lightjunction/ssmcp": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 12
+      }
+    ],
+    "https://github.com/a79-ai/ampup-memory": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 13
+      }
+    ],
+    "https://github.com/staysup/agentbus": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 270
+      }
+    ],
+    "https://github.com/tokensafe-dev/tokensafe": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 47
+      }
+    ],
+    "https://github.com/minanyang/token2agent": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 16
+      }
+    ],
+    "https://github.com/almogbaku/visual-plan": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 46
+      }
+    ],
+    "https://github.com/voxrt/linnettts": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 69
+      }
+    ],
+    "https://github.com/strands-agents/stash": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 49
+      }
+    ],
+    "https://github.com/spaxe-dev/zen-mcp": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 33
+      }
+    ],
+    "https://github.com/dakotacookson/llama-rpc-farm": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 15
+      }
+    ],
+    "https://github.com/cloudoyx/any-audio": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 89
+      }
+    ],
+    "https://github.com/alexturkey/dubworld": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 107
+      }
+    ],
+    "https://github.com/tryllengine/tryll-unity-plugin": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 13
+      }
+    ],
+    "https://github.com/tryllengine/tryll-unreal-plugin": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 13
+      }
+    ],
+    "https://github.com/marrowhealth/built-with-marrow": [
+      {
+        "at": "2026-12-07T19:11:49.119Z",
+        "stars": 18
+      }
+    ]
+  },
+  "repositoryMetrics": {
+    "Niko1221/Strata": 55926,
+    "thesysdev/openui": 20384,
+    "ChromeDevTools/chrome-devtools-mcp": 61699,
+    "RinDig/icm-architect": 8463,
+    "seeARMS/keystone": 1292,
+    "Infisical/infisical": 32989,
+    "unslothai/unsloth": 82037,
+    "jesdga95/basalt": 3939,
+    "jundot/omlx": 24982,
+    "fxsjy/AirMind": 4,
+    "keirioriawy1989/freelane": 67,
+    "Skyxu-001/agent-keyring": 2,
+    "magnitudedev/magnitude": 11538,
+    "ccch1mneyyy/dsh-Go": 40166,
+    "RedLnx-dev/redlnx": 13,
+    "zjmdong/studypal": 36,
+    "hooosberg/SOP.md": 21,
+    "tarpetos/mimvox": 1364,
+    "linedesk/taskdesk": 11,
+    "svetlovtech/capsa": 46,
+    "jackwener/OpenCLI": 32098,
+    "qiyuyu197-ctrl/Anemone-Echo": 18,
+    "Skywalker-yqz/CodingDINO": 73,
+    "LeisureLake/agy-hakimipara": 33,
+    "NandhaKishorM/sthiti": 164,
+    "Garfield-kh/ProxyVerse-15K": 37,
+    "Gentleman-Programming/gentle-shell-gpui": 274,
+    "Mairon31/storia_studio": 21,
+    "Oiltheexemplify/ai-crypto-signals": 176,
+    "petrenk0n/stepzero": 19,
+    "ShenhanQian/Flow4RT": 17,
+    "ichikuruma22-star/agent-hub": 19,
+    "DeadInternetStudios/100x-engineer-skill": 5208,
+    "aiwatchdogsindia/aiwatchdogs.in": 36,
+    "hoodini/yuv-studio": 33,
+    "Jn6661314/ok-ww-cloud-custom": 29,
+    "ZhiDuan-art/Klipora-app": 13,
+    "tuanminh26596/Genshin-helper": 63,
+    "Gheubj/Adaptive": 19,
+    "pgmergulhao75-dot/openbb-calvona-market-research": 43,
+    "World-Snapshot/WSMs": 33,
+    "DidroAI/sap-ui-mcp": 78,
+    "cookllm/AI-PhD-Internships-2027": 11,
+    "LIghtJUNction/ssmcp": 12,
+    "electronicarts/perf-gs": 359,
+    "CapriChooms/CapriCore": 462,
+    "A79-ai/ampup-memory": 13,
+    "StaysUp/agentbus": 270,
+    "tokensafe-dev/tokensafe": 47,
+    "mitaku/andon": 230,
+    "88Lookingupatthestars88/Quolune": 17,
+    "minanyang/token2agent": 16,
+    "kleinicke/fastforks": 47,
+    "ilyautov/llm-manual-lab": 15,
+    "xueyuannnn/okww-dualpc": 52,
+    "AlmogBaku/visual-plan": 46,
+    "tksuns12/maac": 16,
+    "VoxRT/LinnetTTS": 69,
+    "byte-od/mixture-of-scars": 11,
+    "strands-agents/stash": 49,
+    "spaxe-dev/zen-mcp": 33,
+    "dakotacookson/Llama-RPC-Farm": 15,
+    "cloudoyx/any-audio": 89,
+    "MrNeRF/lichtfeld-blender-plugin": 17,
+    "alexturkey/dubworld": 107,
+    "anton-abyzov/specwithcode": 30,
+    "bryan-pakulski/munet-releases": 24,
+    "Kugelaudio/curb.js": 12,
+    "ntars/Ondra": 11,
+    "TryllEngine/tryll-unity-plugin": 13,
+    "TryllEngine/tryll-unreal-plugin": 13,
+    "MarrowHealth/built-with-marrow": 18,
+    "HimitsuShell/HimitsuObfuscator": 35,
+    "Xin-YuXiao/Awesome-AI-for-Astronomy": 433,
+    "vinjivani777/awesome-free-ai": 12
+  },
+  "editorial": "최근 관심 증가·공개 시점·개발 활동과 실제 커뮤니티 신호로 후보를 비교합니다. 누적 인기도의 영향은 낮추고 반복 노출·분야·제작자 쏠림을 완화합니다. GitHub·Hugging Face와 SNS·정보 소스, arXiv·alphaXiv 연구 채널을 확인합니다. 공식 발표·제품 소개·커뮤니티 글·보도·논문을 구분하며 논문 등록은 동료심사 통과를 뜻하지 않습니다. 본문을 확보한 한글 심층 카드만 발행하며 각 카드의 ‘선정 이유’에서 관측 근거를 확인할 수 있습니다. 선정 신호는 품질 평가가 아닙니다.",
+  "pendingCount": 9,
+  "candidateCount": 212,
+  "exposureHistory": {
+    "https://github.com/elementalsouls/claude-bughunter": {
+      "lastFeaturedAt": "2026-12-04T08:00:19.495Z"
+    },
+    "https://github.com/google-labs-code/stitch-skills": {
+      "lastFeaturedAt": "2026-12-04T08:00:19.495Z"
+    },
+    "https://github.com/mvanhorn/last30days-skill": {
+      "lastFeaturedAt": "2026-12-04T08:00:19.495Z"
+    },
+    "https://github.com/jingyaogong/minimind": {
+      "lastFeaturedAt": "2026-12-04T10:15:31.825Z"
+    },
+    "https://github.com/firecrawl/firecrawl": {
+      "lastFeaturedAt": "2026-12-04T08:00:19.495Z"
+    },
+    "https://github.com/tracer-cloud/opensre": {
+      "lastFeaturedAt": "2026-12-04T08:00:19.495Z"
+    },
+    "https://github.com/hkuds/cli-anything": {
+      "lastFeaturedAt": "2026-12-02T20:00:20.080Z"
+    },
+    "https://github.com/mjmirza/app-store-compliance": {
+      "lastFeaturedAt": "2026-12-03T08:00:19.559Z"
+    },
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
+      "lastFeaturedAt": "2026-12-03T19:30:38.842Z"
+    },
+    "https://github.com/cathrynlavery/diagram-design": {
+      "lastFeaturedAt": "2026-12-04T10:15:31.825Z"
+    },
+    "https://github.com/openvinotoolkit/openvino": {
+      "lastFeaturedAt": "2026-12-03T20:00:18.480Z"
+    },
+    "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
+      "lastFeaturedAt": "2026-12-04T10:15:31.825Z"
+    },
+    "https://github.com/alesha-pro/llm.asm": {
+      "lastFeaturedAt": "2026-12-06T08:00:19.859Z"
+    },
+    "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": {
+      "lastFeaturedAt": "2026-12-02T20:00:20.080Z"
+    },
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2": {
+      "lastFeaturedAt": "2026-12-01T09:22:51.308Z"
+    },
+    "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html": {
+      "lastFeaturedAt": "2026-12-01T09:22:51.308Z"
+    },
+    "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+      "lastFeaturedAt": "2026-11-30T20:00:18.673Z"
+    },
+    "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": {
+      "lastFeaturedAt": "2026-11-30T20:00:18.673Z"
+    },
+    "https://huggingface.co/blog/nvidia/autofa": {
+      "lastFeaturedAt": "2026-12-01T09:22:51.308Z"
+    },
+    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": {
+      "lastFeaturedAt": "2026-12-02T20:00:20.080Z"
+    },
+    "https://github.com/hal-xp/halxp-voice-gamemaster": {
+      "lastFeaturedAt": "2026-12-05T15:33:48.205Z"
+    },
+    "https://github.com/dsdred/1c-naparnik-admin": {
+      "lastFeaturedAt": "2026-11-30T20:00:18.673Z"
+    },
+    "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks": {
+      "lastFeaturedAt": "2026-12-01T08:00:18.269Z"
+    },
+    "https://gentable.ai/": {
+      "lastFeaturedAt": "2026-12-01T08:00:18.269Z"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach": {
+      "lastFeaturedAt": "2026-12-01T08:00:18.269Z"
+    },
+    "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption": {
+      "lastFeaturedAt": "2026-12-01T08:00:18.269Z"
+    },
+    "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": {
+      "lastFeaturedAt": "2026-12-01T08:00:18.269Z"
+    },
+    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache": {
+      "lastFeaturedAt": "2026-12-02T15:05:39.655Z"
+    },
+    "https://www.hetzner.com/ai/inference-api": {
+      "lastFeaturedAt": "2026-12-01T20:00:19.060Z"
+    },
+    "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date": {
+      "lastFeaturedAt": "2026-12-01T20:00:19.060Z"
+    },
+    "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration": {
+      "lastFeaturedAt": "2026-12-01T20:00:19.060Z"
+    },
+    "https://openai.com/index/openai-aws-reinvent-2026": {
+      "lastFeaturedAt": "2026-12-02T15:05:39.655Z"
+    },
+    "https://huggingface.co/baidu/Unlimited-SVG": {
+      "lastFeaturedAt": "2026-12-05T00:55:14.083Z"
+    },
+    "https://github.com/fballiano/drivecraft": {
+      "lastFeaturedAt": "2026-12-01T20:00:19.060Z"
+    },
+    "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots": {
+      "lastFeaturedAt": "2026-12-02T15:05:39.655Z"
+    },
+    "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general": {
+      "lastFeaturedAt": "2026-12-02T08:00:19.800Z"
+    },
+    "https://arxiv.org/abs/2612.00002": {
+      "lastFeaturedAt": "2026-12-02T15:05:39.655Z"
+    },
+    "https://arxiv.org/abs/2612.00003": {
+      "lastFeaturedAt": "2026-12-02T15:05:39.655Z"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china": {
+      "lastFeaturedAt": "2026-12-02T08:00:19.800Z"
+    },
+    "https://huggingface.co/Amazon-FMR/Ergo": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://github.com/marselnenaj/tiny-voca-de": {
+      "lastFeaturedAt": "2026-12-02T08:00:19.800Z"
+    },
+    "https://eugenrochko.com/robots": {
+      "lastFeaturedAt": "2026-12-03T19:30:38.842Z"
+    },
+    "https://anil.recoil.org/notes/ai-prepping": {
+      "lastFeaturedAt": "2026-12-03T19:30:38.842Z"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture": {
+      "lastFeaturedAt": "2026-12-02T20:00:20.080Z"
+    },
+    "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance": {
+      "lastFeaturedAt": "2026-12-02T20:00:20.080Z"
+    },
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+      "lastFeaturedAt": "2026-12-03T19:30:38.842Z"
+    },
+    "https://github.com/nandhakishorm/sthiti": {
+      "lastFeaturedAt": "2026-12-06T08:00:19.859Z"
+    },
+    "https://github.com/ai-prompt-development/prompt-engineering-guide": {
+      "lastFeaturedAt": "2026-12-02T20:00:20.080Z"
+    },
+    "https://github.com/usekuriko/kuriko": {
+      "lastFeaturedAt": "2026-12-02T20:00:20.080Z"
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana": {
+      "lastFeaturedAt": "2026-12-03T08:00:19.559Z"
+    },
+    "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem": {
+      "lastFeaturedAt": "2026-12-03T08:00:19.559Z"
+    },
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": {
+      "lastFeaturedAt": "2026-12-03T19:30:38.842Z"
+    },
+    "https://arxiv.org/abs/2612.02458": {
+      "lastFeaturedAt": "2026-12-03T19:30:38.842Z"
+    },
+    "https://arxiv.org/abs/2612.02459": {
+      "lastFeaturedAt": "2026-12-03T08:00:19.559Z"
+    },
+    "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html": {
+      "lastFeaturedAt": "2026-12-04T10:15:31.825Z"
+    },
+    "https://ai-killchain.airwars.org/": {
+      "lastFeaturedAt": "2026-12-03T20:00:18.480Z"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round": {
+      "lastFeaturedAt": "2026-12-03T20:00:18.480Z"
+    },
+    "https://blog.google/innovation-and-ai/technology/health/medgemma-2": {
+      "lastFeaturedAt": "2026-12-03T20:00:18.480Z"
+    },
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026": {
+      "lastFeaturedAt": "2026-12-03T20:00:18.480Z"
+    },
+    "https://github.com/tanayhingane/nutrigenius-recsys": {
+      "lastFeaturedAt": "2026-12-03T20:00:18.480Z"
+    },
+    "https://drawsolve.com/blog/building-with-ai": {
+      "lastFeaturedAt": "2026-12-05T15:33:48.205Z"
+    },
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance": {
+      "lastFeaturedAt": "2026-12-04T08:00:19.495Z"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs": {
+      "lastFeaturedAt": "2026-12-04T08:00:19.495Z"
+    },
+    "https://arxiv.org/abs/2612.04365": {
+      "lastFeaturedAt": "2026-12-05T00:55:14.083Z"
+    },
+    "https://arxiv.org/abs/2612.04372": {
+      "lastFeaturedAt": "2026-12-05T00:55:14.083Z"
+    },
+    "https://github.com/hanxiao/low-budget-high-performance": {
+      "lastFeaturedAt": "2026-12-05T00:55:14.083Z"
+    },
+    "https://huggingface.co/google/cellgemma-e4b": {
+      "lastFeaturedAt": "2026-12-05T20:00:18.818Z"
+    },
+    "https://arxiv.org/abs/2612.04367": {
+      "lastFeaturedAt": "2026-12-04T10:15:31.825Z"
+    },
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://an.dywa.ng/ecc.html": {
+      "lastFeaturedAt": "2026-12-05T15:33:48.205Z"
+    },
+    "https://cottageindustry.ai/p/victory-conditions": {
+      "lastFeaturedAt": "2026-12-05T00:55:14.083Z"
+    },
+    "https://x.com/sam_mccandlish/status/2128885908955160845": {
+      "lastFeaturedAt": "2026-12-04T20:00:19.693Z"
+    },
+    "https://openai.com/index/expanding-ai-access-california-government": {
+      "lastFeaturedAt": "2026-12-05T23:59:49.962Z"
+    },
+    "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind": {
+      "lastFeaturedAt": "2026-12-04T20:00:19.693Z"
+    },
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
+      "lastFeaturedAt": "2026-12-06T08:00:19.859Z"
+    },
+    "https://github.com/erkamyaman/rust-anything": {
+      "lastFeaturedAt": "2026-12-05T20:00:18.818Z"
+    },
+    "https://github.com/molkaat/road-to-kaust": {
+      "lastFeaturedAt": "2026-12-06T08:00:19.859Z"
+    },
+    "https://github.com/justvugg/cubicle": {
+      "lastFeaturedAt": "2026-12-04T20:00:19.693Z"
+    },
+    "https://www.harvardmagazine.com/ai/ai-legal-responsibility": {
+      "lastFeaturedAt": "2026-12-05T08:00:19.158Z"
+    },
+    "https://offlaneai.com/": {
+      "lastFeaturedAt": "2026-12-05T08:00:19.158Z"
+    },
+    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
+      "lastFeaturedAt": "2026-12-06T08:00:19.859Z"
+    },
+    "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897": {
+      "lastFeaturedAt": "2026-12-05T15:33:48.205Z"
+    },
+    "https://github.com/mattpocock/skills": {
+      "lastFeaturedAt": "2026-12-06T08:00:19.859Z"
+    },
+    "https://mistral.ai/products/vibe": {
+      "lastFeaturedAt": "2026-12-06T08:00:19.859Z"
+    },
+    "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa": {
+      "lastFeaturedAt": "2026-12-05T20:00:18.818Z"
+    },
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "lastFeaturedAt": "2026-12-06T15:36:37.617Z"
+    },
+    "https://github.com/niko1221/strata": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html": {
+      "lastFeaturedAt": "2026-12-06T15:36:37.617Z"
+    },
+    "https://arxiv.org/abs/2612.06223": {
+      "lastFeaturedAt": "2026-12-05T20:00:18.818Z"
+    },
+    "https://openexecutive.ai/": {
+      "lastFeaturedAt": "2026-12-07T00:10:41.176Z"
+    },
+    "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says": {
+      "lastFeaturedAt": "2026-12-06T15:36:37.617Z"
+    },
+    "https://visualci.com/": {
+      "lastFeaturedAt": "2026-12-06T15:36:37.617Z"
+    },
+    "https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley": {
+      "lastFeaturedAt": "2026-12-07T00:10:41.176Z"
+    },
+    "https://yofluent.com/": {
+      "lastFeaturedAt": "2026-12-06T20:00:19.380Z"
+    },
+    "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai": {
+      "lastFeaturedAt": "2026-12-07T00:10:41.176Z"
+    },
+    "https://rutinelabo.com/glm-5-4": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://github.com/unslothai/unsloth": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://github.com/thesysdev/openui": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://github.com/jundot/omlx": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://github.com/oiltheexemplify/ai-crypto-signals": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B": {
+      "lastFeaturedAt": "2026-12-07T00:10:41.176Z"
+    },
+    "https://github.com/rindig/icm-architect": {
+      "lastFeaturedAt": "2026-12-07T00:10:41.176Z"
+    },
+    "https://x.com/darioamodei/status/2129813875638100084": {
+      "lastFeaturedAt": "2026-12-07T08:00:20.211Z"
+    },
+    "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study": {
+      "lastFeaturedAt": "2026-12-07T08:00:20.211Z"
+    },
+    "https://elyro.ai/": {
+      "lastFeaturedAt": "2026-12-07T08:00:20.211Z"
+    },
+    "https://agum.com/": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://arxiv.org/abs/2612.06327": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://github.com/jesdga95/basalt": {
+      "lastFeaturedAt": "2026-12-07T19:11:49.119Z"
+    },
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
+      "lastFeaturedAt": "2026-12-07T08:00:20.211Z"
+    },
+    "https://github.com/infisical/infisical": {
+      "lastFeaturedAt": "2026-12-07T08:00:20.211Z"
+    },
+    "https://github.com/petrenk0n/stepzero": {
+      "lastFeaturedAt": "2026-12-07T08:00:20.211Z"
+    },
+    "https://github.com/weavon/weavon": {
+      "lastFeaturedAt": "2026-12-07T08:00:20.211Z"
+    }
+  },
+  "lastCheckedAt": "2026-12-07T19:11:49.119Z",
+  "publication": {
+    "id": "2026-12-08-07",
+    "scheduledAt": "2026-12-07T22:00:00.000Z",
+    "preparedAt": "2026-12-07T19:11:54.981Z"
+  }
+}
