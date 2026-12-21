@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "personal-tap-";
-const UNIVERSITY_ADMISSION_RELEASE = "363d7db22643a063cefffb79a023bf6033db0b59cc2bccd9dfc4917960309ef3";
+const UNIVERSITY_ADMISSION_RELEASE = "447f490eacdb61a10f9108cef9c5c6155d274f43dbb15f5d268db4f74890c6dc";
 const CACHE_NAME = `${CACHE_PREFIX}v4.8.0-automation.1-admission-${UNIVERSITY_ADMISSION_RELEASE.slice(0, 12)}`;
 const CORE_ASSETS = [
   "./",
